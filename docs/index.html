@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Chicago Job Scanner</title>
+<meta name="theme-color" content="#1a3a6b" />
+<meta name="description" content="Daily legitimate entry-level job leads in Chicago, Midwest-remote, and US-remote." />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Job Scanner" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1>Chicago Job Scanner</h1>
+  <p id="updated" class="updated">Loading...</p>
+</header>
+
+<div class="filters">
+  <input id="search" type="search" placeholder="Search title or company..." />
+  <div class="chips" id="chips">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="new">New today</button>
+    <button class="chip" data-filter="hybrid_chicago">Hybrid Chicago</button>
+    <button class="chip" data-filter="remote_midwest">Remote (Midwest)</button>
+    <button class="chip" data-filter="remote_us">Remote (US)</button>
+  </div>
+</div>
+
+<main id="jobList" class="job-list">
+  <p class="empty">Loading jobs...</p>
+</main>
+
+<p class="footnote">
+  Sourced only from licensed job-board APIs and employers' own public hiring
+  pages. No scraping of Indeed/LinkedIn/Craigslist. Screened for scam signals
+  before appearing here.
+</p>
+
+<script src="app.js"></script>
+</body>
+</html>
