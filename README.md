@@ -92,6 +92,37 @@ from the main report and saved separately to
 - `seen_jobs.json` — dedup memory so you don't see the same listing twice
 - `logs/run_history.log` — one line per run with counts
 
+## Phone app (PWA)
+
+The daily job list is also published as an installable web app, hosted free
+on GitHub Pages and updated automatically every time the daily scan runs:
+
+**https://dloutfi25.github.io/chicago-job-scanner/**
+
+### Install it on your phone
+
+- **iPhone:** open the link above in **Safari** → tap the Share icon →
+  **Add to Home Screen**.
+- **Android:** open the link above in **Chrome** → tap the **⋮** menu →
+  **Add to Home screen** / **Install app**.
+
+It then behaves like a normal app icon (its own window, no browser bar) and
+shows a searchable, filterable list (All / New today / Hybrid Chicago /
+Remote Midwest / Remote US) of today's legitimate matches. Tapping a job
+opens the employer's/board's real apply page.
+
+### How it stays updated
+
+Each daily run (`main.py`, via the existing `schedule_task.ps1` 8 AM task)
+now also writes `docs/jobs.json` and pushes it to this GitHub repo
+(`publish_to_github()` in `main.py`). GitHub Pages serves whatever's in
+`docs/` on the `main` branch, so the installed app shows fresh data as soon
+as that push lands — no manual redeploy needed. A failed push (e.g. no
+network) is logged but never blocks the scan or email digest.
+
+The data is public (anyone with the link can view it) but isn't indexed or
+promoted anywhere.
+
 ## Tuning
 
 - Search radius/keywords: edit `where`/`what` params in `sources/adzuna.py`
