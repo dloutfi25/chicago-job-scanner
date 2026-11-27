@@ -27,6 +27,22 @@ EMPLOYERS = [
     {"name": "Arrive Logistics", "ats": "greenhouse", "token": "arrivelogistics"},
     {"name": "Flexport", "ats": "greenhouse", "token": "flexport"},
     {"name": "William Blair", "ats": "greenhouse", "token": "williamblair"},
+    # Added for broader source diversity (confirmed live boards with real
+    # Chicago and/or genuine US-remote postings, not just HQ-city noise).
+    {"name": "Groupon", "ats": "greenhouse", "token": "groupon"},
+    {"name": "SpotHero", "ats": "greenhouse", "token": "spothero"},
+    {"name": "Cameo", "ats": "greenhouse", "token": "cameo"},
+    {"name": "dscout", "ats": "greenhouse", "token": "dscout"},
+    {"name": "Jellyvision", "ats": "greenhouse", "token": "jellyvision"},
+    {"name": "Instacart", "ats": "greenhouse", "token": "instacart"},
+    {"name": "Affirm", "ats": "greenhouse", "token": "affirm"},
+    {"name": "Coinbase", "ats": "greenhouse", "token": "coinbase"},
+    {"name": "Chime", "ats": "greenhouse", "token": "chime"},
+    {"name": "GitLab", "ats": "greenhouse", "token": "gitlab"},
+    {"name": "Robinhood", "ats": "greenhouse", "token": "robinhood"},
+    {"name": "Samsara", "ats": "greenhouse", "token": "samsara"},
+    {"name": "Asana", "ats": "greenhouse", "token": "asana"},
+    {"name": "Reddit", "ats": "greenhouse", "token": "reddit"},
 ]
 
 
