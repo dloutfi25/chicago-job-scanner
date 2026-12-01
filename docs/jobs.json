@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:55:24.880001+00:00",
-  "count": 494,
+  "generated_at": "2026-12-01T16:51:36.679672+00:00",
+  "count": 444,
   "jobs": [
     {
       "title": "FP&A Analyst, Supply Chain & Procurement",
@@ -35,18 +35,6 @@
       "posted": "2026-11-11T06:50:00Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5961564769?utm_medium=api&utm_source=b354293d",
-      "focus": "hybrid_chicago",
-      "is_new": false
-    },
-    {
-      "title": "Pricing Data Analyst",
-      "company": "CDK",
-      "location": "Hoffman Estates, Cook County",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-11-27T23:10:30Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5981296279?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
       "is_new": false
     },
@@ -226,31 +214,7 @@
       "source": "Adzuna",
       "posted": "2026-11-03T01:47:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5951475184?se=WLm-JgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=67AF98E3D8FB2DFC38CA79C78036A144AD7D5DF9",
-      "focus": "hybrid_chicago",
-      "is_new": false
-    },
-    {
-      "title": "Production Underwriter/Broker",
-      "company": "USG Insurance Services, Inc.",
-      "location": "Elk Grove Village, Cook County",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-11-30T12:46:19Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983513271?se=WLm-JgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=E41BC072BC6F3CFDCE42C17C6A0CDBD3536B93C8",
-      "focus": "hybrid_chicago",
-      "is_new": true
-    },
-    {
-      "title": "Binding Underwriter",
-      "company": "The Jonus Group",
-      "location": "West Loop, Chicago",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-04-15T03:02:46Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5699856680?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5951475184?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=67AF98E3D8FB2DFC38CA79C78036A144AD7D5DF9",
       "focus": "hybrid_chicago",
       "is_new": false
     },
@@ -291,38 +255,14 @@
       "is_new": false
     },
     {
-      "title": "Transportation Operations Coordinator Chicago, IL",
-      "company": "HOSPITALITY HIRING HUB",
+      "title": "US_Operations Associate III",
+      "company": "Tailored Management",
       "location": "Chicago, Cook County",
       "work_mode": "Hybrid",
       "source": "Adzuna",
-      "posted": "2026-09-17T10:44:30Z",
+      "posted": "2026-12-01T04:47:40Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5887753653?utm_medium=api&utm_source=b354293d",
-      "focus": "hybrid_chicago",
-      "is_new": false
-    },
-    {
-      "title": "Finance Operations Associate",
-      "company": "Robert Half",
-      "location": "Illinois Medical District, Chicago",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-11-14T08:38:20Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5965964480?utm_medium=api&utm_source=b354293d",
-      "focus": "hybrid_chicago",
-      "is_new": false
-    },
-    {
-      "title": "Strategy & Operations Associate (Hybrid)",
-      "company": "Enova",
-      "location": "Chicago, Cook County",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-11-14T04:06:20Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5965556890?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5984369471?se=ojKGYqft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=7F79ADF65448D624E53E28580466C06A1F3EFCC5",
       "focus": "hybrid_chicago",
       "is_new": true
     },
@@ -389,18 +329,6 @@
       "is_new": false
     },
     {
-      "title": "Remote Marketing Data Analyst",
-      "company": "Insight Global",
-      "location": "Illinois Medical District, Chicago",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-04T09:41:42Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5953044568?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_midwest",
-      "is_new": false
-    },
-    {
       "title": "UiPath Functional Business Analyst",
       "company": "CoSourcing Partners",
       "location": "Chicago, Cook County",
@@ -421,18 +349,6 @@
       "posted": "2026-11-28T02:39:24Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5981493583?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_midwest",
-      "is_new": false
-    },
-    {
-      "title": "Consultant, AI & Semiconductors",
-      "company": "SemiAnalysis",
-      "location": "Chicago, Cook County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-09-18T03:45:45Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5888875471?utm_medium=api&utm_source=b354293d",
       "focus": "remote_midwest",
       "is_new": false
     },
@@ -485,18 +401,6 @@
       "is_new": false
     },
     {
-      "title": "Business Operations - Legal and Compliance",
-      "company": "SemiAnalysis",
-      "location": "Chicago, Cook County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-09-18T10:39:05Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5889385555?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_midwest",
-      "is_new": false
-    },
-    {
       "title": "Operations Coordinator",
       "company": "DKI Services",
       "location": "East Village, Chicago",
@@ -530,7 +434,31 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5983351577?utm_medium=api&utm_source=b354293d",
       "focus": "remote_midwest",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "Business Operations - Legal and Compliance",
+      "company": "SemiAnalysis",
+      "location": "Chicago, Cook County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-09-18T10:39:05Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5889385555?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_midwest",
+      "is_new": false
+    },
+    {
+      "title": "Remote Marketing Data Analyst",
+      "company": "Insight Global",
+      "location": "Illinois Medical District, Chicago",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-04T09:41:42Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5953044568?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_midwest",
+      "is_new": false
     },
     {
       "title": "Accounts Payable Specialist",
@@ -540,7 +468,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T23:52:30Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5971092188?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5971092188?se=uE4Pa6ft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=028B7562045F0AB2F35329929B6DAAB24156DCD0",
       "focus": "remote_midwest",
       "is_new": false
     },
@@ -554,6 +482,18 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5955557341?utm_medium=api&utm_source=b354293d",
       "focus": "remote_midwest",
+      "is_new": false
+    },
+    {
+      "title": "Entry-Level Program Operations Coordinator \u2013 Workforce Development",
+      "company": "Year Up United",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T07:09:33Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984541652?se=6FYtVqft8RGCVKvD_uTuqg&utm_medium=api&utm_source=b354293d&v=3FF25310B94C153CDB650B2B47883A64180BD554",
+      "focus": "other",
       "is_new": false
     },
     {
@@ -670,34 +610,6 @@
       "is_new": false
     },
     {
-      "title": "Business Analyst (Remote)",
-      "company": "Cleo Consulting",
-      "location": "Connecticut, US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-24T22:58:51Z",
-      "tools": [
-        "SQL"
-      ],
-      "url": "https://www.adzuna.com/details/5977800503?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Business Analyst - Remote",
-      "company": "Novalink Solutions LLC",
-      "location": "Weathersfield, Hartford County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-25T08:14:15Z",
-      "tools": [
-        "SQL"
-      ],
-      "url": "https://www.adzuna.com/details/5978341097?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Research Analyst",
       "company": "SG Cap Trading",
       "location": "Chicago, Cook County",
@@ -782,36 +694,24 @@
     {
       "title": "Remote Work From Home Data Entry Clerk - Part Time Panelists Needed",
       "company": "ApexFocusGroup",
-      "location": "Oak Park, Cook County",
+      "location": "Buffalo Grove, Lake County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-11-20T12:17:03Z",
+      "posted": "2026-11-20T12:16:49Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5973132035?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5973129980?se=oi6NVaft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=3C2FB8E9C6EA6AB4B09B4B373CBFA9FB9B072E35",
       "focus": "remote_us",
       "is_new": false
     },
     {
-      "title": "Passport Data Entry Clerk III",
-      "company": "CGI Technologies and Solutions, Inc.",
-      "location": "Illinois Medical District, Chicago",
+      "title": "Import Logistics Coordinator",
+      "company": "Forward Air",
+      "location": "Des Plaines, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-05T10:03:10Z",
+      "posted": "2026-10-23T20:59:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5954381110?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Logistics Coordinator",
-      "company": "viaPhoton",
-      "location": "Naperville, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-30T12:45:31Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983508999?se=9EemGQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=7E05391A1031D3C0EEF0D39B8D58B9BC00557F5B",
+      "url": "https://www.adzuna.com/land/ad/5939784681?se=6FYtVqft8RGCVKvD_uTuqg&utm_medium=api&utm_source=b354293d&v=11173E3E2F4096BCE029E4D0B3F6AF14C87CE5E7",
       "focus": "other",
       "is_new": false
     },
@@ -821,21 +721,9 @@
       "location": "Mount Prospect, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-30T12:46:07Z",
+      "posted": "2026-07-23T22:46:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983512001?se=9EemGQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=028A52D2ED71258C78DC28F5EB99CC677AE67558",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Logistics Coordinator - 2nd Shift",
-      "company": "Venture",
-      "location": "Cicero, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-30T12:47:51Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983523150?se=9EemGQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=554C4B2F6AF474849D4F304679DFAEA676033960",
+      "url": "https://www.adzuna.com/details/5813270207?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -848,6 +736,18 @@
       "posted": "2026-09-25T14:26:00Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5898657794?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Logistics Coordinator",
+      "company": "viaPhoton",
+      "location": "Naperville, DuPage County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-11T05:10:40Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5961484742?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -890,12 +790,12 @@
     {
       "title": "Logistics Coordinator I",
       "company": "ARAMARK",
-      "location": "Chicago, Cook County",
+      "location": "Illinois Medical District, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-11T23:52:02Z",
+      "posted": "2026-11-13T08:10:56Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5962552116?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5964525469?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -909,6 +809,18 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5981490592?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
+      "is_new": false
+    },
+    {
+      "title": "Logistics Coordinator - 2nd Shift",
+      "company": "Venture",
+      "location": "Cicero, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-10-23T04:19:27Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5938988757?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
       "is_new": false
     },
     {
@@ -932,18 +844,6 @@
       "posted": "2026-11-26T10:23:56Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5979801753?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "OEM Customer Account Planner",
-      "company": "Mikuni American Corporation",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-03T23:40:54Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952530585?se=9EemGQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=5A5F9590FC9A930B3F272F4C9541992483DCEFD0",
       "focus": "other",
       "is_new": false
     },
@@ -972,6 +872,18 @@
       "is_new": false
     },
     {
+      "title": "OEM Customer Account Planner",
+      "company": "Mikuni American Corporation",
+      "location": "Schaumburg, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-03T23:40:54Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5952530585?se=6FYtVqft8RGCVKvD_uTuqg&utm_medium=api&utm_source=b354293d&v=5A5F9590FC9A930B3F272F4C9541992483DCEFD0",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Coordinator of Logistics and Training Administration",
       "company": "Sigma Chi",
       "location": "Evanston, Cook County",
@@ -984,52 +896,16 @@
       "is_new": false
     },
     {
-      "title": "Weekend Staffing & Operations Coordinator (CILA Residential Service) Bolingbrook, IL",
-      "company": "Reliance Home Health Caregivers",
-      "location": "Bolingbrook, Will County",
-      "work_mode": "Unknown",
+      "title": "Customer Service Representative (CSR)",
+      "company": "MSI",
+      "location": "Elk Grove Village, Cook County",
+      "work_mode": "On-site",
       "source": "Adzuna",
-      "posted": "2026-06-28T00:30:18Z",
+      "posted": "2026-12-01T02:53:21Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5779799334?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5984207692?se=6FYtVqft8RGCVKvD_uTuqg&utm_medium=api&utm_source=b354293d&v=8EA93DFD1AE5AF4AAB34E60C34AFC9455FDFEEC5",
       "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Shipping Coordinator",
-      "company": "Mauser Packaging Solutions",
-      "location": "North Lawndale, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-21T01:10:56Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5973627880?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "HR Coordinator - Evening Shift - Relocate to Warroad",
-      "company": "Marvin",
-      "location": "Schiller Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-21T02:40:44Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973803913?se=9EemGQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=C03B706C0FCF7B24210DE2ABD40AC74AFE2CAAC9",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Customer Operations Specialist",
-      "company": "NSI",
-      "location": "Glendale Heights, DuPage County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-02-21T13:00:26Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5640023237?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "Supply Chain Technician",
@@ -1104,18 +980,6 @@
       "is_new": false
     },
     {
-      "title": "Receiving Clerk",
-      "company": "Sterling Engineering, Inc.",
-      "location": "Elmhurst, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-30T00:49:06Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983068529?se=KhipGgDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=b354293d&v=A357CA63990C03A9FED1F9BA3EC094012E3EA479",
-      "focus": "other",
-      "is_new": true
-    },
-    {
       "title": "Inventory Control Clerk",
       "company": "Chefs Warehouse",
       "location": "Chicago, Cook County",
@@ -1128,6 +992,18 @@
       "is_new": false
     },
     {
+      "title": "Shipping, Receiving and Inventory Clerks (Manufacturing)",
+      "company": "Turing",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T06:15:08Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5984474906?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Warehouse Clerk (1st Shift only)",
       "company": "Pures Food Specialties",
       "location": "Bellwood, Cook County",
@@ -1136,6 +1012,18 @@
       "posted": "2026-10-20T01:44:43Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5935163544?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Supply Chain Analyst (100% Onsite local candidate only)",
+      "company": "Mastech",
+      "location": "O'Hare, Chicago",
+      "work_mode": "On-site",
+      "source": "Adzuna",
+      "posted": "2026-12-01T01:02:38Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5983943625?se=rMtwV6ft8RGzzqgrIGaAdw&utm_medium=api&utm_source=b354293d&v=9C8596BE738C5CBE9008C00FEFF65CAF39546778",
       "focus": "other",
       "is_new": false
     },
@@ -1184,18 +1072,6 @@
       "posted": "2026-10-29T08:35:16Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5945692381?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Supply Chain Analyst (100% Onsite local candidate only)",
-      "company": "Mastech",
-      "location": "O'Hare, Chicago",
-      "work_mode": "On-site",
-      "source": "Adzuna",
-      "posted": "2026-11-29T21:56:09Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5982923762?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -1308,6 +1184,18 @@
       "is_new": false
     },
     {
+      "title": "Logistics & Fulfillment Analyst \u2013 Beverage Manufacturing",
+      "company": "Constellation Brands",
+      "location": "The Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T07:08:51Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984540360?se=Bl0CWKft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=9BD66EF9B5CFED9ED4FFD22193048CC111D4A74B",
+      "focus": "other",
+      "is_new": true
+    },
+    {
       "title": "Outbound Logistics Analyst",
       "company": "Reyes Holdings LLC",
       "location": "Palmer Square, Chicago",
@@ -1356,6 +1244,18 @@
       "is_new": false
     },
     {
+      "title": "Logistics Fulfillment Execution Analyst",
+      "company": "Constellation Brands",
+      "location": "The Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-01T02:13:36Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5948795862?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "SAP Logistics & Compliance Analyst",
       "company": "Pregis",
       "location": "Chicago, Cook County",
@@ -1368,32 +1268,20 @@
       "is_new": false
     },
     {
-      "title": "Logistics Fulfillment Execution Analyst",
-      "company": "Constellation Brands",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-18T06:49:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5933185270?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
       "title": "Distributer Operations Management Analyst",
       "company": "Constellation Brands",
-      "location": "Chicago, Cook County",
+      "location": "The Loop, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-10-17T08:25:39Z",
+      "posted": "2026-11-01T02:13:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5932160622?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5948795864?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
     {
       "title": "Procurement Analyst",
-      "company": "Spring-Fill Packaging",
+      "company": "Spring-Fill Industries",
       "location": "Polish Downtown, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
@@ -1401,7 +1289,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5971658445?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "Procurement Analyst",
@@ -1423,9 +1311,33 @@
       "source": "Adzuna",
       "posted": "2026-11-01T06:26:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949104778?se=tuPbHADt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
+      "url": "https://www.adzuna.com/land/ad/5949104778?se=Cs54WKft8RGzzqgrIGaAdw&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
       "focus": "other",
       "is_new": false
+    },
+    {
+      "title": "Risk Data Analyst",
+      "company": "Bill.com",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-03T14:31:05Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5869482008?se=JoblWKft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
+      "focus": "other",
+      "is_new": true
+    },
+    {
+      "title": "Risk Data Analyst, Staff",
+      "company": "Bill.com",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-02T13:23:06Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5867410820?se=JoblWKft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
+      "focus": "other",
+      "is_new": true
     },
     {
       "title": "Data Analyst",
@@ -1435,7 +1347,7 @@
       "source": "Adzuna",
       "posted": "2025-07-31T18:18:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5330784972?se=vlNtHQDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
+      "url": "https://www.adzuna.com/land/ad/5330784972?se=JoblWKft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
       "focus": "other",
       "is_new": false
     },
@@ -1447,7 +1359,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T04:35:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974890578?se=vlNtHQDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
+      "url": "https://www.adzuna.com/land/ad/5974890578?se=JoblWKft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
       "focus": "other",
       "is_new": false
     },
@@ -1460,18 +1372,6 @@
       "posted": "2026-10-18T07:42:34Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5933303826?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Reyes Holdings LLC",
-      "location": "O'Hare, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-13T08:10:39Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5964524629?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -1680,18 +1580,6 @@
       "is_new": false
     },
     {
-      "title": "Data Analyst - Business Intelligence",
-      "company": "DRW",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-09T09:50:13Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5920649499?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
       "title": "Business Intelligence Analyst",
       "company": "EDP Current Openings",
       "location": "West Loop, Chicago",
@@ -1725,7 +1613,19 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5981041258?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "Data Analyst - Business Intelligence",
+      "company": "DRW",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-10-09T09:50:13Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5920649499?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
     },
     {
       "title": "Reporting Analyst",
@@ -1759,7 +1659,7 @@
       "source": "Adzuna",
       "posted": "2026-11-27T07:14:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5980669746?se=XrNSHwDt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
+      "url": "https://www.adzuna.com/land/ad/5980669746?se=jv4cWqft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
       "focus": "other",
       "is_new": false
     },
@@ -1783,7 +1683,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T07:13:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939129726?se=XrNSHwDt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
+      "url": "https://www.adzuna.com/land/ad/5939129726?se=jv4cWqft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
       "focus": "other",
       "is_new": false
     },
@@ -1795,7 +1695,7 @@
       "source": "Adzuna",
       "posted": "2026-11-07T08:31:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5957034039?se=XrNSHwDt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
+      "url": "https://www.adzuna.com/land/ad/5957034039?se=jv4cWqft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
       "focus": "other",
       "is_new": false
     },
@@ -1812,6 +1712,30 @@
       "is_new": false
     },
     {
+      "title": "Financial Analyst",
+      "company": "CFS",
+      "location": "Glenview, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-18T22:04:19Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5970977929?se=jv4cWqft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=2F8903C871555D004605126821A6655ED39AC406",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Microsoft Power Pages Configuration Specialist / Business Analyst",
+      "company": "Conduent",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-11T10:13:46Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5961761235?se=KmSsWqft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
+      "focus": "other",
+      "is_new": true
+    },
+    {
       "title": "Business Analyst",
       "company": "Supernova Technology",
       "location": "Chicago, Cook County",
@@ -1819,7 +1743,7 @@
       "source": "Adzuna",
       "posted": "2026-08-20T23:59:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5850489462?se=JEgLIADt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
+      "url": "https://www.adzuna.com/land/ad/5850489462?se=KmSsWqft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
       "focus": "other",
       "is_new": false
     },
@@ -1867,7 +1791,7 @@
       "source": "Adzuna",
       "posted": "2026-10-11T01:38:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5922935369?se=JEgLIADt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
+      "url": "https://www.adzuna.com/land/ad/5922935369?se=KmSsWqft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
       "focus": "other",
       "is_new": false
     },
@@ -2005,18 +1929,6 @@
     },
     {
       "title": "Salesforce Business Analyst",
-      "company": "Reyes Holdings LLC",
-      "location": "O'Hare, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-18T08:10:59Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5970303758?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Salesforce Business Analyst",
       "company": "Reyes Holdings",
       "location": "O'Hare, Chicago",
       "work_mode": "Unknown",
@@ -2061,7 +1973,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5946779644?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Digital Business Analyst",
@@ -2073,7 +1985,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5960375146?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Business Analyst III",
@@ -2085,7 +1997,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5948007565?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Research Analyst",
@@ -2095,7 +2007,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T09:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979758027?se=OExHIQDt8RGc2a3of4UxHQ&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
+      "url": "https://www.adzuna.com/land/ad/5979758027?se=OKVIW6ft8RGp9sS2yVcEFw&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
       "focus": "other",
       "is_new": false
     },
@@ -2143,7 +2055,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T06:45:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5916796540?se=OExHIQDt8RGc2a3of4UxHQ&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
+      "url": "https://www.adzuna.com/land/ad/5916796540?se=OKVIW6ft8RGp9sS2yVcEFw&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
       "focus": "other",
       "is_new": false
     },
@@ -2239,7 +2151,7 @@
       "source": "Adzuna",
       "posted": "2026-11-12T08:38:56Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5963194688?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5963194688?se=tLjlW6ft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=798B561EC4CFED761576EB1CCA7E59A6C581ECE7",
       "focus": "other",
       "is_new": false
     },
@@ -2365,25 +2277,25 @@
     },
     {
       "title": "Accounts Receivable Clerk",
+      "company": "Alpha Baking Co., Inc.",
+      "location": "South Austin, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-30T22:02:52Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5983820683?se=dOBSXKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=A7A608FD2AF671AFFF9C75BC732A18F50FD9BEB7",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Accounts Receivable Clerk",
       "company": "CFS",
       "location": "Glenview, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
       "posted": "2026-11-18T22:04:20Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5970977939?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Accounts Receivable Clerk",
-      "company": "Alpha Baking Co., Inc.",
-      "location": "South Austin, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-29T21:58:42Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5982942649?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5970977939?se=dOBSXKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=48DA4E44CE70F46C9415191E898B2832FAD4CB35",
       "focus": "other",
       "is_new": false
     },
@@ -2395,7 +2307,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T22:04:12Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5970977869?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5970977869?se=dOBSXKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=2A44F77969E745CC683471D4B9DB6337FE6FA605",
       "focus": "other",
       "is_new": false
     },
@@ -2412,42 +2324,6 @@
       "is_new": false
     },
     {
-      "title": "Hospital Data Entry Specialist",
-      "company": "Chicago Behavioral Hospital",
-      "location": "Des Plaines, Cook County",
-      "work_mode": "On-site",
-      "source": "Adzuna",
-      "posted": "2026-11-21T02:47:24Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5973823171?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Financial Analyst (FP&A - Manufacturing)",
-      "company": "Jobot",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-12T02:41:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5962787197?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Financial Analyst",
-      "company": "CFS",
-      "location": "Lansing, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-17T22:03:11Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5969668372?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
       "title": "Financial Analyst",
       "company": "Aquatic Capital Management",
       "location": "Chicago, Cook County",
@@ -2455,7 +2331,7 @@
       "source": "Adzuna",
       "posted": "2026-10-21T06:52:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5936557761?se=9BU9IwDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=EB30E17F447D6FE27C35633D94E8750557F42ABD",
+      "url": "https://www.adzuna.com/land/ad/5936557761?se=ojSyXKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=EB30E17F447D6FE27C35633D94E8750557F42ABD",
       "focus": "other",
       "is_new": false
     },
@@ -2480,18 +2356,6 @@
       "posted": "2026-09-23T08:30:48Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5895195909?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Financial Analyst",
-      "company": "Watterson Environmental Group",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-01T02:40:27Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5948852504?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -2628,16 +2492,16 @@
       "is_new": false
     },
     {
-      "title": "Credit Analyst - Job  3803-147085",
-      "company": "Symicor Group",
-      "location": "Elk Grove Village, Cook County",
+      "title": "Financial Analyst, FP&A",
+      "company": "McDermott Will & Emery",
+      "location": "Chicago, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-30T12:46:06Z",
+      "posted": "2026-11-05T06:59:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983511942?se=uN20JADt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=b354293d&v=38A12DB6B1702BC44C3BEDE11778A34E4E7C9F6C",
+      "url": "https://www.adzuna.com/details/5954124973?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "Credit Analyst",
@@ -2700,6 +2564,18 @@
       "is_new": false
     },
     {
+      "title": "Junior Credit Analyst",
+      "company": "Levata",
+      "location": "West Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-22T09:03:05Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5975126980?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Credit Analyst 6",
       "company": "U.S. Bank",
       "location": "Naperville, DuPage County",
@@ -2732,6 +2608,30 @@
       "posted": "2026-10-27T06:18:22Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5943333059?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Credit Analyst - Job  3803-147085",
+      "company": "Symicor Group",
+      "location": "Itasca, DuPage County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-07T01:57:34Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5873775280?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Commercial Credit Analyst - TMT",
+      "company": "Fifth Third Bank",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-10-17T11:01:47Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5932307035?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -2904,16 +2804,28 @@
       "is_new": false
     },
     {
-      "title": "Industrial Energy Auditor",
-      "company": "Kinergetics LLC",
-      "location": "Chicago, Cook County",
+      "title": "Engineering Quality Auditor II",
+      "company": "FM",
+      "location": "Park Ridge, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-16T23:33:27Z",
+      "posted": "2026-12-01T07:51:28Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5968573796?se=bjB0JQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=082BD7E3DF706F89F34CE88A21AD64B6AB926EE6",
+      "url": "https://www.adzuna.com/land/ad/5984600085?se=8htRXqft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=068C06AB17CEE4286A6AFCD9A22098A258B43238",
       "focus": "other",
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "title": "FM Approvals Engineering Quality Auditor II",
+      "company": "FM",
+      "location": "Old Norwood, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T01:27:41Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984046796?se=8htRXqft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=FB98EC1C4AE62B6A1A661B8DD2EE0CD56B892438",
+      "focus": "other",
+      "is_new": true
     },
     {
       "title": "Insurance Auditor",
@@ -2935,7 +2847,7 @@
       "source": "Adzuna",
       "posted": "2025-05-29T15:47:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5222380966?se=bjB0JQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
+      "url": "https://www.adzuna.com/land/ad/5222380966?se=8htRXqft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
       "focus": "other",
       "is_new": false
     },
@@ -3055,7 +2967,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T02:02:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5969964018?se=bjB0JQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=2368C096610FFD68086ED0D6A9D91F16B60C0B40",
+      "url": "https://www.adzuna.com/land/ad/5969964018?se=8htRXqft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=2368C096610FFD68086ED0D6A9D91F16B60C0B40",
       "focus": "other",
       "is_new": false
     },
@@ -3072,6 +2984,18 @@
       "is_new": false
     },
     {
+      "title": "Accountants & Auditors",
+      "company": "Turing",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T01:24:17Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5984028196?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Compliance Auditor",
       "company": "University of Chicago",
       "location": "Chicago, Cook County",
@@ -3079,7 +3003,7 @@
       "source": "Adzuna",
       "posted": "2026-10-11T06:56:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5923099534?se=bjB0JQDt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=1981C0BF4373C2144735B28FBE5441C16CF6A056",
+      "url": "https://www.adzuna.com/land/ad/5923099534?se=8htRXqft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=1981C0BF4373C2144735B28FBE5441C16CF6A056",
       "focus": "other",
       "is_new": false
     },
@@ -3168,18 +3092,6 @@
       "is_new": false
     },
     {
-      "title": "Social Compliance Auditor",
-      "company": "DQS",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-09-13T00:30:39Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5882209628?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
       "title": "Payroll Clerk",
       "company": "Levine, Furman & Rubin, LLC",
       "location": "Chicago, Cook County",
@@ -3204,6 +3116,66 @@
       "is_new": false
     },
     {
+      "title": "Commercial Production Underwriter",
+      "company": "FM",
+      "location": "West Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T07:31:26Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984582588?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=67540E3EAB4D39D1393B7EE3C0D149B732E33018",
+      "focus": "other",
+      "is_new": true
+    },
+    {
+      "title": "Production Underwriter (I, II, III or SR)",
+      "company": "FM",
+      "location": "West Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T01:27:41Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984046778?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=B2FA4D0C89AE2CC13ACE0A098D09606726ADC9FF",
+      "focus": "other",
+      "is_new": true
+    },
+    {
+      "title": "Insurance Underwriter",
+      "company": "Diedre Moire Corp.",
+      "location": "Cicero, Cook County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-30T22:02:51Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5983820624?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=CF6441F9BDDB9E002410A6D597315E2AF251C05C",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
+      "title": "Residential Mortgage Underwriter",
+      "company": "Northern Trust",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-19T03:11:31Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5971336980?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=86F3C819822FB6AC07CFE7E093944FFE024361D2",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Underwriter, Private Banking",
+      "company": "Northern Trust",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-17T10:30:45Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5969175742?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=7158AD9D5A10FD4EACBAEC13E65675C7C7DDD9E6",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Underwriter",
       "company": "Chubb",
       "location": "Chicago, Cook County",
@@ -3211,7 +3183,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T08:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939246920?se=WLm-JgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=D8E445AC18C4C12DE5AED3ED6405C580A0FF0C91",
+      "url": "https://www.adzuna.com/land/ad/5939246920?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=D8E445AC18C4C12DE5AED3ED6405C580A0FF0C91",
       "focus": "other",
       "is_new": false
     },
@@ -3312,18 +3284,6 @@
       "is_new": false
     },
     {
-      "title": "Insurance Underwriter",
-      "company": "Diedre Moire Corp.",
-      "location": "Cicero, Cook County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-29T21:58:40Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5982942485?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Underwriter II",
       "company": "Wintrust",
       "location": "Rosemont, Cook County",
@@ -3367,7 +3327,7 @@
       "source": "Adzuna",
       "posted": "2026-08-27T05:08:33Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5858072377?se=WLm-JgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=1EA947B62DA8AC62CB27B3460A158216276C6B0A",
+      "url": "https://www.adzuna.com/land/ad/5858072377?se=1HtPX6ft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=1EA947B62DA8AC62CB27B3460A158216276C6B0A",
       "focus": "other",
       "is_new": false
     },
@@ -3389,9 +3349,21 @@
       "location": "The Gap, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-25T22:59:45Z",
+      "posted": "2026-12-01T01:03:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5979039064?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5983943868?se=EoK5YKft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=68190C0C22103F42E89C3BB2203A8C51730B6284",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Treasury Analyst",
+      "company": "CFS",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-24T16:24:59Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5977571724?se=EoK5YKft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=76F0F6E875CDFCA625C3D4DD8F83B981DD7C0FE3",
       "focus": "other",
       "is_new": false
     },
@@ -3409,25 +3381,13 @@
     },
     {
       "title": "Treasury Analyst",
-      "company": "CFS",
-      "location": "Schiller Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-24T16:24:59Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5977571724?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Treasury Analyst",
       "company": "Stefanini Group",
       "location": "The Gap, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
       "posted": "2026-11-26T10:09:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979795972?se=zv5HKADt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
+      "url": "https://www.adzuna.com/land/ad/5979795972?se=EoK5YKft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
       "focus": "other",
       "is_new": false
     },
@@ -3487,9 +3447,21 @@
       "source": "Adzuna",
       "posted": "2026-11-18T01:31:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5969937053?se=zv5HKADt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
+      "url": "https://www.adzuna.com/land/ad/5969937053?se=EoK5YKft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
       "focus": "remote_us",
       "is_new": false
+    },
+    {
+      "title": "IT Compliance Analyst",
+      "company": "Intercontinental Exchange Holdings",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-13T10:17:41Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5964696377?se=Bt5PYaft8RGzzqgrIGaAdw&utm_medium=api&utm_source=b354293d&v=57710FEE6A495724B474362419F2187EF9262BFD",
+      "focus": "other",
+      "is_new": true
     },
     {
       "title": "Regulatory Compliance Analyst",
@@ -3631,7 +3603,7 @@
       "source": "Adzuna",
       "posted": "2026-09-26T10:25:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5899766822?se=GBEDKgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
+      "url": "https://www.adzuna.com/land/ad/5899766822?se=oA3vYaft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
       "focus": "other",
       "is_new": false
     },
@@ -3692,6 +3664,18 @@
       "posted": "2026-11-13T07:41:27Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5964474392?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "Academic Operations Coordinator",
+      "company": "Shorelight",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-07-04T03:00:40Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5787640869?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false
     },
@@ -3780,6 +3764,18 @@
       "is_new": false
     },
     {
+      "title": "Operations Coordinator, Chicago Campus",
+      "company": "Dominican University",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-14T09:20:45Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5966004813?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "Executive Assistant & Operations Coordinator",
       "company": "Lily and Fox",
       "location": "Arlington Heights, Cook County",
@@ -3799,7 +3795,7 @@
       "source": "Adzuna",
       "posted": "2026-11-13T05:15:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5964353122?se=GBEDKgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
+      "url": "https://www.adzuna.com/land/ad/5964353122?se=oA3vYaft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
       "focus": "other",
       "is_new": false
     },
@@ -3811,7 +3807,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T08:10:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933312928?se=GBEDKgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
+      "url": "https://www.adzuna.com/land/ad/5933312928?se=oA3vYaft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
       "focus": "other",
       "is_new": false
     },
@@ -3823,7 +3819,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T01:12:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961219102?se=GBEDKgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
+      "url": "https://www.adzuna.com/land/ad/5961219102?se=oA3vYaft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
       "focus": "other",
       "is_new": false
     },
@@ -3835,7 +3831,7 @@
       "source": "Adzuna",
       "posted": "2026-09-22T03:34:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5893699257?se=GBEDKgDt8RGl2MZTI0Lzbw&utm_medium=api&utm_source=b354293d&v=75539D139C78500DD5BE5ED9ADAE4BE720AAE1C1",
+      "url": "https://www.adzuna.com/land/ad/5893699257?se=oA3vYaft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=75539D139C78500DD5BE5ED9ADAE4BE720AAE1C1",
       "focus": "other",
       "is_new": false
     },
@@ -3849,269 +3845,29 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5899774227?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Ocean Freight Operations Coordinator - Import",
-      "company": "Toll Group",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-08-26T07:50:15Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5856781170?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Operations Associate",
-      "company": "La Casa Norte",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-05-13T23:49:22Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5728757668?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Operations Associate",
-      "company": "Crate & Barrel",
-      "location": "Illinois Medical District, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-22T08:21:29Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5975087071?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Seasonal Operations Associate",
-      "company": "Crate & Barrel",
-      "location": "Illinois Medical District, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-02T07:08:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5907918905?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Strategy & Operations Associate",
-      "company": "Beyond Finance",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2025-06-10T05:13:25Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242329918?se=0OjRKgDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=4EA87A4E377978BC58F5A1A1F04B0A387FDB1304",
-      "focus": "other",
       "is_new": false
     },
     {
       "title": "Warehouse Operations Associate",
-      "company": "Hymans Auto Supply",
-      "location": "South Holland, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-30T03:08:53Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5946648143?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Driver Operations Associate",
-      "company": "Lalamove",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-29T01:07:15Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5982351861?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Retail Operations Associate",
-      "company": "Los Angeles Collective",
-      "location": "Magnificent Mile, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-09-25T11:31:02Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5898455954?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Merchandise Operations Associate",
-      "company": "Saks",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-01T01:52:27Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5948757174?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Business Operations Associate",
-      "company": "Carmax",
-      "location": "Naperville, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-05-12T22:50:47Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5727610003?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Deployment Operations Associate",
-      "company": "Base Power Company",
-      "location": "Bloomingdale, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-25T00:16:34Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5977869621?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Operations Associate, Chicago",
-      "company": "Gopuff",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2024-08-08T09:25:49Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4816684309?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Operations Associate, Assay Development",
-      "company": "Tempus AI",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-17T04:36:36Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5931897258?se=0OjRKgDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=0C157EAE2B2F0DE0512EE6B20186E5F921760907",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Lab Operations Associate I",
-      "company": "Tempus AI",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-08-08T01:54:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5833056105?se=0OjRKgDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=C21558460FE03655B2B3409A9FCEB91C0AC77E03",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Fund Accounting & Operations Associate",
-      "company": "U.S. Bank",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-22T10:56:46Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5938034895?se=0OjRKgDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=085D812B39DC5FB4C9B653CF310BC2A016A4E1EE",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "Client Operations Associate I",
-      "company": "Loop",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-08-08T00:57:01Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5832954289?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Operations Associate, Skokie, 161",
-      "company": "Gopuff",
-      "location": "Skokie, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2025-08-23T19:33:20Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5366170773?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Operations Associate, Glenview, 691",
-      "company": "Gopuff",
-      "location": "Glenview, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2025-08-22T17:08:36Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5364222014?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Business and Data Operations Associate",
-      "company": "Hightower Advisors",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-06T06:42:28Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5955567876?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Data Operations Associate II",
-      "company": "Vizient",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-08-08T05:24:31Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5833254299?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Seasonal Stockroom Operations Associate",
-      "company": "Kohl's",
-      "location": "Wheeling, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-19T06:26:21Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5934099550?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": true
-    },
-    {
-      "title": "Seasonal Part-Time Operations Associate",
-      "company": "Local Eclectic",
-      "location": "Chicago, Cook County",
+      "company": "Wayfair",
+      "location": "Oak Lawn, Cook County",
       "work_mode": "On-site",
       "source": "Adzuna",
-      "posted": "2026-10-18T17:07:45Z",
+      "posted": "2026-12-01T07:59:40Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5933630043?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5984631910?se=ojKGYqft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=D76947F42C5023F84C1E42CEAC2A97641FA0252E",
+      "focus": "other",
+      "is_new": true
+    },
+    {
+      "title": "Distributor Operations Analyst \u2013 Beverage Manufacturing",
+      "company": "Constellation Brands",
+      "location": "The Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T08:33:24Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5984743530?se=QjAfY6ft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=4C90B5C5832067A32A42A1C8986B2175ECE31CD4",
       "focus": "other",
       "is_new": true
     },
@@ -4171,7 +3927,7 @@
       "source": "Adzuna",
       "posted": "2025-06-10T06:43:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242521728?se=9tzjKwDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
+      "url": "https://www.adzuna.com/land/ad/5242521728?se=QjAfY6ft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
       "focus": "other",
       "is_new": false
     },
@@ -4183,7 +3939,19 @@
       "source": "Adzuna",
       "posted": "2026-10-18T09:00:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933354359?se=9tzjKwDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
+      "url": "https://www.adzuna.com/land/ad/5933354359?se=QjAfY6ft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
+      "focus": "other",
+      "is_new": false
+    },
+    {
+      "title": "ARC Operations Analyst",
+      "company": "University of Chicago",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-22T08:22:18Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5893945766?se=QjAfY6ft8RGQdLwIYceHBQ&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
       "focus": "other",
       "is_new": false
     },
@@ -4196,18 +3964,6 @@
       "posted": "2026-09-10T00:37:48Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5877988180?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false
-    },
-    {
-      "title": "ARC Operations Analyst",
-      "company": "University of Chicago",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-09-22T08:22:18Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5893945766?se=9tzjKwDt8RGuuYc6IhV4xA&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
       "focus": "other",
       "is_new": false
     },
@@ -4416,182 +4172,14 @@
       "is_new": false
     },
     {
-      "title": "Remote Work From Home Data Entry Clerk (remote)",
-      "company": "alshayaschools",
-      "location": "California, St. Mary's County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-03T10:08:39Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3956132972?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Work From Home Data Entry Clerk (remote)",
-      "company": "United World Industries",
-      "location": "New York City, New York",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2022-09-10T05:50:54Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3475733399?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Work From Home - Remote Data Entry Clerk",
-      "company": "TowardJobs",
-      "location": "Crestwood, Houston",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-10-31T23:19:00Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5948579101?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "AnthemBlueCross and BluShield)",
-      "location": "Los Angeles, Los Angeles County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2025-10-23T03:49:12Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5460401891?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "St Bonaventure Church",
-      "location": "New York City, New York",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2025-10-23T03:49:11Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5460401886?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "AnthemBlueCrosand BlueShield",
-      "location": "Blacksburg, Montgomery County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-16T13:51:17Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3982280715?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "AnthemBlue Cross and BlueShield",
-      "location": "Pittsburgh, Allegheny County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-04-03T14:04:41Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4017661624?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "Sliver Creek Familyedicine",
-      "location": "New Hope, Madison County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-27T14:06:09Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4004254927?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "Anthem BluCross and Blue Shield",
-      "location": "Florence, Florence County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-27T14:06:09Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4004254893?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing (remote)",
-      "company": "AnthemBlue ossand BlueShield",
-      "location": "New Orleans, Orleans Parish",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-07-18T18:16:18Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4212332067?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing",
-      "company": "People many",
-      "location": "Texas City, Galveston County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2022-09-07T05:51:01Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3467122126?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing",
-      "company": "The Salvation Army",
-      "location": "Cumby, Hopkins County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2022-07-16T05:36:54Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3324130754?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing",
-      "company": "AnthemBlue Crossad BlueShield",
-      "location": "Los Angeles, Los Angeles County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-16T13:51:16Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3982280681?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Work From Home Data Entry Clerk / Typing",
-      "company": "Anthem BlueCrosand BlueShield",
-      "location": "California City, Kern County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-03-13T13:48:16Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3975458175?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Remote Travel Logistics Coordinator",
       "company": "Hallford Travels",
-      "location": "Seguin, Guadalupe County",
+      "location": "Laredo, Grundy County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-07-03T01:47:56Z",
+      "posted": "2026-08-03T02:44:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5786436464?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5826390859?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
     },
@@ -4620,6 +4208,18 @@
       "is_new": false
     },
     {
+      "title": "Fleet & Logistics Coordinator",
+      "company": "GoFlow BPO",
+      "location": "Lawrence, Nassau County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-21T00:44:58Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5973584269?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
       "title": "Logistics Coordinator",
       "company": "ManpowerGroup",
       "location": "Golden Acres, Harris County",
@@ -4628,18 +4228,6 @@
       "posted": "2025-08-22T09:20:16Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5363547452?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Process Analyst-Supply Chain & Replenishment-Remote",
-      "company": "Nava Software Solutions LLC",
-      "location": "US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-10-20T22:00:14Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5935986991?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
     },
@@ -4699,7 +4287,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T07:55:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5975018714?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5975018714?se=KrVxZ6ft8RGCVKvD_uTuqg&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
       "focus": "remote_us",
       "is_new": false
     },
@@ -4752,74 +4340,14 @@
       "is_new": false
     },
     {
-      "title": "Data Analyst- REMOTE",
-      "company": "Fairwinds Technologies, L",
-      "location": "West Melbourne, Brevard County",
+      "title": "Business Intelligence Analyst (Remote)",
+      "company": "MRIoA",
+      "location": "Granger, Salt Lake County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-10-31T04:21:36Z",
+      "posted": "2026-08-18T00:43:19Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5947795945?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst (Remote)",
-      "company": "Francisco Partners",
-      "location": "Presidio, San Francisco",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2025-09-23T18:40:41Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5412611463?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst (remote)",
-      "company": "Finite",
-      "location": "California City, Kern County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2022-09-02T05:51:26Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/3453402275?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst (remote)",
-      "company": "pure tech digital",
-      "location": "Texas City, Galveston County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-05-13T14:56:34Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4098352852?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst (remote)",
-      "company": "Brand Fanatics",
-      "location": "Arizona City, Pinal County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2023-05-11T14:44:35Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/4094534868?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Data Analyst/ Auditor - Remote",
-      "company": "Kelly Services",
-      "location": "Raynham Center, Bristol County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-08T08:44:38Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5958195384?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5846073594?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
     },
@@ -4832,42 +4360,6 @@
       "posted": "2026-04-23T19:59:42Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5708797527?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": " Data Analyst - Remote, Contract",
-      "company": "Xperteez Technology",
-      "location": "International, King County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-16T04:24:20Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5967600414?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Business Data Analyst (Remote)",
-      "company": "IDS",
-      "location": "US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-08T04:31:10Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5957926480?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Business Intelligence Analyst (Remote)",
-      "company": "MRIoA",
-      "location": "Granger, Salt Lake County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-08-18T00:43:19Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5846073594?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
     },
@@ -4968,18 +4460,6 @@
       "is_new": false
     },
     {
-      "title": "Remote Business Analyst - US",
-      "company": "Turing",
-      "location": "Boston, Suffolk County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-26T00:06:23Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5979104091?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Fully Remote Business Analyst with FBI (Master degree required)",
       "company": "Infinisource Consulting Solutions",
       "location": "Rosslyn, Arlington County",
@@ -4994,84 +4474,24 @@
     {
       "title": "Business Analyst (Remote)",
       "company": "GovCIO",
-      "location": "Boise, Ada County",
+      "location": "Archer, Laramie County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-11-19T08:10:45Z",
+      "posted": "2026-11-18T23:52:44Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5971630654?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "IT Business Analyst (Remote)",
-      "company": "Koniag Government Services",
-      "location": "Village of Los Ranchos, Bernalillo County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-11T08:08:45Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5961615794?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Business Analyst (Remote)",
-      "company": "Francisco Partners",
-      "location": "Presidio, San Francisco",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2025-09-23T22:08:31Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5413347910?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Business Analyst (Remote)",
-      "company": "Koniag Government Services",
-      "location": "Chantilly, Fairfax County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-18T07:40:36Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5970268754?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5971092691?se=xOK7aaft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=A5ED48B106C40AEA57182692FA8D9FB57CA68DE0",
       "focus": "remote_us",
       "is_new": false
     },
     {
       "title": "Remote Equity Research Analyst",
       "company": "Turing Enterprise Inc.",
-      "location": "Seattle, King County",
+      "location": "San Francisco, California",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-11-17T12:00:47Z",
+      "posted": "2026-12-01T10:08:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5969247001?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Equity Research Analyst",
-      "company": "Turing",
-      "location": "Financial District, San Francisco",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-26T02:13:03Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5979238537?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Finance & Research Analyst",
-      "company": "Turing",
-      "location": "Chelsea and Clinton, Manhattan",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-27T09:28:38Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5980831158?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5984834399?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5084,6 +4504,18 @@
       "posted": "2026-10-16T08:12:27Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5930596721?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
+      "title": "Data Collection Specialist (Bilingual)/ Data Research Analyst (REMOTE)",
+      "company": "Koniag Government Services",
+      "location": "Atlanta, Fulton County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-10-25T07:32:57Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5941410471?se=-IZqaqft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=C410F3206CA28859D2032AB1FA12918FA207933F",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5110,42 +4542,6 @@
       "url": "https://www.adzuna.com/details/5930596821?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false
-    },
-    {
-      "title": " Equity Research Analyst / Associate, Remote - Contract",
-      "company": "Xperteez Technology",
-      "location": "International, King County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-17T09:27:26Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5969103874?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": true
-    },
-    {
-      "title": "Data Collection Specialist (Bilingual)/ Data Research Analyst (REMOTE)",
-      "company": "Koniag Government Services",
-      "location": "Georgia, US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-10-25T04:07:20Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5941233549?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Financial Analyst - Fully Remote",
-      "company": "Mercor",
-      "location": "New York City, New York",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-08-10T07:16:40Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5835527437?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": true
     },
     {
       "title": "Credit Analyst - To 75K - Remote (Pennsylvania) - Job 3139",
@@ -5220,6 +4616,18 @@
       "is_new": false
     },
     {
+      "title": "Credit Analyst \u2013 Job  3800-146965",
+      "company": "Symicor Group",
+      "location": "Aurora, Kane County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-07T09:37:06Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5874142643?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false
+    },
+    {
       "title": "CRE Credit Analyst (Job 3186)",
       "company": "Symicor Group",
       "location": "Atlanta, Fulton County",
@@ -5287,7 +4695,7 @@
       "source": "Adzuna",
       "posted": "2026-11-12T08:13:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5963139588?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5963139588?se=HOPxbKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=BE813FECCB905F31BBBD91DB92A7CA9BD8464BA8",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5340,6 +4748,18 @@
       "is_new": false
     },
     {
+      "title": "Compliance Analyst",
+      "company": "The Computer Merchant, Ltd",
+      "location": "US",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-30T22:01:48Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5983815758?se=HOPxbKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=773447B9D6F46DF1DD31F2801FFF9CB8BC06E4AF",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
       "title": "BSA/AML Compliance Analyst - To 75K - Houston, TX - Job 3778",
       "company": "The Symicor Group",
       "location": "Houston, Harris County",
@@ -5388,14 +4808,14 @@
       "is_new": false
     },
     {
-      "title": "Compliance Analyst",
-      "company": "The Computer Merchant, Ltd",
-      "location": "US",
+      "title": "Regulatory Compliance Analyst",
+      "company": "ManpowerGroup",
+      "location": "Grand Central, Manhattan",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-11-29T21:57:48Z",
+      "posted": "2024-12-27T18:27:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5982936580?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/4990594292?se=HOPxbKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5412,14 +4832,14 @@
       "is_new": false
     },
     {
-      "title": "Regulatory Compliance Analyst",
-      "company": "ManpowerGroup",
-      "location": "Grand Central, Manhattan",
+      "title": "Trade Compliance Analyst",
+      "company": "Stanley Black and Decker",
+      "location": "New Britain, Hartford County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2024-12-27T18:27:47Z",
+      "posted": "2026-11-22T08:17:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/4990594292?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5975079349?se=HOPxbKft8RGtEdVuvcHfTA&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5436,18 +4856,6 @@
       "is_new": false
     },
     {
-      "title": "Trade Compliance Analyst",
-      "company": "Stanley Black and Decker",
-      "location": "New Britain, Hartford County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-22T08:17:58Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5975079349?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Integrity & Compliance Analyst / The Adecco Group / Remote US",
       "company": "The Adecco Group",
       "location": "Jacksonville, Duval County",
@@ -5460,42 +4868,6 @@
       "is_new": false
     },
     {
-      "title": "Remote Mortgage Underwriter II",
-      "company": "Visio Lending",
-      "location": "US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-01-17T15:45:14Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5589770227?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Remote Mortgage Underwriter III",
-      "company": "Visio Lending",
-      "location": "US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-01-17T11:29:31Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5589259786?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
-      "title": "Field Underwriter (Remote)",
-      "company": "Spieldenner Financial Group",
-      "location": "Reno, Washoe County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-11-23T18:37:28Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5976514804?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false
-    },
-    {
       "title": "Revenue Operations Coordinator (Remote)",
       "company": "Workada",
       "location": "Atlanta, Fulton County",
@@ -5503,7 +4875,19 @@
       "source": "Adzuna",
       "posted": "2026-11-25T19:13:44Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5978905826?se=np2jPwDt8RGS0oFeMCDOIw&utm_medium=api&utm_source=b354293d&v=0D2EE141EDB7A33009085E2D4C39661528D20E68",
+      "url": "https://www.adzuna.com/land/ad/5978905826?se=cPWdbqft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=0D2EE141EDB7A33009085E2D4C39661528D20E68",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
+      "title": "Business Operations Coordinator (Remote)",
+      "company": "Workada",
+      "location": "Atlanta, Fulton County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-25T23:25:45Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5979078838?se=cPWdbqft8RG67qCXc8F-Mw&utm_medium=api&utm_source=b354293d&v=F159F13C7EEC606E13D1AABB0499938E5DD82C20",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5532,6 +4916,18 @@
       "is_new": false
     },
     {
+      "title": "Remote Travel Operations Coordinator",
+      "company": "Destinationswithdunn",
+      "location": "Scranton, Menifee County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-20T08:19:22Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5972923177?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false
+    },
+    {
       "title": "Remote Customer Operations Coordinator",
       "company": "Globalchannelmanagement",
       "location": "Miami, Miami-Dade County",
@@ -5544,16 +4940,16 @@
       "is_new": false
     },
     {
-      "title": "Remote Travel Operations Coordinator",
-      "company": "Destinationswithdunn",
-      "location": "Scranton, Menifee County",
+      "title": "Remote Billing Operations Coordinator",
+      "company": "Neighborhood Christian Center",
+      "location": "Memphis, Shelby County",
       "work_mode": "Remote",
       "source": "Adzuna",
-      "posted": "2026-11-20T08:19:22Z",
+      "posted": "2026-11-30T23:07:21Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5972923177?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5983873077?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
-      "is_new": false
+      "is_new": true
     },
     {
       "title": "Remote Customer Operations Coordinator (SAP Implementation )",
@@ -5671,7 +5067,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T08:28:50Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5979706593?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5979706593?se=WFFjb6ft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=6C20ACE38AE5D2B02E0F46DE198AAB2E6993C17B",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5755,7 +5151,7 @@
       "source": "Adzuna",
       "posted": "2026-10-21T09:26:43Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5936724163?se=8sZrQADt8RGC75-8_9aFaw&utm_medium=api&utm_source=b354293d&v=521AA39457EB09F22BA56CE76BD139C78046FCD9",
+      "url": "https://www.adzuna.com/land/ad/5936724163?se=WFFjb6ft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=521AA39457EB09F22BA56CE76BD139C78046FCD9",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5791,7 +5187,7 @@
       "source": "Adzuna",
       "posted": "2026-10-21T07:18:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5936590575?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/5936590575?se=WFFjb6ft8RGlprGvHeWHMQ&utm_medium=api&utm_source=b354293d&v=7A0B14B2577D06991C42999F16E042B0CEC9F167",
       "focus": "remote_us",
       "is_new": false
     },
@@ -5913,7 +5309,7 @@
       "tools": [],
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7450532",
       "focus": "other",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Operations Associate - Join Our Talent Community",
