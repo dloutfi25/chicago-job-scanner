@@ -87,6 +87,24 @@ OPERATIONS_KEYWORDS = [
     "operations support associate", "operations assistant",
 ]
 
+# Entry-level B2B/tech/professional sales roles - stable, salaried (usually
+# base + commission, not commission-only) career-track positions distinct
+# from the life-insurance/door-to-door/timeshare sales patterns excluded
+# below. Bare job-family titles included alongside "entry level"/"junior"
+# phrasing for the same raw-API-yield reason as other categories.
+SALES_KEYWORDS = [
+    "sales development representative", "junior sales development representative",
+    "business development representative", "junior business development representative",
+    "inside sales representative", "entry level inside sales",
+    "account executive", "junior account executive", "entry level account executive",
+    "sales associate", "entry level sales associate",
+    "account manager", "junior account manager", "entry level account manager",
+    "territory sales representative entry level",
+    "sales representative", "entry level sales representative", "junior sales representative",
+    "customer success associate", "customer success representative",
+    "sales support specialist", "sales operations analyst", "sales operations coordinator",
+]
+
 # Broader entry-level corporate/office roles beyond data entry - the user
 # wants exposure to other career paths too, not just data-entry-adjacent
 # work, as long as they're stable W-2 roles (not commission sales/gig work).
@@ -132,6 +150,20 @@ UNSTABLE_WORK_EXCLUDE_KEYWORDS = [
     "commission only", "commission-only", "1099 independent contractor",
     "unlimited earning potential", "be your own boss", "no base salary",
     "straight commission", "uncapped commission only",
+]
+
+# Known-predatory non-insurance sales patterns - door-to-door, timeshare,
+# solar, and MLM/network-marketing postings frequently advertise as "entry
+# level sales" or "account executive" but are commission-only or require
+# upfront purchases/kits, the same red flags the user wants avoided.
+PREDATORY_SALES_EXCLUDE_KEYWORDS = [
+    "door to door", "door-to-door", "d2d sales",
+    "timeshare", "vacation ownership", "travel club membership",
+    "solar sales", "solar consultant", "residential solar",
+    "multi-level marketing", "multi level marketing", "network marketing",
+    "mlm", "pyramid", "independent distributor", "buy a starter kit",
+    "knife sales", "book sales door", "vector marketing", "cutco",
+    "southwestern advantage",
 ]
 
 
@@ -210,6 +242,16 @@ def is_general_office(title, description=""):
     return any(kw in text for kw in GENERAL_OFFICE_KEYWORDS)
 
 
+def is_sales(title, description=""):
+    text = f"{title} {description}".lower()
+    return any(kw in text for kw in SALES_KEYWORDS)
+
+
+def is_predatory_sales(title, description=""):
+    text = f"{title} {description}".lower()
+    return any(kw in text for kw in PREDATORY_SALES_EXCLUDE_KEYWORDS)
+
+
 def is_life_insurance_sales(title, description="", company=""):
     text = f"{title} {description}".lower()
     if any(kw in text for kw in LIFE_INSURANCE_EXCLUDE_KEYWORDS):
@@ -219,6 +261,13 @@ def is_life_insurance_sales(title, description="", company=""):
     for pat in LIFE_INSURANCE_COMPANY_PATTERNS:
         if pat in company_text or pat.replace(" ", "") in company_text_nospace:
             return True
+    # The user explicitly asked for non-insurance sales roles - any posting
+    # in the sales category (SDR/BDR/account exec/etc.) at a company with
+    # "insurance" in its name is excluded outright, even if it isn't an
+    # exact match for the known life-insurance agent-recruiting patterns
+    # above, since there's no reliable way to confirm it isn't agent sales.
+    if is_sales(title, description) and "insurance" in company.lower():
+        return True
     return False
 
 
@@ -247,6 +296,7 @@ def is_target_role(title, description=""):
         or is_financial_services(title, description)
         or is_operations(title, description)
         or is_general_office(title, description)
+        or is_sales(title, description)
     )
 
 
@@ -255,6 +305,8 @@ def is_entry_level(title, description="", company=""):
     if any(kw in text for kw in EXCLUDE_KEYWORDS):
         return False
     if is_life_insurance_sales(title, description, company) or is_unstable_commission_work(title, description):
+        return False
+    if is_predatory_sales(title, description):
         return False
     for pattern in _EXPERIENCE_EXCLUDE_PATTERNS:
         for match in pattern.finditer(text):

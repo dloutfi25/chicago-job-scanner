@@ -82,6 +82,25 @@ TEMPLATED_REMOTE_TITLE_HINTS = [
     "booking and scheduling coordinator", "booking & scheduling coordinator",
 ]
 
+# Sales-role titles are common across many legitimate independent employers
+# (e.g. "Account Executive" at dozens of unrelated real companies), so they
+# are NOT added to TEMPLATED_REMOTE_TITLE_HINTS above - that would make the
+# cross-company check fire on totally normal market variety. Instead, these
+# are only used for the per-company repeat check below: the red flag isn't
+# "many companies use this title" (normal), it's "the SAME company posts
+# several reworded variants of it across unrelated cities in one day".
+SALES_TEMPLATED_TITLE_HINTS = [
+    "business development representative", "account executive",
+    "sales development representative", "inside sales representative",
+]
+
+# How many of these templated sales titles (after stripping "remote"/"work
+# from home" noise) the SAME company may post in one day before it's
+# treated as one employer/lead-gen shell reposting slight rewordings of the
+# same role across many unrelated cities, rather than one legitimate team
+# hiring for a handful of real openings.
+MAX_TEMPLATED_TITLE_PER_COMPANY = 2
+
 
 def _normalize_title(title):
     text = re.sub(r"[^a-z0-9 ]", " ", title.lower())
@@ -113,12 +132,26 @@ TRUSTED_SOURCES = {"Craigslist Chicago", "Adzuna", "Jooble"}
 def _normalize_remote_title(title):
     text = title.lower()
     text = re.sub(r"[\u2013\u2014-]", " ", text)  # en/em dash, hyphen -> space
-    text = re.sub(r"\(remote\)|remote only|fully remote|remote", " ", text)
+    text = re.sub(
+        r"\(remote\)|remote only|fully remote|work from home|wfh|remote",
+        " ", text,
+    )
     text = re.sub(r"[^a-z0-9 ]", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def legitimacy_flags(job, company_counts=None, templated_title_counts=None, company_title_counts=None):
+def _sales_grouping_key(normalized_title):
+    """Further strip filler words like "virtual" from an already-normalized
+    remote title, purely for grouping same-company sales-title variants
+    together (e.g. "virtual account executive" and "account executive"
+    should collapse to the same key). Not used for hint matching, since
+    TEMPLATED_REMOTE_TITLE_HINTS still needs "virtual assistant" intact."""
+    text = re.sub(r"\bvirtual\b", " ", normalized_title)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def legitimacy_flags(job, company_counts=None, templated_title_counts=None, company_title_counts=None,
+                      company_sales_template_counts=None):
     """Return a list of human-readable concern strings for a job dict.
     Empty list == no red flags detected. company_counts is an optional
     dict of {company_lower: count_in_this_batch} to catch mass-posting
@@ -190,6 +223,19 @@ def legitimacy_flags(job, company_counts=None, templated_title_counts=None, comp
                 f"typical of a lead-gen/referral funnel, not independent real openings"
             )
 
+        if (
+            not is_trusted_high_volume
+            and any(hint in normalized_title for hint in SALES_TEMPLATED_TITLE_HINTS)
+            and company_sales_template_counts
+        ):
+            sales_key = (company, _sales_grouping_key(normalized_title))
+            if company_sales_template_counts.get(sales_key, 0) > MAX_TEMPLATED_TITLE_PER_COMPANY:
+                flags.append(
+                    f"'{job.get('company')}' posted {company_sales_template_counts[sales_key]} "
+                    f"reworded variants of this same sales role across different cities today - "
+                    f"typical of a lead-gen/commission-mill reposting pattern, not one team's real openings"
+                )
+
     for domain in PERSONAL_EMAIL_DOMAINS:
         if domain in text and "apply" in text:
             flags.append(f"Asks applicants to contact a personal email ({domain})")
@@ -251,8 +297,24 @@ def annotate(jobs):
         title_companies.setdefault(normalized_title, set()).add(company)
     templated_title_counts = {title: len(companies) for title, companies in title_companies.items()}
 
+    # Count how many reworded variants of the same sales-role template
+    # (e.g. "Account Executive" vs "Work From Home Account Executive") the
+    # SAME company posts in one day, after stripping "remote"/"work from
+    # home" noise words so slight rewordings collapse into one key.
+    company_sales_template_counts = {}
     for job in jobs:
-        flags = legitimacy_flags(job, company_counts, templated_title_counts, company_title_counts)
+        normalized_title = _normalize_remote_title(job.get("title", ""))
+        if not any(hint in normalized_title for hint in SALES_TEMPLATED_TITLE_HINTS):
+            continue
+        company = job.get("company", "").strip().lower()
+        key = (company, _sales_grouping_key(normalized_title))
+        company_sales_template_counts[key] = company_sales_template_counts.get(key, 0) + 1
+
+    for job in jobs:
+        flags = legitimacy_flags(
+            job, company_counts, templated_title_counts, company_title_counts,
+            company_sales_template_counts,
+        )
         job["legit_flags"] = flags
         job["legit_status"] = "Flagged" if flags else "OK"
     return jobs

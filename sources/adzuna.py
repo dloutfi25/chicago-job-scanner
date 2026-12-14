@@ -1,9 +1,12 @@
 """Adzuna job search API (free tier). Sign up: https://developer.adzuna.com/"""
 import os
+import time
 import requests
 from filters import passes_filters, detect_tools, detect_work_mode, experience_score
 
 BASE_URL = "https://api.adzuna.com/v1/api/jobs/us/search/1"
+REQUEST_DELAY_SECONDS = 0.4
+MAX_RETRIES = 3
 
 SEARCH_QUERIES = [
     "data entry",
@@ -21,6 +24,9 @@ SEARCH_QUERIES = [
     "operations analyst", "business operations analyst",
     "hr coordinator entry level", "project coordinator entry level",
     "it support specialist entry level", "junior qa tester",
+    "sales development representative", "business development representative",
+    "inside sales representative", "account executive", "account manager",
+    "sales associate", "customer success associate",
 ]
 
 # Same role categories, searched nationwide (no "where"/"distance") and
@@ -50,6 +56,9 @@ REMOTE_SEARCH_QUERIES = [
     "remote hr coordinator entry level", "remote project coordinator entry level",
     "remote junior qa tester", "remote help desk technician entry level",
     "remote it support specialist entry level",
+    "remote sales development representative", "remote business development representative",
+    "remote inside sales representative", "remote account executive",
+    "remote account manager", "remote customer success associate",
 ]
 
 
@@ -82,6 +91,26 @@ def _process_results(data, seen_urls):
     return jobs
 
 
+def _get_with_retry(params):
+    """Adzuna occasionally returns 503 under moderate query volume; a short
+    pause + retry resolves this without needing to cut back the query list."""
+    last_error = None
+    for attempt in range(MAX_RETRIES):
+        try:
+            resp = requests.get(BASE_URL, params=params, timeout=20)
+            if resp.status_code == 503:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            resp.raise_for_status()
+            return resp.json()
+        except requests.RequestException as e:
+            last_error = e
+            time.sleep(1.5 * (attempt + 1))
+    if last_error:
+        raise last_error
+    return {}
+
+
 def fetch():
     app_id = os.getenv("ADZUNA_APP_ID", "").strip()
     app_key = os.getenv("ADZUNA_APP_KEY", "").strip()
@@ -102,13 +131,12 @@ def fetch():
             "content-type": "application/json",
         }
         try:
-            resp = requests.get(BASE_URL, params=params, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
+            data = _get_with_retry(params)
         except requests.RequestException as e:
             print(f"[adzuna] request failed for '{query}': {e}")
             continue
         results.extend(_process_results(data, seen_urls))
+        time.sleep(REQUEST_DELAY_SECONDS)
 
     for query in REMOTE_SEARCH_QUERIES:
         params = {
@@ -119,12 +147,11 @@ def fetch():
             "content-type": "application/json",
         }
         try:
-            resp = requests.get(BASE_URL, params=params, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
+            data = _get_with_retry(params)
         except requests.RequestException as e:
             print(f"[adzuna] request failed for '{query}' (remote/midwest): {e}")
             continue
         results.extend(_process_results(data, seen_urls))
+        time.sleep(REQUEST_DELAY_SECONDS)
 
     return results
