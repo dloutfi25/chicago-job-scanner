@@ -79,8 +79,10 @@ def dedupe(jobs):
 def sort_by_focus(jobs):
     """Primary sort: hybrid jobs physically based in Chicago surface first
     (the user's main focus), then genuinely Midwest-tied remote jobs, then
-    jobs requiring less experience (early-career friendly), then by
-    tool-exposure value (SQL > Python > etc)."""
+    jobs requiring less experience (early-career friendly), then postings
+    with real career-growth/skillset-building signals (mentorship,
+    training programs, path to promotion), then by tool-exposure value
+    (SQL > Python > etc)."""
     from filters import TOOL_KEYWORDS_ORDERED, is_hybrid_chicago, is_midwest_remote
     tool_priority = {name: i for i, (name, _) in enumerate(TOOL_KEYWORDS_ORDERED)}
 
@@ -96,9 +98,10 @@ def sort_by_focus(jobs):
         else:
             loc_rank = 2
         exp_rank = job.get("experience_score", 1)
+        growth_rank = job.get("growth_score", 1)
         tools = job.get("tools", [])
         tool_rank = min((tool_priority.get(t, 99) for t in tools), default=99)
-        return (loc_rank, exp_rank, tool_rank, -len(tools))
+        return (loc_rank, exp_rank, growth_rank, tool_rank, -len(tools))
 
     return sorted(jobs, key=score)
 
@@ -228,6 +231,7 @@ def write_pwa_json(jobs, new_keys, path):
             "url": job.get("url", ""),
             "focus": focus,
             "is_new": key in new_keys,
+            "has_growth_signal": job.get("growth_score", 1) == 0,
         })
 
     payload = {

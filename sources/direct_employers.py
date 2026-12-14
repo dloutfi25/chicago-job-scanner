@@ -9,7 +9,7 @@ Add more employers to EMPLOYERS below as you find ones relevant to your
 search - any invalid/retired token is skipped silently.
 """
 import requests
-from filters import passes_filters, detect_tools, detect_work_mode, experience_score
+from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (data-entry-job-scanner; contact: local use only)"}
 
@@ -77,6 +77,7 @@ def fetch_greenhouse(employer):
             "tools": detect_tools(title, description),
             "work_mode": detect_work_mode(title, location, description),
             "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
         })
     return results
 
@@ -112,6 +113,7 @@ def fetch_lever(employer):
             "tools": detect_tools(title, description),
             "work_mode": detect_work_mode(title, location, description),
             "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
         })
     return results
 

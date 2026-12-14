@@ -2,7 +2,7 @@
 import os
 import time
 import requests
-from filters import passes_filters, detect_tools, detect_work_mode, experience_score
+from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
 
 BASE_URL = "https://api.adzuna.com/v1/api/jobs/us/search/1"
 REQUEST_DELAY_SECONDS = 0.4
@@ -27,6 +27,17 @@ SEARCH_QUERIES = [
     "sales development representative", "business development representative",
     "inside sales representative", "account executive", "account manager",
     "sales associate", "customer success associate",
+    # Explicit "hybrid" queries across the same role families, so postings
+    # that spell out a hybrid arrangement (the user's top-priority Chicago
+    # focus) surface even when they'd otherwise rank low among a bare-title
+    # search's results. Adzuna AND-matches all query words, so these pull a
+    # distinct, narrower slice of genuinely hybrid-labeled postings.
+    "hybrid data entry", "hybrid data analyst", "hybrid business analyst",
+    "hybrid operations coordinator", "hybrid operations analyst",
+    "hybrid project coordinator", "hybrid hr coordinator",
+    "hybrid accounts payable clerk", "hybrid financial analyst",
+    "hybrid customer success associate", "hybrid account executive",
+    "hybrid sales development representative",
 ]
 
 # Same role categories, searched nationwide (no "where"/"distance") and
@@ -87,6 +98,7 @@ def _process_results(data, seen_urls):
             "tools": detect_tools(title, description),
             "work_mode": detect_work_mode(title, location, description),
             "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
         })
     return jobs
 

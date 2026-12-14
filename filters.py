@@ -363,6 +363,32 @@ def is_hybrid_chicago(location, work_mode):
     return work_mode == "Hybrid" and chicago_hit
 
 
+# Signals that a posting invests in the person, not just the task - used to
+# surface entry-level roles with real career runway (mentorship, structured
+# training, a path to promotion, skill-building) ahead of similar roles that
+# don't mention any of this, per the user's ask to emphasize career
+# potential and skillset building.
+GROWTH_SIGNAL_KEYWORDS = [
+    "career growth", "career development", "career path", "career progression",
+    "professional development", "growth opportunit", "advancement opportunit",
+    "mentorship", "mentor program", "training program", "rotational program",
+    "leadership development", "tuition reimbursement", "upskilling",
+    "skill development", "develop your skills", "build your skillset",
+    "learn new skills", "fast-growing company", "high-growth company",
+    "promote from within", "path to promotion", "invest in your growth",
+    "ongoing training", "paid training", "certification support",
+]
+
+
+def growth_signal_score(title, description=""):
+    """Returns 0 if the posting mentions real career-growth/skill-building
+    signals (mentorship, training program, path to promotion, etc.), else 1.
+    Used as a sort tiebreaker so entry-level roles with real growth
+    potential surface ahead of otherwise-similar roles that don't."""
+    text = f"{title} {description}".lower()
+    return 0 if any(kw in text for kw in GROWTH_SIGNAL_KEYWORDS) else 1
+
+
 def is_near_chicago(location, description=""):
     text = f"{location} {description}".lower()
     if any(hint in text for hint in CHICAGO_LOCATION_HINTS):
