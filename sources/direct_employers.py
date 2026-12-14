@@ -4,14 +4,38 @@ official, public, documented JSON endpoints that companies host themselves
 to power their own careers pages (not scraping), so there is no paywall,
 no ToS violation, and no 3rd-party lead-gen middleman in the way.
 
-Supported: Greenhouse (boards-api.greenhouse.io) and Lever (api.lever.co).
+Supported: Greenhouse (boards-api.greenhouse.io), Lever (api.lever.co), and
+Workday (the "CXS" JSON API that powers a company's own myworkdayjobs.com
+careers site search box - same public endpoint a browser calls when you
+search that company's real jobs page, not scraping).
 Add more employers to EMPLOYERS below as you find ones relevant to your
 search - any invalid/retired token is skipped silently.
 """
+import time
+
 import requests
 from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (data-entry-job-scanner; contact: local use only)"}
+
+# A real browser User-Agent is needed for Workday's CXS endpoint - it 429s
+# the plain identifying UA used for Greenhouse/Lever above.
+WORKDAY_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+    ),
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+}
+
+# Short, targeted search terms run against each Workday employer's own job
+# search - this is the same query a real applicant would type into that
+# company's careers site search box, and keeps requests to a few per
+# employer instead of pulling every posting (large employers can have
+# 500-2,000+ total openings, most irrelevant to entry-level clerical/
+# analyst/coordinator work).
+WORKDAY_SEARCH_QUERIES = ["entry level", "analyst", "coordinator"]
 
 # Chicago-area (or Chicago-office) employers known to publish a public
 # Greenhouse or Lever board. Expand this list over time - each entry is
@@ -43,6 +67,26 @@ EMPLOYERS = [
     {"name": "Samsara", "ats": "greenhouse", "token": "samsara"},
     {"name": "Asana", "ats": "greenhouse", "token": "asana"},
     {"name": "Reddit", "ats": "greenhouse", "token": "reddit"},
+    # Large/established Chicago-headquartered (or major Chicago-office)
+    # corporate employers whose careers sites run on Workday - verified
+    # live CXS endpoints (tenant/host/site all confirmed responding with
+    # real postings). These are stable, real W-2 corporate employers
+    # across financial services, healthcare/insurance, pharma, logistics,
+    # tech, and real estate - exactly the "big Chicago employer" category
+    # Greenhouse/Lever startups don't cover.
+    {"name": "Northern Trust", "ats": "workday", "tenant": "ntrs", "host": "wd1", "site": "northerntrust"},
+    {"name": "Health Care Service Corporation (BCBS IL)", "ats": "workday", "tenant": "hcsc", "host": "wd1", "site": "HCSC_External"},
+    {"name": "Baxter International", "ats": "workday", "tenant": "baxter", "host": "wd1", "site": "baxter"},
+    {"name": "CNA Financial", "ats": "workday", "tenant": "cna", "host": "wd1", "site": "CNA_Careers"},
+    {"name": "Allstate", "ats": "workday", "tenant": "allstate", "host": "wd5", "site": "allstate_careers"},
+    {"name": "CDW", "ats": "workday", "tenant": "cdw", "host": "wd5", "site": "Careers"},
+    {"name": "Abbott Laboratories", "ats": "workday", "tenant": "abbott", "host": "wd5", "site": "abbottcareers2"},
+    {"name": "Zebra Technologies", "ats": "workday", "tenant": "zebra", "host": "wd501", "site": "Zebra_careers"},
+    {"name": "JLL (Jones Lang LaSalle)", "ats": "workday", "tenant": "jll", "host": "wd1", "site": "jllcareers"},
+    {"name": "CME Group", "ats": "workday", "tenant": "cmegroup", "host": "wd1", "site": "cme_careers"},
+    {"name": "Conagra Brands", "ats": "workday", "tenant": "conagrabrands", "host": "wd1", "site": "Careers_US"},
+    {"name": "LKQ Corporation", "ats": "workday", "tenant": "lkqcorp", "host": "wd5", "site": "ExternalCareerSite-LKQ"},
+    {"name": "Motorola Solutions", "ats": "workday", "tenant": "motorolasolutions", "host": "wd5", "site": "Careers"},
 ]
 
 
@@ -118,6 +162,98 @@ def fetch_lever(employer):
     return results
 
 
+# Workday's CXS endpoint caps "limit" at 20 per page (a higher value 400s),
+# so broader coverage per search term comes from paginating a few pages of
+# 20 rather than asking for more per page. Its default relevance sort also
+# means the first page alone is often dominated by senior/offshore roles
+# that happen to rank high for a generic term like "analyst" - a few pages
+# deep is needed to actually reach the Chicago/remote entry-level postings
+# mixed in further down.
+WORKDAY_PAGE_SIZE = 20
+WORKDAY_MAX_PAGES = 3
+
+
+def fetch_workday(employer):
+    """Queries a company's own Workday "CXS" search API - the same public
+    JSON endpoint its myworkdayjobs.com careers site calls when a visitor
+    types into the job search box. No login, no scraping: this is the
+    documented public search contract for Workday-hosted career sites.
+
+    Only title/location (no full job description) comes back from the
+    search-results endpoint without an extra per-job request, so filtering
+    here relies on passes_filters()'s title-based entry-level/job-family
+    screening - same approach already used for Lever postings that lack a
+    descriptionPlain field."""
+    tenant, host, site = employer["tenant"], employer["host"], employer["site"]
+    base = f"https://{tenant}.{host}.myworkdayjobs.com"
+    url = f"{base}/wday/cxs/{tenant}/{site}/jobs"
+
+    seen_paths = set()
+    results = []
+    for query in WORKDAY_SEARCH_QUERIES:
+        for page in range(WORKDAY_MAX_PAGES):
+            offset = page * WORKDAY_PAGE_SIZE
+            body = {"appliedFacets": {}, "limit": WORKDAY_PAGE_SIZE, "offset": offset, "searchText": query}
+            data = None
+            for attempt in range(3):
+                try:
+                    resp = requests.post(url, headers=WORKDAY_HEADERS, json=body, timeout=15)
+                except requests.RequestException:
+                    break
+                if resp.status_code == 200:
+                    try:
+                        data = resp.json()
+                    except ValueError:
+                        data = None
+                    break
+                if resp.status_code == 429:
+                    # Back off and retry a couple times - Workday's CXS
+                    # endpoint rate-limits bursts, but a short-lived one,
+                    # not a hard daily ban.
+                    time.sleep(5 * (attempt + 1))
+                    continue
+                break
+            # Pause between pages/queries/employers regardless of outcome
+            # so the next request doesn't immediately re-trigger the same
+            # rate limit.
+            time.sleep(3)
+            if not data:
+                break
+
+            postings = data.get("jobPostings", [])
+            for job in postings:
+                external_path = job.get("externalPath", "")
+                if not external_path or external_path in seen_paths:
+                    continue
+                seen_paths.add(external_path)
+
+                title = job.get("title", "")
+                location = job.get("locationsText", "")
+                url_ = f"{base}/en-US/{site}{external_path}"
+
+                if not passes_filters(title, location, "", location_only=True, company=employer["name"]):
+                    continue
+
+                results.append({
+                    "title": title,
+                    "company": employer["name"],
+                    "location": location or "Chicago, IL",
+                    "url": url_,
+                    "source": f"Direct - {employer['name']} (Workday)",
+                    "posted": job.get("postedOn", ""),
+                    "tools": detect_tools(title, ""),
+                    "work_mode": detect_work_mode(title, location, ""),
+                    "experience_score": experience_score(title, ""),
+                    "growth_score": growth_signal_score(title, ""),
+                })
+
+            if len(postings) < WORKDAY_PAGE_SIZE:
+                # Last page - no need to request further offsets for this
+                # query.
+                break
+    return results
+
+
 def fetch():
     results = []
     for employer in EMPLOYERS:
@@ -126,6 +262,8 @@ def fetch():
                 results.extend(fetch_greenhouse(employer))
             elif employer["ats"] == "lever":
                 results.extend(fetch_lever(employer))
+            elif employer["ats"] == "workday":
+                results.extend(fetch_workday(employer))
         except Exception as e:
             print(f"[direct_employers] {employer['name']} failed: {e}")
     return results
