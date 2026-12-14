@@ -27,6 +27,8 @@ SEARCH_QUERIES = [
     "sales development representative", "business development representative",
     "inside sales representative", "account executive", "account manager",
     "sales associate", "customer success associate",
+    "medical sales representative", "entry level medical sales",
+    "medical device sales representative", "healthcare sales representative",
     # Explicit "hybrid" queries across the same role families, so postings
     # that spell out a hybrid arrangement (the user's top-priority Chicago
     # focus) surface even when they'd otherwise rank low among a bare-title
@@ -37,7 +39,7 @@ SEARCH_QUERIES = [
     "hybrid project coordinator", "hybrid hr coordinator",
     "hybrid accounts payable clerk", "hybrid financial analyst",
     "hybrid customer success associate", "hybrid account executive",
-    "hybrid sales development representative",
+    "hybrid sales development representative", "hybrid medical sales representative",
 ]
 
 # Same role categories, searched nationwide (no "where"/"distance") and
@@ -70,6 +72,7 @@ REMOTE_SEARCH_QUERIES = [
     "remote sales development representative", "remote business development representative",
     "remote inside sales representative", "remote account executive",
     "remote account manager", "remote customer success associate",
+    "remote medical sales representative", "remote entry level medical sales",
 ]
 
 

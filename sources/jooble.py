@@ -30,6 +30,8 @@ SEARCH_QUERIES = [
     "project coordinator entry level",
     "junior qa tester",
     "it support specialist entry level",
+    "medical sales representative entry level",
+    "medical device sales representative entry level",
 ]
 
 # Same role categories searched with no location restriction, biased toward
@@ -61,6 +63,7 @@ REMOTE_SEARCH_QUERIES = [
     "remote junior qa tester",
     "remote help desk technician entry level",
     "remote it support specialist entry level",
+    "remote medical sales representative entry level",
 ]
 
 

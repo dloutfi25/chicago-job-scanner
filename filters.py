@@ -103,6 +103,11 @@ SALES_KEYWORDS = [
     "sales representative", "entry level sales representative", "junior sales representative",
     "customer success associate", "customer success representative",
     "sales support specialist", "sales operations analyst", "sales operations coordinator",
+    "medical sales representative", "entry level medical sales", "junior medical sales representative",
+    "medical device sales representative", "entry level medical device sales",
+    "medical sales associate", "healthcare sales representative", "entry level healthcare sales",
+    "clinical sales representative entry level", "medical equipment sales representative",
+    "surgical sales representative entry level", "diagnostics sales representative entry level",
 ]
 
 # Broader entry-level corporate/office roles beyond data entry - the user
