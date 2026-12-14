@@ -1,7 +1,7 @@
 """Jooble job search API (free). Sign up: https://jooble.org/api/about"""
 import os
 import requests
-from filters import passes_filters, detect_tools, detect_work_mode, experience_score
+from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
 
 SEARCH_QUERIES = [
     "data entry entry level",
@@ -89,6 +89,7 @@ def _process_results(data, seen_links):
             "tools": detect_tools(title, description),
             "work_mode": detect_work_mode(title, location, description),
             "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
         })
     return jobs
 

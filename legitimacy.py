@@ -56,7 +56,29 @@ SUSPICIOUS_COMPANY_PATTERNS = [
     # bait-and-switch pattern.
     "destination careers", "nogigiddy", "httravels", "network travel careers",
     "xperience xscape travels", "beyondthetravelsco",
+    # "SynergisticIT": well-documented pay-upfront-for-training-then-job
+    # placement scheme (reported ~$25k fee, contract "bench" placements) -
+    # see r/cscareerquestions threads flagging it as predatory, not a real
+    # direct employer.
+    "synergisticit",
+    # "Jobsultant Solutions" / "Easy Recruiter": generic recruiter-sounding
+    # shell names (not real employers) observed posting the same handful of
+    # entry-level data entry/data analyst/administrative assistant titles
+    # across many scattered, unrelated cities nationwide in a single day -
+    # a lead-gen funnel pattern, not one company's real hiring. jobsultant's
+    # own domain also carries a medium-risk scam-detector rating.
+    "jobsultant", "easy recruiter",
 ]
+
+# How many *distinct* cities the same company may post entry-level/remote
+# clerical-style roles in within one day before it's treated as a
+# nationwide lead-gen mill scattering generic listings, rather than one
+# real employer's regional hiring - even when the exact titles differ
+# slightly (e.g. "Data Entry Clerk" in one city, "Data Analyst Entry
+# Level" in another). This catches shell "recruiter" company names that
+# the literal-title and sales-template checks below don't, since those
+# require a repeated/templated title rather than just city sprawl.
+MAX_CITIES_PER_COMPANY = 4
 
 MAX_POSTINGS_PER_COMPANY = 2
 
@@ -151,7 +173,7 @@ def _sales_grouping_key(normalized_title):
 
 
 def legitimacy_flags(job, company_counts=None, templated_title_counts=None, company_title_counts=None,
-                      company_sales_template_counts=None):
+                      company_sales_template_counts=None, company_city_counts=None):
     """Return a list of human-readable concern strings for a job dict.
     Empty list == no red flags detected. company_counts is an optional
     dict of {company_lower: count_in_this_batch} to catch mass-posting
@@ -163,7 +185,10 @@ def legitimacy_flags(job, company_counts=None, templated_title_counts=None, comp
     {normalized_remote_title: distinct_company_count} to catch the same
     templated remote title posted by many unrelated/unverifiable
     companies - a lead-gen funnel pattern distinct from one company
-    reposting many times."""
+    reposting many times. company_city_counts is an optional dict of
+    {company_lower: distinct_city_count_in_this_batch} to catch a shell
+    "recruiter" company name scattering generic entry-level listings
+    across many unrelated cities, even when the titles aren't identical."""
     flags = []
     text = f"{job.get('title','')} {job.get('company','')} {job.get('description','')}".lower()
 
@@ -208,6 +233,18 @@ def legitimacy_flags(job, company_counts=None, templated_title_counts=None, comp
             f"'{job.get('company')}' posted the same title "
             f"{company_title_counts[title_key]} times today - "
             f"typical of lead-gen/job-mill spam, not a real single employer"
+        )
+
+    if (
+        not is_direct_source
+        and not is_trusted_high_volume
+        and company_city_counts
+        and company_city_counts.get(company, 0) > MAX_CITIES_PER_COMPANY
+    ):
+        flags.append(
+            f"'{job.get('company')}' posted entry-level/remote listings across "
+            f"{company_city_counts[company]} different unrelated cities today - "
+            f"typical of a nationwide lead-gen mill, not one real employer's hiring"
         )
 
     if not is_direct_source:
@@ -310,10 +347,25 @@ def annotate(jobs):
         key = (company, _sales_grouping_key(normalized_title))
         company_sales_template_counts[key] = company_sales_template_counts.get(key, 0) + 1
 
+    # Count distinct cities (first comma-separated segment of the location
+    # string, e.g. "Chicago" from "Chicago, Cook County") each company
+    # posts in today, regardless of title wording - catches shell
+    # "recruiter" names scattering generic entry-level listings nationwide.
+    company_city_counts = {}
+    company_cities_seen = {}
+    for job in jobs:
+        company = job.get("company", "").strip().lower()
+        city = job.get("location", "").split(",")[0].strip().lower()
+        if not city:
+            continue
+        cities = company_cities_seen.setdefault(company, set())
+        cities.add(city)
+    company_city_counts = {company: len(cities) for company, cities in company_cities_seen.items()}
+
     for job in jobs:
         flags = legitimacy_flags(
             job, company_counts, templated_title_counts, company_title_counts,
-            company_sales_template_counts,
+            company_sales_template_counts, company_city_counts,
         )
         job["legit_flags"] = flags
         job["legit_status"] = "Flagged" if flags else "OK"

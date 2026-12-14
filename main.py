@@ -25,7 +25,7 @@ from dotenv import load_dotenv
 sys.path.insert(0, str(Path(__file__).parent))
 
 from filters import normalize_key, is_hybrid_chicago, is_midwest_remote
-from sources import adzuna, direct_employers
+from sources import adzuna, direct_employers, jooble
 from emailer import send_digest
 from legitimacy import split_by_legitimacy
 from quick_links import get_quick_links, get_direct_ats_links
@@ -36,7 +36,7 @@ LOG_DIR = BASE_DIR / "logs"
 SEEN_FILE = BASE_DIR / "seen_jobs.json"
 DOCS_DIR = BASE_DIR / "docs"
 
-SOURCES = [adzuna, direct_employers]
+SOURCES = [adzuna, direct_employers, jooble]
 
 
 def load_seen():
