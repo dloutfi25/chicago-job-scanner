@@ -44,6 +44,7 @@ function renderJobs() {
       else if (job.focus === "remote_midwest") tags.push('<span class="tag remote-mw">Remote (Midwest)</span>');
       else if (job.focus === "remote_us") tags.push('<span class="tag remote-mw">Remote (US)</span>');
       if (job.is_new) tags.push('<span class="tag new">New</span>');
+      if (job.has_growth_signal) tags.push('<span class="tag growth">&#9733; Growth/Training</span>');
       if (job.tools && job.tools.length) {
         tags.push(`<span class="tag">${escapeHtml(job.tools.join(", "))}</span>`);
       }

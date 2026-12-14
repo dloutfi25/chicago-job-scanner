@@ -129,6 +129,7 @@ body {
 .tag.hybrid { background: #16331f; color: var(--good); }
 .tag.remote-mw { background: #142c45; color: #7cc0ff; }
 .tag.new { background: #4a2f0b; color: var(--new); }
+.tag.growth { background: #3a1f4d; color: #d6a8ff; }
 
 .empty {
   color: var(--muted);
