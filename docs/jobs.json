@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:33:07.290983+00:00",
-  "count": 905,
+  "generated_at": "2026-12-16T06:30:37.629669+00:00",
+  "count": 898,
   "jobs": [
     {
       "title": "Binding Underwriter",
@@ -88,7 +88,20 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:08:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005600098?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=2AFB5F32EEBE3FB63955CFA05F5DA55A1C802190",
+      "url": "https://www.adzuna.com/land/ad/6005600098?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=2AFB5F32EEBE3FB63955CFA05F5DA55A1C802190",
+      "focus": "hybrid_chicago",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "M&A Business Analyst ( Mergers and Acquisitions - IT Integration )",
+      "company": "System One",
+      "location": "Schiller Park, Cook County",
+      "work_mode": "Hybrid",
+      "source": "Adzuna",
+      "posted": "2026-12-15T14:00:51Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/6005335763?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -104,19 +117,6 @@
       "url": "https://www.adzuna.com/details/5996886035?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
       "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "M&A Business Analyst ( Mergers and Acquisitions - IT Integration )",
-      "company": "System One",
-      "location": "Schiller Park, Cook County",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-12-15T14:00:51Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005335763?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
-      "focus": "hybrid_chicago",
-      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -231,7 +231,7 @@
       "source": "Adzuna",
       "posted": "2026-11-03T01:47:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5951475184?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=67AF98E3D8FB2DFC38CA79C78036A144AD7D5DF9",
+      "url": "https://www.adzuna.com/land/ad/5951475184?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=67AF98E3D8FB2DFC38CA79C78036A144AD7D5DF9",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -402,7 +402,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5969144146?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -549,6 +549,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Export Logistics Analyst (Hybrid)",
+      "company": "Baxter International",
+      "location": "Deerfield, Illinois",
+      "work_mode": "Hybrid",
+      "source": "Direct - Baxter International (Workday)",
+      "posted": "Posted Today",
+      "tools": [],
+      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Export-Logistics-Analyst_JR-213795-1",
+      "focus": "hybrid_chicago",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Hybrid Junior Sales Associate - CRE Growth in Chicago",
       "company": "ADP, Inc.",
       "location": "Chicago, IL",
@@ -559,19 +572,6 @@
       "url": "https://jooble.org/jdp/-8734486178187832682",
       "focus": "hybrid_chicago",
       "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "International Operations Coordinator",
-      "company": "Society of Actuaries",
-      "location": "Chicago, IL",
-      "work_mode": "Hybrid",
-      "source": "Jooble",
-      "posted": "2026-12-15T08:44:06.2100000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/8840883225440037581",
-      "focus": "hybrid_chicago",
-      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -653,6 +653,19 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-6567095318391974586",
       "focus": "remote_midwest",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Sales Operations Associate",
+      "company": "Talentoma",
+      "location": "Des Moines, IA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-12T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/7290034884158053456",
+      "focus": "remote_midwest",
       "is_new": true,
       "has_growth_signal": false
     },
@@ -670,6 +683,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Remote Scheduling Coordinator - Entry Level Growth",
+      "company": "Aisles & Abroad",
+      "location": "Lansing, MI",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-12T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-6302252401150974590",
+      "focus": "remote_midwest",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Remote | Experience Scheduling Coordinator | Entry Level",
       "company": "Aisles & Abroad",
       "location": "Michigan, ND",
@@ -678,19 +704,6 @@
       "posted": "2026-12-12T09:13:54.4770000",
       "tools": [],
       "url": "https://jooble.org/jdp/5101491169489808900",
-      "focus": "remote_midwest",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Pharmaceutical Field Sales Representative",
-      "company": "ESR Healthcare",
-      "location": "Elgin, IL",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7092806754558716325",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -709,6 +722,21 @@
       "has_growth_signal": true
     },
     {
+      "title": "Accounts Payable Specialist ",
+      "company": "DV Trading",
+      "location": "Chicago",
+      "work_mode": "Remote",
+      "source": "Direct - DV Trading (Greenhouse)",
+      "posted": "2026-12-01T13:08:07-05:00",
+      "tools": [
+        "Excel (Advanced)"
+      ],
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4756957005",
+      "focus": "remote_midwest",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Data Analyst (Power BI)",
       "company": "Workada",
       "location": "Chicago, Cook County",
@@ -719,7 +747,7 @@
         "Power BI",
         "Tableau"
       ],
-      "url": "https://www.adzuna.com/land/ad/5998654786?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=5E9BF7E9C37D63D28045CE818E9E8E0190B0CCC0",
+      "url": "https://www.adzuna.com/land/ad/5998654786?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=5E9BF7E9C37D63D28045CE818E9E8E0190B0CCC0",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -735,7 +763,7 @@
         "Power BI",
         "Tableau"
       ],
-      "url": "https://www.adzuna.com/land/ad/6000355184?se=8P7feO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=52D1B1519201DA23FA01586FC25F51E1762FFD24",
+      "url": "https://www.adzuna.com/land/ad/6000355184?se=GG-P4vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=52D1B1519201DA23FA01586FC25F51E1762FFD24",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -839,9 +867,9 @@
       "source": "Adzuna",
       "posted": "2026-12-15T10:20:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005187737?se=8L5Phe748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=D89D38B209F546B91AE9EBF1F492324D101DAB67",
+      "url": "https://www.adzuna.com/land/ad/6005187737?se=7G2_7vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=D89D38B209F546B91AE9EBF1F492324D101DAB67",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -923,19 +951,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Sales Account Executive - Remote, 4-Day Work Week",
-      "company": "Wonderlic",
-      "location": "Chicago, Cook County",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-12-15T11:11:29Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005194454?se=5hkuje748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=FDA4A8916621AF79A2433FB28EE0566A16958DC8",
-      "focus": "remote_midwest",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
       "title": "Account Executive",
       "company": "Remarcable",
       "location": "Chicago, Cook County",
@@ -1001,6 +1016,32 @@
       "has_growth_signal": false
     },
     {
+      "title": "Business Analyst \u2013 Oracle CPQ",
+      "company": "Motorola Solutions",
+      "location": "Illinois Remote Work, More...",
+      "work_mode": "Remote",
+      "source": "Direct - Motorola Solutions (Workday)",
+      "posted": "Posted 30+ Days Ago",
+      "tools": [],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-Remote-Work/Business-Analyst---Oracle-CPQ_R69709",
+      "focus": "remote_midwest",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Data Analyst | Customer Journey & Attribution",
+      "company": "Motorola Solutions",
+      "location": "Illinois Remote Work, More...",
+      "work_mode": "Remote",
+      "source": "Direct - Motorola Solutions (Workday)",
+      "posted": "Posted Today",
+      "tools": [],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-Remote-Work/Data-Analyst---Customer-Journey---Attribution_R69818",
+      "focus": "remote_midwest",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Payroll & Billing Clerk (Remote)",
       "company": "Feed My People Food Bank",
       "location": "Chicago, IL",
@@ -1040,27 +1081,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote Work At Home Position For Administrative Assistant Job Seekers",
-      "company": "Maxion Corp",
-      "location": "Elmwood Park, IL",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-6932806388157883887",
-      "focus": "remote_midwest",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Remote Customer Service Representative $45 per hour",
       "company": "GL1",
-      "location": "Lyons, IL",
+      "location": "Melrose Park, IL",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-13T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/535195621830848852",
+      "url": "https://jooble.org/jdp/-6534586924679834717",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -1068,12 +1096,12 @@
     {
       "title": "Remote Customer Service Representative - Product Testing",
       "company": "GLOCPA",
-      "location": "Evanston, IL",
+      "location": "Chicago, IL",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-12T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/6902741116153295300",
+      "url": "https://jooble.org/jdp/2543146649353479274",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -1092,14 +1120,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Accounts Payable Clerk (Part Time)",
-      "company": "Ace Pipe Cleaning",
-      "location": "Chicago, IL",
+      "title": "Financial Analyst - Floorplan & Treasury",
+      "company": "Ferretti Search",
+      "location": "Independence, OH",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
+      "posted": "2026-11-28T03:48:51.3370000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-3752295327239592254",
+      "url": "https://jooble.org/jdp/-6853370086683690949",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -1141,6 +1169,32 @@
       "url": "https://jooble.org/jdp/-2548516053689040251",
       "focus": "remote_midwest",
       "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Remote Reservations & Scheduling Coordinator",
+      "company": "Aisles & Abroad",
+      "location": "Columbus, OH",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-12T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-8615212358075682790",
+      "focus": "remote_midwest",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Data Center Technician",
+      "company": "Jump Trading",
+      "location": "Chicago",
+      "work_mode": "Remote",
+      "source": "Direct - Jump Trading (Greenhouse)",
+      "posted": "2026-12-14T10:10:18-05:00",
+      "tools": [],
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8128771",
+      "focus": "remote_midwest",
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -1222,6 +1276,32 @@
       "has_growth_signal": true
     },
     {
+      "title": "Entry-Level B2B Sales Representative",
+      "company": "Osnova",
+      "location": "Westchester, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-08T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-2767854835243306834",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": true
+    },
+    {
+      "title": "Sales Associate-Travel",
+      "company": "Common Sail Investment Group",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-14T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-124513204968062595",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": true
+    },
+    {
       "title": "Technical Sales Representative - Chicago, IL",
       "company": "Monmouth University",
       "location": "Chicago, IL",
@@ -1244,34 +1324,38 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-7602444613789057727",
       "focus": "other",
-      "is_new": true,
-      "has_growth_signal": true
-    },
-    {
-      "title": "Entry-Level B2B Sales Representative",
-      "company": "Osnova",
-      "location": "Westchester, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-08T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-2767854835243306834",
-      "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": true
     },
     {
       "title": "Full-Time Administrative Assistant",
-      "company": "MCI",
+      "company": "Valor VIP",
       "location": "Miami, FL",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
+      "posted": "2026-12-14T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/7684655695599660407",
+      "url": "https://jooble.org/jdp/1795419957020516349",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": true
+    },
+    {
+      "title": "Junior Data Analyst (Remote)",
+      "company": "Beovexis",
+      "location": "New York, NY",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [
+        "SQL",
+        "Python",
+        "R"
+      ],
+      "url": "https://jooble.org/jdp/-5007455486702318811",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
     },
     {
       "title": "Remote Data Analyst: Reports & Insights",
@@ -1351,19 +1435,6 @@
       "posted": "2026-09-18T06:56:37Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5889143720?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Sales Development Representative (SDR) - Energy Efficiency (Hybrid)",
-      "company": "Ensol Energy Management Solutions",
-      "location": "Deerfield, Lake County",
-      "work_mode": "Hybrid",
-      "source": "Adzuna",
-      "posted": "2026-12-06T22:38:45Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5992848792?se=4hiGiu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=238B2785A051F87CC5CEAA3758EFE5F8F5AFA64D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -1460,6 +1531,32 @@
       "has_growth_signal": false
     },
     {
+      "title": "Entry-level Claims Call Center Specialist",
+      "company": "First Chicago Insurance Company (FCIC)",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-10T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/4672893832931298330",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Entry-Level Outside Sales Representative",
+      "company": "UniFirst",
+      "location": "Melrose Park, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-09-03T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/1521483173245015838",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Administrative & Operations Assistant",
       "company": "Try Our Pallets, Inc.",
       "location": "Maywood, IL",
@@ -1486,19 +1583,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Entry Level Business Analyst",
-      "company": "Data Cloud Merge",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/8997269401914475562",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Research Analyst, Global Modeling Unit",
       "company": "Ipsos",
       "location": "Chicago, IL",
@@ -1519,7 +1603,7 @@
       "source": "Jooble",
       "posted": "2026-11-30T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/6322949831392627805",
+      "url": "https://jooble.org/jdp/8430620365539282502",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -1642,19 +1726,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote Data Entry Clerk / Part Time Entry Level",
-      "company": "AllJobs",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/1717751718048507939",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Remote Data Entry Clerk (Entry Level)",
       "company": "Remote Career",
       "location": "Jacksonville, FL",
@@ -1668,14 +1739,27 @@
       "has_growth_signal": false
     },
     {
+      "title": "Remote Data Entry Clerk / Part Time Entry Level",
+      "company": "AllJobs",
+      "location": "United States",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-11T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/1717751718048507939",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Entry-Level Data Entry Specialist Remote",
       "company": "Maxion Corp LLC",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/1075461591649021440",
+      "url": "https://jooble.org/jdp/4275067178756991609",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -1720,6 +1804,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Remote Junior QA Tester - Web Apps & Bug Reproduction",
+      "company": "Ace IT Careers",
+      "location": "New York, NY",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-808942823682961432",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Junior Data Analyst (Remote)",
       "company": "Arsenault",
       "location": "New York, NY",
@@ -1730,6 +1827,19 @@
       "url": "https://jooble.org/jdp/-4658865489618096230",
       "focus": "remote_us",
       "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Junior Data Analyst (Entry-Level)",
+      "company": "The Joblink",
+      "location": "Myrtle Point, OR",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-15T20:52:09.2370000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-9158760824653077666",
+      "focus": "remote_us",
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -1824,29 +1934,16 @@
       "has_growth_signal": false
     },
     {
-      "title": "Inventory Operations Associate remote",
-      "company": "ESR Healthcare",
-      "location": "United States",
+      "title": "Custody Operations Associate",
+      "company": "Kelmar Associates LLC",
+      "location": "Hathorne, MA",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-2708241493842555395",
+      "url": "https://jooble.org/jdp/4652041250369291180",
       "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Contract Network Operations Associate",
-      "company": "SANA",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/4212545865549946302",
-      "focus": "remote_us",
-      "is_new": false,
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -1897,6 +1994,19 @@
       "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/-3155639484810483893",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Remote Data Entry Clerk / Administrative Assistant Jobs Part Time Entry Level",
+      "company": "Remote Career",
+      "location": "San Antonio, TX",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-15T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-8193970220043363744",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2045,14 +2155,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote | Scheduling Coordinator | Training Provided",
+      "title": "Remote | Entry Level | Scheduling Coordinator",
       "company": "Aisles & Abroad",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-1937530235651532907",
+      "url": "https://jooble.org/jdp/-8366148469486667408",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2066,19 +2176,6 @@
       "posted": "2026-12-14T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/-6357915619259027017",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "IT Support Operations Specialist",
-      "company": "Restaurant365",
-      "location": "Denver, CO",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-08T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-2851600594089337993",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2100,6 +2197,22 @@
       "has_growth_signal": true
     },
     {
+      "title": "Financial Analyst",
+      "company": "Transfr",
+      "location": "Remote",
+      "work_mode": "Remote",
+      "source": "RemoteOK",
+      "posted": "2026-12-10T08:00:53+00:00",
+      "tools": [
+        "SQL",
+        "Excel (Advanced)"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": true
+    },
+    {
       "title": "Threat Research Engineer, Security Factory: Threat Research",
       "company": "GitLab",
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
@@ -2112,6 +2225,36 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "focus": "remote_us",
       "is_new": false,
+      "has_growth_signal": true
+    },
+    {
+      "title": "Research Analyst Intern - Summer 2027",
+      "company": "IMC Trading",
+      "location": "Chicago, United States",
+      "work_mode": "Unknown",
+      "source": "Direct - IMC Trading (Greenhouse)",
+      "posted": "2026-12-15T02:58:24-05:00",
+      "tools": [
+        "Python"
+      ],
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": true
+    },
+    {
+      "title": "Ontologist [gn] | Actian Ontology Lab",
+      "company": "actian",
+      "location": "US Only",
+      "work_mode": "Remote",
+      "source": "RemoteOK",
+      "posted": "2026-12-14T10:20:30+00:00",
+      "tools": [
+        "Python"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922",
+      "focus": "remote_us",
+      "is_new": true,
       "has_growth_signal": true
     },
     {
@@ -2150,7 +2293,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T07:13:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939129726?se=zHCCee748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
+      "url": "https://www.adzuna.com/land/ad/5939129726?se=NFVL4_v48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -2163,7 +2306,7 @@
       "source": "Adzuna",
       "posted": "2026-11-07T08:31:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5957034039?se=zHCCee748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
+      "url": "https://www.adzuna.com/land/ad/5957034039?se=NFVL4_v48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -2702,6 +2845,32 @@
       "has_growth_signal": true
     },
     {
+      "title": "Customer Service Representative",
+      "company": "Beyond Finance",
+      "location": "Remote",
+      "work_mode": "Remote",
+      "source": "Direct - Beyond Finance (Greenhouse)",
+      "posted": "2026-11-06T17:06:02-05:00",
+      "tools": [],
+      "url": "https://job-boards.greenhouse.io/beyondfinance/jobs/7746653",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": true
+    },
+    {
+      "title": "Inside Sales Representative (Remote)",
+      "company": "Beyond Finance",
+      "location": "Remote",
+      "work_mode": "Remote",
+      "source": "Direct - Beyond Finance (Greenhouse)",
+      "posted": "2026-11-30T15:41:51-05:00",
+      "tools": [],
+      "url": "https://job-boards.greenhouse.io/beyondfinance/jobs/7948262",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": true
+    },
+    {
       "title": "Remote Business Data Analyst",
       "company": "Efficus Inc",
       "location": "US",
@@ -2762,7 +2931,7 @@
         "SQL",
         "Power BI"
       ],
-      "url": "https://www.adzuna.com/land/ad/5989981022?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=8DDF0E5FD0EBC6238AAE91B248D3129725156611",
+      "url": "https://www.adzuna.com/land/ad/5989981022?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=8DDF0E5FD0EBC6238AAE91B248D3129725156611",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2824,7 +2993,7 @@
       "tools": [
         "SQL"
       ],
-      "url": "https://www.adzuna.com/land/ad/5996035479?se=ci8onO748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=6292DB36BD4543D2484867A3DACAD495B4D1AA58",
+      "url": "https://www.adzuna.com/land/ad/5996035479?se=HJafBvz48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=6292DB36BD4543D2484867A3DACAD495B4D1AA58",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2875,32 +3044,17 @@
       "has_growth_signal": false
     },
     {
-      "title": "Junior Python Developer",
-      "company": "iPify",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
-      "tools": [
-        "Python"
-      ],
-      "url": "https://jooble.org/jdp/-7040779644472265302",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Business Intelligence Analyst III, Epic Cogito",
       "company": "Sutter Health",
       "location": "Little Rock, AR",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T08:11:59.3470000",
+      "posted": "2026-12-12T00:00:00.0000000",
       "tools": [
         "Power BI",
         "Tableau"
       ],
-      "url": "https://jooble.org/jdp/1965048293096280000",
+      "url": "https://jooble.org/jdp/-7044331339995501999",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2984,7 +3138,7 @@
       "source": "Adzuna",
       "posted": "2026-09-16T01:01:04Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5885659710?se=2Pxbce748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
+      "url": "https://www.adzuna.com/land/ad/5885659710?se=xBjE2vv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2997,7 +3151,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T05:58:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949083501?se=2Pxbce748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
+      "url": "https://www.adzuna.com/land/ad/5949083501?se=xBjE2vv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3010,9 +3164,9 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:04:51Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005583732?se=2Pxbce748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=E4C21C9530FDEE954813B918C54369984D4A57D3",
+      "url": "https://www.adzuna.com/land/ad/6005583732?se=xBjE2vv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=E4C21C9530FDEE954813B918C54369984D4A57D3",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -3146,19 +3300,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "OEM Customer Account Planner",
-      "company": "Mikuni American Corporation",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-03T22:31:37Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5988940957?se=KDBLcu748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=523A8DC957546A346C56DB1592D9A6311731D4B5",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Coordinator of Logistics and Training Administration",
       "company": "Sigma Chi",
       "location": "Evanston, Cook County",
@@ -3218,7 +3359,7 @@
       "source": "Adzuna",
       "posted": "2026-11-21T01:19:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973654787?se=KDBLcu748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=EDD0C616F5CCAC0D6E01ED887542B8F9FB855729",
+      "url": "https://www.adzuna.com/land/ad/5973654787?se=7Mf_2_v48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=EDD0C616F5CCAC0D6E01ED887542B8F9FB855729",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3387,7 +3528,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:05:54Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005589285?se=Ej5gdO748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=82FE1DA840CB5A3B08E16578322872E7E90C3ACB",
+      "url": "https://www.adzuna.com/land/ad/6005589285?se=6mAq3vv48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=82FE1DA840CB5A3B08E16578322872E7E90C3ACB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3673,7 +3814,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T06:26:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949104778?se=YKLZde748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
+      "url": "https://www.adzuna.com/land/ad/5949104778?se=LLjL3_v48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3686,7 +3827,7 @@
       "source": "Adzuna",
       "posted": "2026-09-03T14:31:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5869482008?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
+      "url": "https://www.adzuna.com/land/ad/5869482008?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3699,7 +3840,7 @@
       "source": "Adzuna",
       "posted": "2026-09-02T13:23:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5867410820?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
+      "url": "https://www.adzuna.com/land/ad/5867410820?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3712,7 +3853,7 @@
       "source": "Adzuna",
       "posted": "2025-07-31T18:18:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5330784972?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
+      "url": "https://www.adzuna.com/land/ad/5330784972?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3725,7 +3866,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T04:35:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974890578?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
+      "url": "https://www.adzuna.com/land/ad/5974890578?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3777,7 +3918,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T02:47:50Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990795830?se=vGWCdu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
+      "url": "https://www.adzuna.com/land/ad/5990795830?se=koa04Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3985,7 +4126,7 @@
       "source": "Adzuna",
       "posted": "2026-11-27T07:14:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5980669746?se=zHCCee748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
+      "url": "https://www.adzuna.com/land/ad/5980669746?se=NFVL4_v48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4011,9 +4152,9 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:09:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005604591?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=8846EF1B8E72B3832D66387134B971797EB1117E",
+      "url": "https://www.adzuna.com/land/ad/6005604591?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=8846EF1B8E72B3832D66387134B971797EB1117E",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -4024,7 +4165,7 @@
       "source": "Adzuna",
       "posted": "2026-11-03T23:48:03Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952541713?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
+      "url": "https://www.adzuna.com/land/ad/5952541713?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4037,7 +4178,7 @@
       "source": "Adzuna",
       "posted": "2026-11-20T12:18:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973141718?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
+      "url": "https://www.adzuna.com/land/ad/5973141718?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4050,7 +4191,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T17:42:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998553995?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=2F43FC64C69F60EA4CEA9BC452FF4D555BCA5CCB",
+      "url": "https://www.adzuna.com/land/ad/5998553995?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=2F43FC64C69F60EA4CEA9BC452FF4D555BCA5CCB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4063,9 +4204,9 @@
       "source": "Adzuna",
       "posted": "2026-12-15T13:54:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005333091?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=F6EAE483404335500F4685C84934348C248FCFB9",
+      "url": "https://www.adzuna.com/land/ad/6005333091?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=F6EAE483404335500F4685C84934348C248FCFB9",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -4076,22 +4217,9 @@
       "source": "Adzuna",
       "posted": "2026-10-29T04:10:19Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5945439620?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
+      "url": "https://www.adzuna.com/land/ad/5945439620?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
       "focus": "other",
       "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Business Analyst, Master Data Management",
-      "company": "Green Thumb",
-      "location": "Chicago, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-15T11:13:08Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005200658?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=B35C64768EE7ED64C9D505A4C9D30326F23C74ED",
-      "focus": "other",
-      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -4102,7 +4230,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T13:38:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998245069?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
+      "url": "https://www.adzuna.com/land/ad/5998245069?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4115,7 +4243,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:38:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998410971?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
+      "url": "https://www.adzuna.com/land/ad/5998410971?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -4128,7 +4256,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T10:13:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961761235?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
+      "url": "https://www.adzuna.com/land/ad/5961761235?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4141,7 +4269,7 @@
       "source": "Adzuna",
       "posted": "2026-08-20T23:59:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5850489462?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
+      "url": "https://www.adzuna.com/land/ad/5850489462?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4193,7 +4321,7 @@
       "source": "Adzuna",
       "posted": "2026-10-11T01:38:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5922935369?se=TFGteu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
+      "url": "https://www.adzuna.com/land/ad/5922935369?se=Bj805Pv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4284,7 +4412,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T09:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979758027?se=QrOze-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
+      "url": "https://www.adzuna.com/land/ad/5979758027?se=7vcU5fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4323,7 +4451,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T06:45:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5916796540?se=QrOze-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
+      "url": "https://www.adzuna.com/land/ad/5916796540?se=7vcU5fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4557,7 +4685,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:06:39Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005592631?se=HGanfe748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=BD3EBDA92BC46B933C836E81DB8C151AFEC5878A",
+      "url": "https://www.adzuna.com/land/ad/6005592631?se=jj_C5vv48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=BD3EBDA92BC46B933C836E81DB8C151AFEC5878A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4908,7 +5036,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T01:27:41Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984046796?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=FB98EC1C4AE62B6A1A661B8DD2EE0CD56B892438",
+      "url": "https://www.adzuna.com/land/ad/5984046796?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=FB98EC1C4AE62B6A1A661B8DD2EE0CD56B892438",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4921,7 +5049,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T07:51:28Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984600085?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=068C06AB17CEE4286A6AFCD9A22098A258B43238",
+      "url": "https://www.adzuna.com/land/ad/5984600085?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=068C06AB17CEE4286A6AFCD9A22098A258B43238",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4934,7 +5062,7 @@
       "source": "Adzuna",
       "posted": "2026-10-15T21:29:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5929695178?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=E98FA8E0883494EE8FFB6586392A17FC75EE4150",
+      "url": "https://www.adzuna.com/land/ad/5929695178?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=E98FA8E0883494EE8FFB6586392A17FC75EE4150",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4947,7 +5075,7 @@
       "source": "Adzuna",
       "posted": "2026-12-08T16:47:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5995003506?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=B819567BBADEBBC83CA46BD0A9C514097C940B40",
+      "url": "https://www.adzuna.com/land/ad/5995003506?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B819567BBADEBBC83CA46BD0A9C514097C940B40",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4960,7 +5088,7 @@
       "source": "Adzuna",
       "posted": "2025-05-29T15:47:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5222380966?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
+      "url": "https://www.adzuna.com/land/ad/5222380966?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4973,7 +5101,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T07:27:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5991039579?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
+      "url": "https://www.adzuna.com/land/ad/5991039579?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5129,7 +5257,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T00:56:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999038548?se=QEVvgO748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
+      "url": "https://www.adzuna.com/land/ad/5999038548?se=PNSQ6fv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5207,7 +5335,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:08:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005601416?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=B74E70020089EE820C8DFA2550341A96F5BD1650",
+      "url": "https://www.adzuna.com/land/ad/6005601416?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B74E70020089EE820C8DFA2550341A96F5BD1650",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -5220,7 +5348,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T10:19:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005186547?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=A590D1F7CD0506692EA110FB30291A6AC7BFBD85",
+      "url": "https://www.adzuna.com/land/ad/6005186547?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=A590D1F7CD0506692EA110FB30291A6AC7BFBD85",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5233,9 +5361,9 @@
       "source": "Adzuna",
       "posted": "2026-12-15T11:15:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005219096?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=B6B1939C03DA87F78C8313DB2611D886430873C3",
+      "url": "https://www.adzuna.com/land/ad/6005219096?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=B6B1939C03DA87F78C8313DB2611D886430873C3",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -5246,7 +5374,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T00:48:04Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5997006184?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=24D3384FB713C02411BA59D6392F0739EF24A6DC",
+      "url": "https://www.adzuna.com/land/ad/5997006184?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=24D3384FB713C02411BA59D6392F0739EF24A6DC",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5259,7 +5387,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T08:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939246920?se=tEUSgu748RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=D8E445AC18C4C12DE5AED3ED6405C580A0FF0C91",
+      "url": "https://www.adzuna.com/land/ad/5939246920?se=gJ1F6_v48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=D8E445AC18C4C12DE5AED3ED6405C580A0FF0C91",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5389,7 +5517,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T10:09:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979795972?se=qrKeg-748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
+      "url": "https://www.adzuna.com/land/ad/5979795972?se=SkLp7Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5428,7 +5556,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T01:31:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5969937053?se=qrKeg-748RGtweL-RusKcA&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
+      "url": "https://www.adzuna.com/land/ad/5969937053?se=SkLp7Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -5545,7 +5673,7 @@
       "source": "Adzuna",
       "posted": "2026-09-26T10:25:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5899766822?se=8L5Phe748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
+      "url": "https://www.adzuna.com/land/ad/5899766822?se=7G2_7vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5753,7 +5881,7 @@
       "source": "Adzuna",
       "posted": "2026-11-13T05:15:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5964353122?se=8L5Phe748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
+      "url": "https://www.adzuna.com/land/ad/5964353122?se=7G2_7vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5766,7 +5894,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T08:10:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933312928?se=8L5Phe748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
+      "url": "https://www.adzuna.com/land/ad/5933312928?se=7G2_7vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5779,7 +5907,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T01:12:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961219102?se=8L5Phe748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
+      "url": "https://www.adzuna.com/land/ad/5961219102?se=7G2_7vv48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5805,7 +5933,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:07:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005596307?se=2EE-hu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=2440AF22E31B48D376177F9F21D15ADDF83A24A8",
+      "url": "https://www.adzuna.com/land/ad/6005596307?se=FNe57_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=2440AF22E31B48D376177F9F21D15ADDF83A24A8",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5818,7 +5946,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T07:18:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984557827?se=2EE-hu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=B6DE33E057F3DC77417531FE6ABD911D935DBE18",
+      "url": "https://www.adzuna.com/land/ad/5984557827?se=FNe57_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=B6DE33E057F3DC77417531FE6ABD911D935DBE18",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5831,7 +5959,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T21:57:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5950125397?se=2EE-hu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=368085B632D0789A1DF470A37ADF15F4273E6AC5",
+      "url": "https://www.adzuna.com/land/ad/5950125397?se=FNe57_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=368085B632D0789A1DF470A37ADF15F4273E6AC5",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5857,7 +5985,7 @@
       "source": "Adzuna",
       "posted": "2025-06-10T06:43:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242521728?se=GhgRh-748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
+      "url": "https://www.adzuna.com/land/ad/5242521728?se=On2h8Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5870,7 +5998,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T09:00:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933354359?se=GhgRh-748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
+      "url": "https://www.adzuna.com/land/ad/5933354359?se=On2h8Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5896,7 +6024,7 @@
       "source": "Adzuna",
       "posted": "2026-09-22T08:22:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5893945766?se=GhgRh-748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
+      "url": "https://www.adzuna.com/land/ad/5893945766?se=On2h8Pv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6275,19 +6403,6 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5963236255?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Dealer Development Sales Representative",
-      "company": "Bath Maxx",
-      "location": "Bensenville, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-07T22:38:55Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5994015497?se=4hiGiu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=A827E9289B062387328C2E1311070A565EA1019E",
-      "focus": "other",
       "is_new": false,
       "has_growth_signal": false
     },
@@ -6396,14 +6511,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Territory Business Development Representative (Outside B2B)",
-      "company": "ArtVidar LLC",
-      "location": "Elk Grove Village, Cook County",
+      "title": "NEW GRAD: Sales Development Representative",
+      "company": "Fooda",
+      "location": "Chicago, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-12-08T22:40:08Z",
+      "posted": "2026-09-30T19:02:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5995345882?se=1ldhi-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=9C599F77136C574CBF1C621838DE0FDD05D556DD",
+      "url": "https://www.adzuna.com/details/5904305926?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6481,7 +6596,7 @@
       "source": "Adzuna",
       "posted": "2025-11-12T06:59:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5491814684?se=1ldhi-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
+      "url": "https://www.adzuna.com/land/ad/5491814684?se=nq9b9fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6678,7 +6793,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6005104307?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -6786,40 +6901,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Inside Sales Representative",
-      "company": "XENON ARC INC",
-      "location": "Des Plaines, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-08T15:55:54Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5958487089?se=0kQ7jO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=6411462D78D8C29B67E8E56E0907A788BB6B43CD",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Inside Sales Representative",
-      "company": "STONECUTTERS INC",
-      "location": "Glenview, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-10T22:49:07Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998889952?se=0kQ7jO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=C3D0AB7AD9187722D5CE60EA027FCB7447359096",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Inside Sales Representative",
-      "company": "Chicago Division - USHA ",
+      "title": "Business Development Representative",
+      "company": "Filevine",
       "location": "Chicago, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-11-22T00:24:06Z",
+      "posted": "2024-09-07T09:08:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974689113?se=0kQ7jO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=0E8A14171CFFFB874BABD768236FCFE68B361B22",
+      "url": "https://www.adzuna.com/details/4855918037?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6898,6 +6987,32 @@
       "posted": "2026-11-25T05:09:24Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5978199409?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Inside Sales Representative",
+      "company": "STONECUTTERS INC",
+      "location": "Glenview, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-10T22:49:07Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5998889952?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Inside Sales Representative",
+      "company": "XENON ARC INC",
+      "location": "Des Plaines, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-08T15:55:54Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5958487089?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7046,6 +7161,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Inside Sales Representative",
+      "company": "Chicago Division - USHA ",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-22T00:24:06Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5974689113?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Service Inside Sales Representative",
       "company": "Natus Sensory",
       "location": "Schaumburg, Cook County",
@@ -7150,19 +7278,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Account Executive Outside Sales",
-      "company": "IMAGETEC LP",
-      "location": "Naperville, DuPage County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-02T22:32:17Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5987166187?se=5hkuje748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=FE1052CB5E7061826B79D4774B95FF6DF289111D",
-      "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
       "title": "Regional Account Executive",
       "company": "Hattori Hanzo Shears",
       "location": "Chicago, Cook County",
@@ -7170,7 +7285,7 @@
       "source": "Adzuna",
       "posted": "2026-11-21T03:56:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973887787?se=5hkuje748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=7BE05C5CAF6B4038FA85C3DF1958052D6B69BA7D",
+      "url": "https://www.adzuna.com/land/ad/5973887787?se=2nxQ9_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=7BE05C5CAF6B4038FA85C3DF1958052D6B69BA7D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7183,7 +7298,7 @@
       "source": "Adzuna",
       "posted": "2026-11-16T22:04:14Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5968468756?se=5hkuje748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
+      "url": "https://www.adzuna.com/land/ad/5968468756?se=2nxQ9_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7196,7 +7311,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T15:32:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996472798?se=5hkuje748RGl_vrPn8qDXg&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
+      "url": "https://www.adzuna.com/land/ad/5996472798?se=2nxQ9_v48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7510,7 +7625,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5978437426?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -7523,59 +7638,33 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5911755867?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "GNC Sales Associate",
-      "company": "GNC - Tinley Park",
-      "location": "Tinley Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-09T22:46:10Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996820005?se=LOdFj-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=F218AF81017BA78A02A11ECF3B64223EE1D63CD1",
-      "focus": "other",
       "is_new": false,
       "has_growth_signal": false
     },
     {
-      "title": "Redvanly | Sales Associate",
-      "company": "REDVANLY HIGHLAND PARK IL",
-      "location": "Highland Park, Lake County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-08T10:47:30Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5994730359?se=LOdFj-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=DE0AE0D6B8A0A7666C96EAC637D0A16DEC6AA1AC",
-      "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "A Retail Sales Associate for Evanston",
-      "company": "The UPS Store",
+      "title": "Account Executive",
+      "company": "Roku",
       "location": "Chicago, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-12-10T22:47:05Z",
+      "posted": "2026-12-12T04:02:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998881414?se=LOdFj-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=3408A21518EC313ABECABB6D134A84F6207916D6",
+      "url": "https://www.adzuna.com/details/6000938142?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": false,
+      "is_new": true,
       "has_growth_signal": false
     },
     {
-      "title": "Retail Sales Associate",
-      "company": "Cash America Pawn",
-      "location": "Franklin Park, Cook County",
+      "title": "Sales Associate",
+      "company": "LINDT & SPRUNGLI",
+      "location": "Schaumburg, Cook County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-12-11T01:50:27Z",
+      "posted": "2026-12-12T12:16:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5999143759?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/land/ad/6001469872?se=ONhE-fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=484E0FF486F4228EA01AD5C07C210CD819F8C17B",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -7586,7 +7675,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T02:00:20Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003319798?se=LOdFj-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=7CE550F397B4940D1E0F56A6FAA8B78F7EE59D3C",
+      "url": "https://www.adzuna.com/land/ad/6003319798?se=ONhE-fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=7CE550F397B4940D1E0F56A6FAA8B78F7EE59D3C",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7594,14 +7683,53 @@
     {
       "title": "Retail Sales Associate",
       "company": "On Time Hire",
-      "location": "Indian Head Park, Cook County",
+      "location": "Naperville, DuPage County",
       "work_mode": "Unknown",
       "source": "Adzuna",
-      "posted": "2026-12-07T16:53:21Z",
+      "posted": "2026-12-09T10:50:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/5993709392?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/5996215090?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Retail Sales Associate",
+      "company": "LINDT & SPRUNGLI",
+      "location": "Schaumburg, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-12T12:11:14Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/6001467108?se=ONhE-fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=0B615B094B20A436C690456114B2D67DA9A076DE",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Retail Paint Sales Associate",
+      "company": "Sherwin Williams",
+      "location": "Glenview, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-24T06:57:47Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5977090160?se=ONhE-fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=9F983E764A01D808FE39F0E2F586277F760E6D55",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "PT Sales Associate - Orland Square",
+      "company": "Baseball Lifestyle 101",
+      "location": "Orland Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-03T15:00:44Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5988522335?se=ONhE-fv48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=A13F9BC394C15CFD10B96363217BEBD690A11D17",
+      "focus": "other",
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -8021,19 +8149,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Work from Home Data Entry Clerk",
-      "company": "Toward Jobs",
-      "location": "Chesapeake, Chesapeake City",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-10-31T23:19:00Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5948579134?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Remote Travel Logistics Coordinator",
       "company": "Hallford Travels",
       "location": "Springdale, Washington County",
@@ -8158,7 +8273,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T07:55:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975018714?se=ci8onO748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
+      "url": "https://www.adzuna.com/land/ad/5975018714?se=HJafBvz48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8197,7 +8312,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:17:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999716044?se=QLzQne748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
+      "url": "https://www.adzuna.com/land/ad/5999716044?se=eCxWCPz48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8223,7 +8338,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:36:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998405519?se=QLzQne748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
+      "url": "https://www.adzuna.com/land/ad/5998405519?se=eCxWCPz48RGY49W9eHnAkg&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8262,7 +8377,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T06:49:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989452273?se=snVUnu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
+      "url": "https://www.adzuna.com/land/ad/5989452273?se=zHMZCfz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8275,7 +8390,7 @@
       "source": "Adzuna",
       "posted": "2026-12-06T08:15:39Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5992369508?se=snVUnu748RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=DC7413986CCB819234F5946BCBE3522A3A7F264A",
+      "url": "https://www.adzuna.com/land/ad/5992369508?se=zHMZCfz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=DC7413986CCB819234F5946BCBE3522A3A7F264A",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8366,7 +8481,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:20:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999729278?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
+      "url": "https://www.adzuna.com/land/ad/5999729278?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8379,7 +8494,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T08:21:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003774512?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
+      "url": "https://www.adzuna.com/land/ad/6003774512?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8418,7 +8533,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T08:08:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961615794?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
+      "url": "https://www.adzuna.com/land/ad/5961615794?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8431,7 +8546,7 @@
       "source": "Adzuna",
       "posted": "2026-08-11T22:03:31Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5837592522?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
+      "url": "https://www.adzuna.com/land/ad/5837592522?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8444,7 +8559,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T15:15:39Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989972026?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
+      "url": "https://www.adzuna.com/land/ad/5989972026?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8457,7 +8572,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T00:05:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5915335739?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
+      "url": "https://www.adzuna.com/land/ad/5915335739?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8483,7 +8598,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T15:17:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989977607?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
+      "url": "https://www.adzuna.com/land/ad/5989977607?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8496,7 +8611,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T23:19:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990463350?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
+      "url": "https://www.adzuna.com/land/ad/5990463350?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8509,7 +8624,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T01:16:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990623751?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=64BFB470974AD4CDDA9345ED9C338F3FBCD234E3",
+      "url": "https://www.adzuna.com/land/ad/5990623751?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=64BFB470974AD4CDDA9345ED9C338F3FBCD234E3",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8522,7 +8637,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T13:32:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996370156?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
+      "url": "https://www.adzuna.com/land/ad/5996370156?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8535,7 +8650,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T01:54:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999149793?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
+      "url": "https://www.adzuna.com/land/ad/5999149793?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8561,7 +8676,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T08:15:56Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5991124457?se=ZtpEn-748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=290AE783BBFE14E337FBA63323BC6CB4D5605A06",
+      "url": "https://www.adzuna.com/land/ad/5991124457?se=NK0rCvz48RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=290AE783BBFE14E337FBA63323BC6CB4D5605A06",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8678,7 +8793,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:36:17Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998053202?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=A35AD89C5A0F419F108A1175AE3AAE35C8F1B0FC",
+      "url": "https://www.adzuna.com/land/ad/5998053202?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=A35AD89C5A0F419F108A1175AE3AAE35C8F1B0FC",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8704,7 +8819,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:39:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998060366?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=84089F00052B6B39D15BF1909C9EC31E011043FD",
+      "url": "https://www.adzuna.com/land/ad/5998060366?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=84089F00052B6B39D15BF1909C9EC31E011043FD",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8743,7 +8858,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T20:05:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005585528?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=D9730F28ACEC092DB094A62C8CFB9EFC4CDFD02D",
+      "url": "https://www.adzuna.com/land/ad/6005585528?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=D9730F28ACEC092DB094A62C8CFB9EFC4CDFD02D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8756,7 +8871,7 @@
       "source": "Adzuna",
       "posted": "2024-12-27T18:27:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/4990594292?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
+      "url": "https://www.adzuna.com/land/ad/4990594292?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8782,7 +8897,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:39:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998060354?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
+      "url": "https://www.adzuna.com/land/ad/5998060354?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8795,7 +8910,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T19:42:28Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998729166?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=F9643FB130E6C5BAB70315C7062FAE866A5B92B2",
+      "url": "https://www.adzuna.com/land/ad/5998729166?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=F9643FB130E6C5BAB70315C7062FAE866A5B92B2",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8808,7 +8923,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T08:17:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975079349?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
+      "url": "https://www.adzuna.com/land/ad/5975079349?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8821,7 +8936,7 @@
       "source": "Adzuna",
       "posted": "2026-11-04T08:16:41Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952973070?se=aIQ-pO748RGqHfzX757Zeg&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
+      "url": "https://www.adzuna.com/land/ad/5952973070?se=mqSgD_z48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9029,7 +9144,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T21:43:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6000487628?se=xGIvpu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
+      "url": "https://www.adzuna.com/land/ad/6000487628?se=7P9KEvz48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9094,7 +9209,7 @@
       "source": "Adzuna",
       "posted": "2026-10-21T07:18:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5936590575?se=0hwBqO748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=7A0B14B2577D06991C42999F16E042B0CEC9F167",
+      "url": "https://www.adzuna.com/land/ad/5936590575?se=ZAtSFPz48RG5bK-i6wAoLA&utm_medium=api&utm_source=b354293d&v=7A0B14B2577D06991C42999F16E042B0CEC9F167",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9289,7 +9404,7 @@
       "source": "Adzuna",
       "posted": "2026-05-13T03:59:17Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5727840745?se=lBzXq-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=DC88126D2E272094918850C1E8D805D0CFBCFD8C",
+      "url": "https://www.adzuna.com/land/ad/5727840745?se=0gxXGPz48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=DC88126D2E272094918850C1E8D805D0CFBCFD8C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9302,7 +9417,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T07:47:33Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961587100?se=lBzXq-748RGNl7DnYvKVwQ&utm_medium=api&utm_source=b354293d&v=DFB4219E1A879A03F1D5C3F64CA24E6DE3472A83",
+      "url": "https://www.adzuna.com/land/ad/5961587100?se=0gxXGPz48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=DFB4219E1A879A03F1D5C3F64CA24E6DE3472A83",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9388,12 +9503,12 @@
     {
       "title": "Fully Remote Account Executive",
       "company": "Stratford Davis",
-      "location": "Seybold, Miami-Dade County",
+      "location": "Reno, Washoe County",
       "work_mode": "Remote",
       "source": "Adzuna",
       "posted": "2026-12-14T14:19:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/details/6003991215?utm_medium=api&utm_source=b354293d",
+      "url": "https://www.adzuna.com/details/6003991210?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9516,6 +9631,84 @@
       "has_growth_signal": false
     },
     {
+      "title": "Associate Sales Representative, CRM (New Braunfels, TX)",
+      "company": "Abbott Laboratories",
+      "location": "United States - Texas - Remote",
+      "work_mode": "Remote",
+      "source": "Direct - Abbott Laboratories (Workday)",
+      "posted": "Posted 30+ Days Ago",
+      "tools": [],
+      "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers2/job/United-States---Texas---Remote/Associate-Sales-Representative--CRM--New-Braunfels--TX-_31152123",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Motorola Solutions",
+      "location": "Ontario Remote Work",
+      "work_mode": "Remote",
+      "source": "Direct - Motorola Solutions (Workday)",
+      "posted": "Posted 15 Days Ago",
+      "tools": [],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ontario-Remote-Work/Data-Analyst_R70437",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Bilingual Enterprise Account Executive (Key Accounts-Mandarin, English)",
+      "company": "Chowbus",
+      "location": "Los Angeles, California, United States",
+      "work_mode": "Remote",
+      "source": "Direct - Chowbus (Greenhouse)",
+      "posted": "2026-11-20T00:45:43-05:00",
+      "tools": [],
+      "url": "https://job-boards.greenhouse.io/chowbus/jobs/8206191003",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "IT Auditor",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted 6 Days Ago",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/IT-Auditor_261712",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Advanced IT Business Analyst",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted 8 Days Ago",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Advanced-IT-Business-Analyst_262299",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Strategy Business Analyst - WLF",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted Yesterday",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Strategy-Business-Analyst---WLF_262332",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "1st Shift Shipping and Receiving",
       "company": "All About Personnel",
       "location": "Melrose Park, IL",
@@ -9542,32 +9735,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Logistics Coordinator",
-      "company": "Weee!",
-      "location": "La Grange, IL",
-      "work_mode": "On-site",
-      "source": "Jooble",
-      "posted": "2026-12-15T09:52:08.5830000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-8739427833689718111",
-      "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Warehouse Clerk - Weekend Day Shift",
-      "company": "Crane WW",
-      "location": "La Grange, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-14T21:21:52.4800000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7192439239457257656",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Warehouse Clerk",
       "company": "Eckerd Youth Alternatives",
       "location": "Chicago, IL",
@@ -9581,27 +9748,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Warehouse Clerk",
-      "company": "Ryder",
-      "location": "Chicago, IL",
+      "title": "Warehouse Clerk - Weekend Day Shift",
+      "company": "Crane WW",
+      "location": "La Grange, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-14T21:21:52.4800000",
       "tools": [],
-      "url": "https://jooble.org/jdp/8914128560226304151",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Warehouse Clerk (1st Shift only)",
-      "company": "Pure's Food Specialties Inc",
-      "location": "Melrose Park, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1643770299016157757",
+      "url": "https://jooble.org/jdp/-7192439239457257656",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -9703,9 +9857,22 @@
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-2649726022268639277",
+      "url": "https://jooble.org/jdp/-3184826374393512049",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Data Analyst, Identification Accuracy",
+      "company": "Fingerprint",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-12T09:22:14.3530000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/6078967480229086250",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -9724,32 +9891,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Data Analyst, Identification Accuracy",
-      "company": "Fingerprint",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-12T09:22:14.3530000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/6078967480229086250",
-      "focus": "other",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Data Analyst",
-      "company": "National Association of Realtors",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/1408610084386097495",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Data analyst",
       "company": "Trilyon, Inc.",
       "location": "Chicago, IL",
@@ -9758,19 +9899,6 @@
       "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/3032757977687259584",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Software Technology Inc",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/8454065361507341668",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -9789,19 +9917,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Business Intelligence Analyst II",
-      "company": "Samprasoft",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-2971767321759964065",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Business Intelligence Analyst",
       "company": "EDP",
       "location": "Chicago, IL",
@@ -9810,19 +9925,6 @@
       "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/1292805491470946673",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Accounts Payable Clerk",
-      "company": "Staff Financial Group",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-3406145138964136585",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -9881,6 +9983,19 @@
     },
     {
       "title": "Accounts Payable Clerk",
+      "company": "Staff Financial Group",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-12T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-3406145138964136585",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Accounts Payable Clerk",
       "company": "Friend Family Health Center Inc",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
@@ -9928,7 +10043,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/8357276550238562142",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -9966,32 +10081,6 @@
       "posted": "2026-12-13T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/2275972767407538061",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Accounting Clerk",
-      "company": "Justice Cannabis Co.",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7939268656811309104",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Automotive Accounting Clerk",
-      "company": "Murgado Automotive Group",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1229417097855094009",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10062,6 +10151,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Technical Consultant/ Dedicated Safety Management System Auditor",
+      "company": "Liberty Mutual",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-14T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/7852931685804663369",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Payroll Clerk",
       "company": "MV Transportation",
       "location": "Chicago, IL",
@@ -10106,9 +10208,9 @@
       "location": "Oak Brook, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-12T08:07:41.9900000",
+      "posted": "2026-12-12T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/6144077048910662323",
+      "url": "https://jooble.org/jdp/-1139668262097695278",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10153,6 +10255,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Brokerage Operations Associate",
+      "company": "Vouch",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-2219006703826737389",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Seasonal Operations Associate (BOH)",
       "company": "Neiman Marcus",
       "location": "Oak Brook, IL",
@@ -10179,27 +10294,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Brokerage Operations Associate",
-      "company": "Vouch",
-      "location": "Chicago, IL",
+      "title": "Operations Associate",
+      "company": "LVMH",
+      "location": "Oak Brook, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-14T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-2219006703826737389",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Seasonal Operations Associate",
-      "company": "Crate and Barrel",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-9178368244965977688",
+      "url": "https://jooble.org/jdp/-5623540858274286987",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10219,6 +10321,19 @@
     },
     {
       "title": "Seasonal Operations Associate",
+      "company": "Crate and Barrel",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-9178368244965977688",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Seasonal Operations Associate",
       "company": "Crate&Barrel",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
@@ -10226,19 +10341,6 @@
       "posted": "2026-12-13T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/-8330151645326777662",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Operations Associate",
-      "company": "LVMH",
-      "location": "Oak Brook, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-5623540858274286987",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10270,40 +10372,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Strategy & Operations Associate",
-      "company": "Beyond Finance, Inc.",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/5824848532889762671",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Operations Associate",
-      "company": "Crate and Barrel",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-15T13:51:37.8830000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-582622499582647520",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Operations Associate - 8148 S. Cicero Ave",
+      "title": "Operations Associate - North Riverside Mall",
       "company": "JCPenney",
-      "location": "Burbank, IL",
+      "location": "Riverside, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-15T01:56:01.1370000",
+      "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-1760156798973823730",
+      "url": "https://jooble.org/jdp/8253506433350737407",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10322,29 +10398,29 @@
       "has_growth_signal": false
     },
     {
-      "title": "Operations Associate - North Riverside Mall",
+      "title": "Operations Associate - 8148 S. Cicero Ave",
       "company": "JCPenney",
-      "location": "Riverside, IL",
+      "location": "Burbank, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
+      "posted": "2026-12-15T01:56:01.1370000",
       "tools": [],
-      "url": "https://jooble.org/jdp/8253506433350737407",
+      "url": "https://jooble.org/jdp/-1760156798973823730",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
     },
     {
-      "title": "Operations Associate, Cicero, #297",
-      "company": "Gopuff",
+      "title": "Operations Associate",
+      "company": "Crate and Barrel",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
+      "posted": "2026-12-15T13:51:37.8830000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-6460425701245293349",
+      "url": "https://jooble.org/jdp/-582622499582647520",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10358,6 +10434,19 @@
       "url": "https://jooble.org/jdp/-7058909976285313856",
       "focus": "other",
       "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Operations Associate, Bucktown, #15",
+      "company": "Gopuff",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-15T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/7309159691393985417",
+      "focus": "other",
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -10383,20 +10472,20 @@
       "tools": [],
       "url": "https://jooble.org/jdp/1312782398011688054",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
-      "title": "Salesforce CRM Operations Analyst",
-      "company": "Herzing University",
+      "title": "Operations Analyst",
+      "company": "Walker-Miller Energy Services",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
+      "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/1207522284257665575",
+      "url": "https://jooble.org/jdp/8934800180910176217",
       "focus": "other",
-      "is_new": false,
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -10408,19 +10497,6 @@
       "posted": "2026-12-13T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/1740368667356035854",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Risk Operations Analyst - Restricted Business Operations",
-      "company": "Stripe",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-3498251954367193536",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10500,19 +10576,6 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-8836221716942968075",
       "focus": "remote_us",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Account Logistics Coordinator",
-      "company": "Convelio",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T10:15:04.3870000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/4261110086825168227",
-      "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
     },
@@ -10543,14 +10606,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Logistics Coordinator",
-      "company": "WorkBetterNow",
+      "title": "American Airlines Logistics Coordinator (Remote)",
+      "company": "TradeJobsWorkforce",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-15T09:56:21.2930000",
+      "posted": "2026-12-15T21:08:38.3630000",
       "tools": [],
-      "url": "https://jooble.org/jdp/8560586659078008757",
+      "url": "https://jooble.org/jdp/-9205377622789806814",
       "focus": "remote_us",
       "is_new": true,
       "has_growth_signal": false
@@ -10673,58 +10736,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Junior Data Analyst",
-      "company": "Openroles",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-5635953992324301628",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Junior Data Analyst - Latin America",
-      "company": "Enveritas",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/7577172379315132848",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Junior Data Analyst (Remote)",
-      "company": "Beovexis",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-5007455486702318811",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Remote Junior Data Analyst",
-      "company": "Angenex",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-5953756502283544762",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Remote Junior Data Analyst",
       "company": "Naukri Mitra",
       "location": "New York, NY",
@@ -10764,27 +10775,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote Junior QA Tester - Web Apps & Bug Reproduction",
-      "company": "Ace IT Careers",
-      "location": "New York, NY",
+      "title": "Training Data Analyst (aka ASA of Compliance)",
+      "company": "Apidel Technologies",
+      "location": "Clinton, TN",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-04T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-808942823682961432",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Business Intelligence Analyst",
-      "company": "Johns Hopkins Medicine",
-      "location": "Hanover, MD",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-3629791297649105114",
+      "url": "https://jooble.org/jdp/3056081892895197913",
       "focus": "remote_us",
       "is_new": true,
       "has_growth_signal": false
@@ -10803,19 +10801,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Junior Account Executive (Remote)",
-      "company": "Pro Talent HR",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/837359479739739685",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Business Analyst Data Analyst",
       "company": "KCG",
       "location": "Newport Beach, CA",
@@ -10825,7 +10810,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-172146454504578425",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10838,20 +10823,33 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-4802243004162739786",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
       "title": "Accounts Payable Clerk",
-      "company": "Simera",
-      "location": "United States",
+      "company": "Remote Jobs",
+      "location": "Albany, NY",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-15T20:58:34.8770000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-6441439052463438295",
+      "url": "https://jooble.org/jdp/-5112477461546091261",
       "focus": "remote_us",
-      "is_new": false,
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Accounts Payable Clerk BZ",
+      "company": "Simera",
+      "location": "San Francisco, CA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-7255890212271577542",
+      "focus": "remote_us",
+      "is_new": true,
       "has_growth_signal": false
     },
     {
@@ -10933,6 +10931,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Remote Payment Operations Specialist - Data & Disputes",
+      "company": "FastSpring",
+      "location": "United States",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-15T21:19:59.7900000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-6864792649753478627",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Operations Coordinator: III",
       "company": "Robert Half",
       "location": "Richmond, VA",
@@ -10967,19 +10978,6 @@
       "posted": "2026-11-24T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/4449828938444819856",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Remote Operations Coordinator",
-      "company": "Jobs for Humanity",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/34624547812708497",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11059,7 +11057,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/4630042363830668286",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11072,7 +11070,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/125780192908246007",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11102,19 +11100,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Administrative Assistant 2",
-      "company": "Alaska Manufacturing Extension Partnership Inc",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T09:44:57.9600000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-2114611072410861782",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Remote Virtual Assistant | Organized Admin & Scheduling",
       "company": "Thrift McLemore",
       "location": "Atlanta, GA",
@@ -11136,6 +11121,19 @@
       "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/-4931498352664907298",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Real Estate Virtual Assistant",
+      "company": "Expert VA",
+      "location": "United States",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/1597374623404315611",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11168,13 +11166,13 @@
     },
     {
       "title": "Real Estate Virtual Assistant",
-      "company": "Expert VA",
+      "company": "Assist World",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/1597374623404315611",
+      "url": "https://jooble.org/jdp/-4042034736844576354",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11189,18 +11187,18 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-1349908824120065019",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
-      "title": "Real Estate Virtual Assistant",
-      "company": "Assist World",
-      "location": "United States",
+      "title": "Bilingual Virtual Assistant (EN + ES/PT) - Remote",
+      "company": "Remote Insurance Team LLC",
+      "location": "New York, NY",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-11T00:00:00.0000000",
+      "posted": "2026-12-14T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-4042034736844576354",
+      "url": "https://jooble.org/jdp/7510263796047695230",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11232,32 +11230,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Bilingual Virtual Assistant (EN + ES/PT) - Remote",
-      "company": "Remote Insurance Team LLC",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/7510263796047695230",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "100% Remote Executive Assistant/Virtual Assistant",
-      "company": "BELAY",
-      "location": "Roswell, GA",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-01T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1613899526126556964",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Bilingual Virtual Assistant (English & Spanish / Portuguese)",
       "company": "Remote Insurance Team LLC",
       "location": "New York, NY",
@@ -11271,29 +11243,42 @@
       "has_growth_signal": false
     },
     {
-      "title": "Virtual Assistant for a Content-Driven Brand (Podcast, Events & Social Media)",
-      "company": "Gentask Virtual Assistance Services",
+      "title": "Remote Bookkeeping Virtual Assistant - Detail-Driven & Trusted",
+      "company": "Rise Up Kings",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
+      "posted": "2026-12-15T20:45:13.1130000",
       "tools": [],
-      "url": "https://jooble.org/jdp/7637255180134085161",
+      "url": "https://jooble.org/jdp/-6316503852305505975",
       "focus": "remote_us",
       "is_new": true,
       "has_growth_signal": false
     },
     {
-      "title": "Virtual Assistant (Marketing & Business Support)",
-      "company": "Jobs for Humanity",
-      "location": "United States",
+      "title": "Mage Technology is Hiring a Remote Virtual Administrative Assistant",
+      "company": "Sentinel Digest",
+      "location": "New York, NY",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
+      "posted": "2026-12-11T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/6595569577013127868",
+      "url": "https://jooble.org/jdp/8452601481022971000",
       "focus": "remote_us",
       "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "100% Remote Executive Assistant/Virtual Assistant",
+      "company": "BELAY",
+      "location": "Roswell, GA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-01T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-1613899526126556964",
+      "focus": "remote_us",
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11323,27 +11308,27 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote Office Assistant / Virtual Administrative Assistant",
-      "company": "Redline Marketing & Dezign",
-      "location": "Chandler, AZ",
+      "title": "Virtual Administrative Assistant \u2014 Remote",
+      "company": "Davina Group Industrial Supply",
+      "location": "Tucson, AZ",
       "work_mode": "Remote",
       "source": "Jooble",
-      "posted": "2026-12-12T09:14:10.6530000",
+      "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/5974030063494762241",
+      "url": "https://jooble.org/jdp/-5864816736437569184",
       "focus": "remote_us",
-      "is_new": false,
+      "is_new": true,
       "has_growth_signal": false
     },
     {
-      "title": "Customer Service Representative (Part Time)",
+      "title": "Customer Service Representative (Part-time)",
       "company": "USASJB",
       "location": "United States",
       "work_mode": "Remote",
       "source": "Jooble",
       "posted": "2026-12-13T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/8765326908068552253",
+      "url": "https://jooble.org/jdp/-8590081683534000864",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11375,6 +11360,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "EMR Customer Support Specialist",
+      "company": "Empath Health",
+      "location": "New York, NY",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-15T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/319176261123921990",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Customer Support Specialist I/II - Remote Options",
       "company": "The Toro Company",
       "location": "Abilene, TX",
@@ -11388,14 +11386,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "EMR Customer Support Specialist",
-      "company": "Empath Health",
-      "location": "New York, NY",
+      "title": "Customer Support Specialist Remote, Up to $70K",
+      "company": "Arsenault",
+      "location": "Phoenix, AZ",
       "work_mode": "Remote",
       "source": "Jooble",
       "posted": "2026-12-15T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/319176261123921990",
+      "url": "https://jooble.org/jdp/-1105970440983971044",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11414,19 +11412,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Remote Reservations & Scheduling Coordinator",
-      "company": "Aisles & Abroad",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/142095278657830040",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "CareIQ Scheduling Coordinator I",
       "company": "CorVel",
       "location": "United States",
@@ -11435,6 +11420,71 @@
       "posted": "2026-12-14T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/4232945353153307157",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Remote Travel Scheduling Coordinator",
+      "company": "Careers In Travel | Destination Planners",
+      "location": "New York, NY",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-12T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-7729342000053576150",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Scheduling Coordinator (Atlanta)",
+      "company": "Ennoble Care",
+      "location": "Atlanta, GA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-6261228351380324554",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Scheduling Coordinator - FT",
+      "company": "US Digestive Health",
+      "location": "Tacoma, WA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-2977900229019528285",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Scheduling Coordinator (Atlanta, GA)",
+      "company": "Ennoble Care",
+      "location": "Atlanta, GA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-13T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/695332769487195136",
+      "focus": "remote_us",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Executive Scheduling Coordinator",
+      "company": "Randstad Digital",
+      "location": "Irvine, CA",
+      "work_mode": "Remote",
+      "source": "Jooble",
+      "posted": "2026-12-14T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/6195668302147455848",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11453,144 +11503,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Executive Scheduling Coordinator",
-      "company": "Randstad Digital",
-      "location": "Irvine, CA",
+      "title": "Account Executive, Supplier Network - 11996",
+      "company": "Coupa",
+      "location": "US Only",
       "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
+      "source": "RemoteOK",
+      "posted": "2026-12-14T18:40:23+00:00",
       "tools": [],
-      "url": "https://jooble.org/jdp/6195668302147455848",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Remote Paralegal: Client & Scheduling Coordinator",
-      "company": "ExamWorks",
-      "location": "Florida",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7446025926368376152",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Dispatch Coordinator / Dispatcher - Hybrid Work Schedule",
-      "company": "Mansfield Oil",
-      "location": "Mark, IL",
-      "work_mode": "Hybrid",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/1295739130276922935",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Telephone Scheduling Coordinator",
-      "company": "The US Oncology Network",
-      "location": "Remote",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-07T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/4528175962158125724",
-      "focus": "remote_us",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Scheduling Coordinator (Marlton, NJ)",
-      "company": "Ennoble Care",
-      "location": "Marlton, NJ",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-04T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7687357637437891067",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Regional Medical Sales Representative (DME)",
-      "company": "Talentry LLC",
-      "location": "Denver, CO",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-5107795307773886863",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical/Laboratory Sales Representative: New Jersey",
-      "company": "StatLab",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1156100702546649452",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative (Denver, CO)",
-      "company": "AOTI Inc",
-      "location": "Denver, CO",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-13T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/4335146561146386875",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Devices Sales Representative",
-      "company": "Arrowhead Talent Solutions",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-15T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-933019870926627507",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Device Sales Representative",
-      "company": "PartsSource",
-      "location": "New York, NY",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-12T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-3517887806377212151",
-      "focus": "remote_us",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative | Hormone Therapy",
-      "company": "EVEXIAS Health Solutions",
-      "location": "Richmond, VA",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-11-17T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1940005527542607459",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
       "focus": "remote_us",
       "is_new": true,
       "has_growth_signal": false
@@ -11622,6 +11542,21 @@
       "has_growth_signal": true
     },
     {
+      "title": "Macro Analyst",
+      "company": "IMC Trading",
+      "location": "Chicago, United States",
+      "work_mode": "Unknown",
+      "source": "Direct - IMC Trading (Greenhouse)",
+      "posted": "2026-12-15T02:58:24-05:00",
+      "tools": [
+        "Python"
+      ],
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4913831101",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Underwriter I",
       "company": "Ryan Specialty",
       "location": "Chicago, Cook County",
@@ -11642,7 +11577,7 @@
       "source": "Adzuna",
       "posted": "2026-10-19T19:44:10Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5934650698?se=xGIvpu748RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=1490BFD5677C0054A8CF7BD582795028D590D12F",
+      "url": "https://www.adzuna.com/land/ad/5934650698?se=7P9KEvz48RGasIjh1W7pVw&utm_medium=api&utm_source=b354293d&v=1490BFD5677C0054A8CF7BD582795028D590D12F",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -11696,7 +11631,7 @@
       "tools": [],
       "url": "https://instacart.careers/job/?gh_jid=7712406",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11757,7 +11692,7 @@
       "location": "Remote - Argentina",
       "work_mode": "Remote",
       "source": "Direct - Coinbase (Greenhouse)",
-      "posted": "2026-10-30T11:20:13-04:00",
+      "posted": "2026-12-15T21:17:19-05:00",
       "tools": [],
       "url": "https://www.coinbase.com/careers/positions/8250934?gh_jid=8250934",
       "focus": "remote_us",
@@ -11774,19 +11709,6 @@
       "tools": [],
       "url": "https://jooble.org/jdp/5041990671159014810",
       "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Jr. Data Analyst",
-      "company": "Guru Schools",
-      "location": "Dallas, TX",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-14T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/7094175150384673363",
-      "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
     },
