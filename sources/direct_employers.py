@@ -87,6 +87,29 @@ EMPLOYERS = [
     {"name": "Conagra Brands", "ats": "workday", "tenant": "conagrabrands", "host": "wd1", "site": "Careers_US"},
     {"name": "LKQ Corporation", "ats": "workday", "tenant": "lkqcorp", "host": "wd5", "site": "ExternalCareerSite-LKQ"},
     {"name": "Motorola Solutions", "ats": "workday", "tenant": "motorolasolutions", "host": "wd5", "site": "Careers"},
+    # Additional verified employers - Chicago-based proprietary/prop-trading
+    # firms and tech companies on Greenhouse, plus more large Chicago-area
+    # corporates on Workday (insurance, electronics, medical supply,
+    # recruiting, auto claims/SaaS).
+    {"name": "Jump Trading", "ats": "greenhouse", "token": "jumptrading"},
+    {"name": "IMC Trading", "ats": "greenhouse", "token": "imc"},
+    {"name": "Akuna Capital", "ats": "greenhouse", "token": "akunacapital"},
+    {"name": "DV Trading", "ats": "greenhouse", "token": "dvtrading"},
+    {"name": "Geneva Trading", "ats": "greenhouse", "token": "genevatrading"},
+    {"name": "TransMarket Group", "ats": "greenhouse", "token": "transmarketgroup"},
+    {"name": "SimpleX Trading", "ats": "greenhouse", "token": "simplextrading"},
+    {"name": "Vivid Seats", "ats": "greenhouse", "token": "vividseatsllc"},
+    {"name": "Beyond Finance", "ats": "greenhouse", "token": "beyondfinance"},
+    {"name": "Civis Analytics", "ats": "greenhouse", "token": "civisanalytics"},
+    {"name": "Chowbus", "ats": "greenhouse", "token": "chowbus"},
+    {"name": "Home Chef", "ats": "greenhouse", "token": "homechef"},
+    {"name": "bswift", "ats": "greenhouse", "token": "bswift"},
+    {"name": "Old Republic International", "ats": "workday", "tenant": "oldrepublic", "host": "wd1", "site": "oldrepublictitle"},
+    {"name": "Wintrust Financial", "ats": "workday", "tenant": "wintrust", "host": "wd1", "site": "Search"},
+    {"name": "Littelfuse", "ats": "workday", "tenant": "littelfuse", "host": "wd1", "site": "Littelfuse-Careers"},
+    {"name": "Medline Industries", "ats": "workday", "tenant": "medline", "host": "wd5", "site": "Medline"},
+    {"name": "Heidrick & Struggles", "ats": "workday", "tenant": "heidrick", "host": "wd1", "site": "heidrickandstruggles"},
+    {"name": "CCC Intelligent Solutions", "ats": "workday", "tenant": "cccis", "host": "wd1", "site": "broadbean_external"},
 ]
 
 

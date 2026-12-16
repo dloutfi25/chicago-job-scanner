@@ -148,7 +148,7 @@ PERSONAL_EMAIL_DOMAINS = [
 ]
 
 # Reputable aggregator/source allow-list; posting source must be one of these.
-TRUSTED_SOURCES = {"Craigslist Chicago", "Adzuna", "Jooble"}
+TRUSTED_SOURCES = {"Craigslist Chicago", "Adzuna", "Jooble", "RemoteOK"}
 
 
 def _normalize_remote_title(title):
