@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:51:59.049563+00:00",
-  "count": 671,
+  "generated_at": "2026-12-17T21:50:40.108760+00:00",
+  "count": 687,
   "jobs": [
     {
       "title": "Binding Underwriter",
@@ -13,6 +13,19 @@
       "url": "https://www.adzuna.com/details/5699856680?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
       "is_new": false,
+      "has_growth_signal": true
+    },
+    {
+      "title": "Small Business Customer Service Representative (Remote)",
+      "company": "Enova International",
+      "location": "Chicago, IL",
+      "work_mode": "Hybrid",
+      "source": "Direct - Enova International (Greenhouse)",
+      "posted": "2026-12-17T15:50:07-05:00",
+      "tools": [],
+      "url": "https://job-boards.greenhouse.io/enova/jobs/8499513",
+      "focus": "hybrid_chicago",
+      "is_new": true,
       "has_growth_signal": true
     },
     {
@@ -101,7 +114,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T14:00:51Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005335763?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
+      "url": "https://www.adzuna.com/land/ad/6005335763?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -114,7 +127,7 @@
       "source": "Adzuna",
       "posted": "2026-12-16T20:10:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6007436582?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=0D04BC51B4CBEF00F983F616AD91595344A0295E",
+      "url": "https://www.adzuna.com/land/ad/6007436582?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=0D04BC51B4CBEF00F983F616AD91595344A0295E",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -133,6 +146,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Technical Business Analyst with AI - Schaumburg, IL (Hybrid) - Locals Only",
+      "company": "Whiztek Corp",
+      "location": "Schaumburg, Cook County",
+      "work_mode": "Hybrid",
+      "source": "Adzuna",
+      "posted": "2026-12-10T11:37:47Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5998054317?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=86C167BF64B736B8FA8CC4094F11EE49029A287E",
+      "focus": "hybrid_chicago",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "UiPath Business Analyst",
       "company": "CoSourcing Partners",
       "location": "Chicago, Cook County",
@@ -141,6 +167,19 @@
       "posted": "2026-07-18T04:26:57Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5805942535?utm_medium=api&utm_source=b354293d",
+      "focus": "hybrid_chicago",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Business Analyst-ADM",
+      "company": "IBM",
+      "location": "Illinois Medical District, Chicago",
+      "work_mode": "Hybrid",
+      "source": "Adzuna",
+      "posted": "2026-11-18T08:24:46Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5970345099?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -193,6 +232,19 @@
       "posted": "2026-12-05T08:19:27Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5991148155?utm_medium=api&utm_source=b354293d",
+      "focus": "hybrid_chicago",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "IT Auditor",
+      "company": "TIAA",
+      "location": "Illinois Medical District, Chicago",
+      "work_mode": "Hybrid",
+      "source": "Adzuna",
+      "posted": "2026-12-04T08:48:50Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5989666789?utm_medium=api&utm_source=b354293d",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -484,17 +536,17 @@
       "has_growth_signal": false
     },
     {
-      "title": "Export Logistics Analyst (Hybrid)",
-      "company": "Baxter International",
-      "location": "Deerfield, Illinois",
+      "title": "Technical Recruiter",
+      "company": "Samsara",
+      "location": "Remote - CA; Remote - Chicago; Remote - Houston",
       "work_mode": "Hybrid",
-      "source": "Direct - Baxter International (Workday)",
-      "posted": "Posted 2 Days Ago",
+      "source": "Direct - Samsara (Greenhouse)",
+      "posted": "2026-12-17T14:55:27-05:00",
       "tools": [],
-      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Export-Logistics-Analyst_JR-213795-1",
+      "url": "https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458",
       "focus": "hybrid_chicago",
-      "is_new": false,
-      "has_growth_signal": false
+      "is_new": true,
+      "has_growth_signal": true
     },
     {
       "title": "Capital Markets Analyst (Hybrid)",
@@ -922,7 +974,7 @@
       "source": "Adzuna",
       "posted": "2026-12-06T22:38:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5992848792?se=SNSQqEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=238B2785A051F87CC5CEAA3758EFE5F8F5AFA64D",
+      "url": "https://www.adzuna.com/land/ad/5992848792?se=nHp2tl_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=238B2785A051F87CC5CEAA3758EFE5F8F5AFA64D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -1089,7 +1141,7 @@
       "source": "Adzuna",
       "posted": "2026-12-12T02:57:29Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6000891401?se=8LUelkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=4B91415C6209875570D51764E22591A6C6E89460",
+      "url": "https://www.adzuna.com/land/ad/6000891401?se=EOlDol_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=4B91415C6209875570D51764E22591A6C6E89460",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -1102,7 +1154,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T07:13:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939129726?se=8LUelkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
+      "url": "https://www.adzuna.com/land/ad/5939129726?se=EOlDol_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -1115,7 +1167,7 @@
       "source": "Adzuna",
       "posted": "2026-11-07T08:31:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5957034039?se=8LUelkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
+      "url": "https://www.adzuna.com/land/ad/5957034039?se=EOlDol_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -1518,7 +1570,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T22:59:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005737246?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=B706B6BB865E7FB85CE8A0B2BE77C021AAAF44C2",
+      "url": "https://www.adzuna.com/land/ad/6005737246?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=B706B6BB865E7FB85CE8A0B2BE77C021AAAF44C2",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -1779,7 +1831,7 @@
         "SQL",
         "Power BI"
       ],
-      "url": "https://www.adzuna.com/land/ad/5997866864?se=FGtVA0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=557A53CA2315FB375F82793292B3CF1CFD6E533D",
+      "url": "https://www.adzuna.com/land/ad/5997866864?se=VrHKy1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=557A53CA2315FB375F82793292B3CF1CFD6E533D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -1809,7 +1861,7 @@
       "tools": [
         "SQL"
       ],
-      "url": "https://www.adzuna.com/land/ad/5996035479?se=FGtVA0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=6292DB36BD4543D2484867A3DACAD495B4D1AA58",
+      "url": "https://www.adzuna.com/land/ad/5996035479?se=VrHKy1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=6292DB36BD4543D2484867A3DACAD495B4D1AA58",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -1888,19 +1940,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Data Entry Clerk (Level III)",
-      "company": "Tailored Management",
-      "location": "Lower West Side, Chicago",
-      "work_mode": "On-site",
-      "source": "Adzuna",
-      "posted": "2026-12-17T11:09:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/6008547858?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Passport Data Entry Clerk III",
       "company": "CGI Technologies and Solutions, Inc.",
       "location": "Illinois Medical District, Chicago",
@@ -1921,7 +1960,7 @@
       "source": "Adzuna",
       "posted": "2026-09-16T01:01:04Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5885659710?se=6iLjjUP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
+      "url": "https://www.adzuna.com/land/ad/5885659710?se=bvAJml_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -1934,7 +1973,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T05:58:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949083501?se=6iLjjUP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
+      "url": "https://www.adzuna.com/land/ad/5949083501?se=bvAJml_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2116,7 +2155,7 @@
       "source": "Adzuna",
       "posted": "2026-12-03T22:31:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5988940957?se=tE4Fj0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=523A8DC957546A346C56DB1592D9A6311731D4B5",
+      "url": "https://www.adzuna.com/land/ad/5988940957?se=Or3jml_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=523A8DC957546A346C56DB1592D9A6311731D4B5",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2168,7 +2207,7 @@
       "source": "Adzuna",
       "posted": "2026-11-21T01:19:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973654787?se=tE4Fj0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=EDD0C616F5CCAC0D6E01ED887542B8F9FB855729",
+      "url": "https://www.adzuna.com/land/ad/5973654787?se=Or3jml_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=EDD0C616F5CCAC0D6E01ED887542B8F9FB855729",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2182,19 +2221,6 @@
       "posted": "2026-11-14T09:20:45Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5966004813?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Logistics Fulfillment Planning Analyst",
-      "company": "Constellation Brands",
-      "location": "The Loop, Chicago",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-16T15:39:10Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/6007183497?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2402,7 +2428,7 @@
       "source": "Adzuna",
       "posted": "2026-12-16T23:09:33Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6007620815?se=6soZkUP68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=D4E6AADC9C4FD681E28222A608167E825296DD25",
+      "url": "https://www.adzuna.com/land/ad/6007620815?se=sgT6nF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=D4E6AADC9C4FD681E28222A608167E825296DD25",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2571,7 +2597,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T06:26:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949104778?se=In_CkkP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
+      "url": "https://www.adzuna.com/land/ad/5949104778?se=WEp2nl_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2584,7 +2610,7 @@
       "source": "Adzuna",
       "posted": "2026-09-03T14:31:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5869482008?se=JMRwk0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
+      "url": "https://www.adzuna.com/land/ad/5869482008?se=6O6Qn1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2597,7 +2623,7 @@
       "source": "Adzuna",
       "posted": "2026-09-02T13:23:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5867410820?se=JMRwk0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
+      "url": "https://www.adzuna.com/land/ad/5867410820?se=6O6Qn1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2610,7 +2636,7 @@
       "source": "Adzuna",
       "posted": "2025-07-31T18:18:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5330784972?se=JMRwk0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
+      "url": "https://www.adzuna.com/land/ad/5330784972?se=6O6Qn1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2623,7 +2649,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T04:35:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974890578?se=JMRwk0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
+      "url": "https://www.adzuna.com/land/ad/5974890578?se=6O6Qn1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2662,7 +2688,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T02:47:50Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990795830?se=JMRwk0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
+      "url": "https://www.adzuna.com/land/ad/5990795830?se=6O6Qn1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2857,7 +2883,7 @@
       "source": "Adzuna",
       "posted": "2026-11-27T07:14:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5980669746?se=8LUelkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
+      "url": "https://www.adzuna.com/land/ad/5980669746?se=EOlDol_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2896,7 +2922,7 @@
       "source": "Adzuna",
       "posted": "2026-11-03T23:48:03Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952541713?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
+      "url": "https://www.adzuna.com/land/ad/5952541713?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2909,7 +2935,7 @@
       "source": "Adzuna",
       "posted": "2026-11-20T12:18:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973141718?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
+      "url": "https://www.adzuna.com/land/ad/5973141718?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2922,7 +2948,7 @@
       "source": "Adzuna",
       "posted": "2026-06-13T00:51:34Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5762067320?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=045E9DB26F223660F14BCB74C54EE98FB4D14634",
+      "url": "https://www.adzuna.com/land/ad/5762067320?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=045E9DB26F223660F14BCB74C54EE98FB4D14634",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -2935,20 +2961,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T17:42:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998553995?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=2F43FC64C69F60EA4CEA9BC452FF4D555BCA5CCB",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Business Analyst with Capital Markets",
-      "company": "Epic Systems, Inc,",
-      "location": "Schiller Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-15T13:54:57Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005333091?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F6EAE483404335500F4685C84934348C248FCFB9",
+      "url": "https://www.adzuna.com/land/ad/5998553995?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=2F43FC64C69F60EA4CEA9BC452FF4D555BCA5CCB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2961,7 +2974,7 @@
       "source": "Adzuna",
       "posted": "2026-10-29T04:10:19Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5945439620?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
+      "url": "https://www.adzuna.com/land/ad/5945439620?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2974,7 +2987,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T13:38:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998245069?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
+      "url": "https://www.adzuna.com/land/ad/5998245069?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -2987,7 +3000,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:38:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998410971?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
+      "url": "https://www.adzuna.com/land/ad/5998410971?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -3000,7 +3013,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T12:03:29Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005272016?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=1F3CB25F8511309B9EF46F6F5228EAB97EAAB3AD",
+      "url": "https://www.adzuna.com/land/ad/6005272016?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=1F3CB25F8511309B9EF46F6F5228EAB97EAAB3AD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3013,7 +3026,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T10:13:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961761235?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
+      "url": "https://www.adzuna.com/land/ad/5961761235?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3026,7 +3039,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T13:56:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005333446?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=1EDB938D72B6515F5E04D6712FEDC7FBDA20B0CD",
+      "url": "https://www.adzuna.com/land/ad/6005333446?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=1EDB938D72B6515F5E04D6712FEDC7FBDA20B0CD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3039,7 +3052,7 @@
       "source": "Adzuna",
       "posted": "2026-08-20T23:59:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5850489462?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
+      "url": "https://www.adzuna.com/land/ad/5850489462?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=CF099F4D665DE24871D8851A83C0251701DF2F87",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3104,7 +3117,7 @@
       "source": "Adzuna",
       "posted": "2026-10-11T01:38:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5922935369?se=QCYDl0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
+      "url": "https://www.adzuna.com/land/ad/5922935369?se=8Awro1_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3234,7 +3247,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T09:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979758027?se=DPcAmEP68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
+      "url": "https://www.adzuna.com/land/ad/5979758027?se=Dlj4o1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3273,7 +3286,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T06:45:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5916796540?se=DPcAmEP68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
+      "url": "https://www.adzuna.com/land/ad/5916796540?se=Dlj4o1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3695,6 +3708,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Financial Analyst FP&A",
+      "company": "Savant",
+      "location": "West Loop, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-13T05:36:09Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5964367841?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": true,
+      "has_growth_signal": false
+    },
+    {
       "title": "Credit Analyst",
       "company": "Gpac",
       "location": "Chicago, Cook County",
@@ -3832,7 +3858,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T01:27:41Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984046796?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=FB98EC1C4AE62B6A1A661B8DD2EE0CD56B892438",
+      "url": "https://www.adzuna.com/land/ad/5984046796?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=FB98EC1C4AE62B6A1A661B8DD2EE0CD56B892438",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3845,20 +3871,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T07:51:28Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984600085?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=068C06AB17CEE4286A6AFCD9A22098A258B43238",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "IT Auditor",
-      "company": "TIAA",
-      "location": "Schiller Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-10-15T21:29:52Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5929695178?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=E98FA8E0883494EE8FFB6586392A17FC75EE4150",
+      "url": "https://www.adzuna.com/land/ad/5984600085?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=068C06AB17CEE4286A6AFCD9A22098A258B43238",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3871,7 +3884,7 @@
       "source": "Adzuna",
       "posted": "2026-12-08T16:47:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5995003506?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=B819567BBADEBBC83CA46BD0A9C514097C940B40",
+      "url": "https://www.adzuna.com/land/ad/5995003506?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=B819567BBADEBBC83CA46BD0A9C514097C940B40",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3884,7 +3897,7 @@
       "source": "Adzuna",
       "posted": "2025-05-29T15:47:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5222380966?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
+      "url": "https://www.adzuna.com/land/ad/5222380966?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3897,7 +3910,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T07:27:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5991039579?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
+      "url": "https://www.adzuna.com/land/ad/5991039579?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4040,7 +4053,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T00:56:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999038548?se=BF7AnEP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
+      "url": "https://www.adzuna.com/land/ad/5999038548?se=RjelqF_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4144,7 +4157,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T11:07:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003861018?se=gKGVnkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=B5E74012F68A7312F4CD031949E30039E15572F0",
+      "url": "https://www.adzuna.com/land/ad/6003861018?se=Ui82ql_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=B5E74012F68A7312F4CD031949E30039E15572F0",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4157,7 +4170,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T11:06:44Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008532699?se=gKGVnkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=379564AEFC88759419C87B50B41F54B5A44A0D75",
+      "url": "https://www.adzuna.com/land/ad/6008532699?se=Ui82ql_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=379564AEFC88759419C87B50B41F54B5A44A0D75",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4170,7 +4183,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T00:48:04Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5997006184?se=gKGVnkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=24D3384FB713C02411BA59D6392F0739EF24A6DC",
+      "url": "https://www.adzuna.com/land/ad/5997006184?se=Ui82ql_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=24D3384FB713C02411BA59D6392F0739EF24A6DC",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4261,7 +4274,7 @@
       "source": "Adzuna",
       "posted": "2026-12-16T20:10:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6007438230?se=gKGVnkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=299D7A4CAEF111224F7E047856FD65A60BA47146",
+      "url": "https://www.adzuna.com/land/ad/6007438230?se=Ui82ql_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=299D7A4CAEF111224F7E047856FD65A60BA47146",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -4294,26 +4307,13 @@
     },
     {
       "title": "Treasury Analyst",
-      "company": "Road Ranger LLC",
-      "location": "Schaumburg, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-11-16T20:42:51Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5968436345?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Treasury Analyst",
       "company": "Stefanini Group",
       "location": "The Gap, Chicago",
       "work_mode": "Unknown",
       "source": "Adzuna",
       "posted": "2026-11-26T10:09:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979795972?se=oGMMoEP68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
+      "url": "https://www.adzuna.com/land/ad/5979795972?se=JvRxrV_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4339,7 +4339,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T01:31:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5969937053?se=oGMMoEP68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
+      "url": "https://www.adzuna.com/land/ad/5969937053?se=JvRxrV_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -4443,7 +4443,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T07:17:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008202820?se=7rv2oEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=CE91ADA8096E8D4483CE6A7F5152EC5FA2CE623D",
+      "url": "https://www.adzuna.com/land/ad/6008202820?se=_LnUrl_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=CE91ADA8096E8D4483CE6A7F5152EC5FA2CE623D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4469,7 +4469,7 @@
       "source": "Adzuna",
       "posted": "2026-09-26T10:25:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5899766822?se=BjdnokP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
+      "url": "https://www.adzuna.com/land/ad/5899766822?se=wgT6r1_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4677,7 +4677,7 @@
       "source": "Adzuna",
       "posted": "2026-11-13T05:15:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5964353122?se=BjdnokP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
+      "url": "https://www.adzuna.com/land/ad/5964353122?se=wgT6r1_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4690,7 +4690,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T08:10:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933312928?se=BjdnokP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
+      "url": "https://www.adzuna.com/land/ad/5933312928?se=wgT6r1_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4703,7 +4703,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T01:12:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961219102?se=BjdnokP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
+      "url": "https://www.adzuna.com/land/ad/5961219102?se=wgT6r1_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4729,7 +4729,7 @@
       "source": "Adzuna",
       "posted": "2026-12-01T07:18:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5984557827?se=NBqlo0P68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=B6DE33E057F3DC77417531FE6ABD911D935DBE18",
+      "url": "https://www.adzuna.com/land/ad/5984557827?se=elnssF_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=B6DE33E057F3DC77417531FE6ABD911D935DBE18",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4742,7 +4742,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T20:17:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949959818?se=NBqlo0P68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=A71FA5C61DF17756FD001414CF601A86B5E66BBD",
+      "url": "https://www.adzuna.com/land/ad/5949959818?se=elnssF_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=A71FA5C61DF17756FD001414CF601A86B5E66BBD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4781,7 +4781,7 @@
       "source": "Adzuna",
       "posted": "2025-06-10T06:43:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242521728?se=BJHVpEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
+      "url": "https://www.adzuna.com/land/ad/5242521728?se=7uBEsl_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4794,7 +4794,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T09:00:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933354359?se=BJHVpEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
+      "url": "https://www.adzuna.com/land/ad/5933354359?se=7uBEsl_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4807,7 +4807,7 @@
       "source": "Adzuna",
       "posted": "2026-09-22T08:22:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5893945766?se=BJHVpEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
+      "url": "https://www.adzuna.com/land/ad/5893945766?se=7uBEsl_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5054,7 +5054,7 @@
       "source": "Adzuna",
       "posted": "2026-12-13T10:50:59Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6002672400?se=SNSQqEP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=F799244B247DD4E3BAA5FFB5DC09A78C61A5713B",
+      "url": "https://www.adzuna.com/land/ad/6002672400?se=nHp2tl_68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F799244B247DD4E3BAA5FFB5DC09A78C61A5713B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5509,7 +5509,7 @@
       "source": "Adzuna",
       "posted": "2025-11-12T06:59:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5491814684?se=EPeVqUP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
+      "url": "https://www.adzuna.com/land/ad/5491814684?se=wEB8t1_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5847,7 +5847,7 @@
       "source": "Adzuna",
       "posted": "2026-11-08T15:55:54Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5958487089?se=iLWuqkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=6411462D78D8C29B67E8E56E0907A788BB6B43CD",
+      "url": "https://www.adzuna.com/land/ad/5958487089?se=-H6quF_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=6411462D78D8C29B67E8E56E0907A788BB6B43CD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5860,7 +5860,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T00:24:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974689113?se=iLWuqkP68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=0E8A14171CFFFB874BABD768236FCFE68B361B22",
+      "url": "https://www.adzuna.com/land/ad/5974689113?se=-H6quF_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=0E8A14171CFFFB874BABD768236FCFE68B361B22",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6198,7 +6198,7 @@
       "source": "Adzuna",
       "posted": "2026-11-27T00:37:28Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5980350553?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F53C122D7B079BD2AFD3B1BDE6B1A20BCE21CE2B",
+      "url": "https://www.adzuna.com/land/ad/5980350553?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=F53C122D7B079BD2AFD3B1BDE6B1A20BCE21CE2B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6211,7 +6211,7 @@
       "source": "Adzuna",
       "posted": "2026-12-06T22:41:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5992853201?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=31D4782EE6C6524992C1C498519A368E8DA7F042",
+      "url": "https://www.adzuna.com/land/ad/5992853201?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=31D4782EE6C6524992C1C498519A368E8DA7F042",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6224,7 +6224,7 @@
       "source": "Adzuna",
       "posted": "2026-12-12T12:15:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6001469552?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=5D3612F0B9919525B78707FABD25DE166F6DB9D1",
+      "url": "https://www.adzuna.com/land/ad/6001469552?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=5D3612F0B9919525B78707FABD25DE166F6DB9D1",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6237,7 +6237,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T11:05:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008529885?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F43652B223443CD0E092EDAB123A98543273C035",
+      "url": "https://www.adzuna.com/land/ad/6008529885?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=F43652B223443CD0E092EDAB123A98543273C035",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6250,7 +6250,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T22:33:20Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5991856794?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=71B090BE0A3E38CDA86D445F70136405CC612ADB",
+      "url": "https://www.adzuna.com/land/ad/5991856794?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=71B090BE0A3E38CDA86D445F70136405CC612ADB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6263,7 +6263,7 @@
       "source": "Adzuna",
       "posted": "2026-11-16T22:04:14Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5968468756?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
+      "url": "https://www.adzuna.com/land/ad/5968468756?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6276,7 +6276,7 @@
       "source": "Adzuna",
       "posted": "2026-12-08T07:42:29Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5994523216?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=31FF979928D2AFCF3A7CFCC730E1342606CF0599",
+      "url": "https://www.adzuna.com/land/ad/5994523216?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=31FF979928D2AFCF3A7CFCC730E1342606CF0599",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6289,7 +6289,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T15:32:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996472798?se=nG2bq0P68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
+      "url": "https://www.adzuna.com/land/ad/5996472798?se=ZOC9uV_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6322,19 +6322,6 @@
     },
     {
       "title": "Account Executive",
-      "company": "Shaker Recruitment Marketing",
-      "location": "Oak Park, Cook County",
-      "work_mode": "Unknown",
-      "source": "Adzuna",
-      "posted": "2026-12-10T07:41:07Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/details/5997808723?utm_medium=api&utm_source=b354293d",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Account Executive",
       "company": "MicroStrategy Services Corp.",
       "location": "Chicago, Cook County",
       "work_mode": "Unknown",
@@ -6342,6 +6329,19 @@
       "posted": "2026-12-17T01:37:13Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/6007829144?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Account Executive",
+      "company": "Shaker Recruitment Marketing",
+      "location": "Oak Park, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-10T07:41:07Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5997808723?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6601,7 +6601,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T11:02:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003840323?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=12E210F07BBA144D3A82D8D9E02D3E86C77BCCA0",
+      "url": "https://www.adzuna.com/land/ad/6003840323?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=12E210F07BBA144D3A82D8D9E02D3E86C77BCCA0",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6614,7 +6614,7 @@
       "source": "Adzuna",
       "posted": "2026-11-30T00:47:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5983062962?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=17C7D99C546D90871B0D0DE093F5A008A0ECE013",
+      "url": "https://www.adzuna.com/land/ad/5983062962?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=17C7D99C546D90871B0D0DE093F5A008A0ECE013",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6627,7 +6627,7 @@
       "source": "Adzuna",
       "posted": "2026-12-12T12:16:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6001469872?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=484E0FF486F4228EA01AD5C07C210CD819F8C17B",
+      "url": "https://www.adzuna.com/land/ad/6001469872?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=484E0FF486F4228EA01AD5C07C210CD819F8C17B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6640,7 +6640,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T01:50:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999143759?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=61E0B4DCF314723D166401D9F50801AEAFA5ADF8",
+      "url": "https://www.adzuna.com/land/ad/5999143759?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=61E0B4DCF314723D166401D9F50801AEAFA5ADF8",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6653,7 +6653,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T14:01:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005337243?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=525E0F3EB40FD2AD3595A8AFABF2D5BC4F5BAB40",
+      "url": "https://www.adzuna.com/land/ad/6005337243?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=525E0F3EB40FD2AD3595A8AFABF2D5BC4F5BAB40",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6666,7 +6666,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T11:03:34Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008527475?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=1BA6160CBEAB5670225C990AB997265825FCFCCD",
+      "url": "https://www.adzuna.com/land/ad/6008527475?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=1BA6160CBEAB5670225C990AB997265825FCFCCD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6679,7 +6679,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T02:00:20Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003319798?se=7LJZrUP68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=7CE550F397B4940D1E0F56A6FAA8B78F7EE59D3C",
+      "url": "https://www.adzuna.com/land/ad/6003319798?se=KoPLu1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=7CE550F397B4940D1E0F56A6FAA8B78F7EE59D3C",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6745,6 +6745,123 @@
       "posted": "2026-10-25T01:41:23Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/5941145274?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Woundcare Medical Sales Representative",
+      "company": "Wendwell Advisors",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-10-16T03:01:47Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5930192095?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Medical Sales Representative - Post Acute Care",
+      "company": "Medline",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-12T11:02:06Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/6001407802?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Medical Device Sales Representative",
+      "company": "Crown Medical, Inc.",
+      "location": "Northbrook, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-19T18:32:29Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5972194909?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Medical Device Sales Rep",
+      "company": "Lovelace Search Group",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-24T04:49:13Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5896547714?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Medical Sales Rep",
+      "company": "SLEEP RX LLC",
+      "location": "Smith Park, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-12-01T14:05:57Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5985077334?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "NA Sales Representative, Data Platform Healthcare (Key Account Management, Oracle AI Data Platform)",
+      "company": "Oracle",
+      "location": "Chicago, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-10-01T10:06:51Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5905741351?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Membership Growth Consultant (Outside Healthcare Sales)",
+      "company": "ChenMed",
+      "location": "Oak Lawn, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-07T09:29:58Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5957137785?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Membership Growth Consultant",
+      "company": "ChenMed",
+      "location": "Graceland, Cook County",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-11-07T01:07:24Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5956555613?utm_medium=api&utm_source=b354293d",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "VP Sales, Healthcare",
+      "company": "Zones, LLC",
+      "location": "Illinois Medical District, Chicago",
+      "work_mode": "Unknown",
+      "source": "Adzuna",
+      "posted": "2026-09-03T07:58:55Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5868868030?utm_medium=api&utm_source=b354293d",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7036,6 +7153,84 @@
       "has_growth_signal": false
     },
     {
+      "title": "Remote Travel Logistics Coordinator",
+      "company": "Hallford Travels",
+      "location": "Springdale, Washington County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-10-08T08:12:29Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5918906397?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Remote Logistics & Freight Coordinator",
+      "company": "Efficus Inc",
+      "location": "US",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-12-03T05:13:43Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5987625435?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Logistics Coordinator \u2014 Remote",
+      "company": "Truck Driver Nation",
+      "location": "Huntsville, Madison County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-10-03T08:03:06Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5909976161?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Logistics Coordinator REMOTE",
+      "company": "Truvani",
+      "location": "Philadelphia, Philadelphia County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-15T03:48:04Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5966708516?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Fleet & Logistics Coordinator",
+      "company": "GoFlow BPO",
+      "location": "Lawrence, Nassau County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-11-21T00:44:58Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5973584269?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Logistics Coordinator",
+      "company": "ManpowerGroup",
+      "location": "Golden Acres, Harris County",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2025-08-22T09:20:16Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/details/5363547452?utm_medium=api&utm_source=b354293d",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "VENDOR LOGISTICS ANALYST (REMOTE)",
       "company": "UNFI",
       "location": "US",
@@ -7095,7 +7290,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T07:55:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975018714?se=FGtVA0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
+      "url": "https://www.adzuna.com/land/ad/5975018714?se=VrHKy1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7238,7 +7433,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T08:29:54Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008364958?se=FGtVA0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=E1F7EF450390103595E829AEB8D6996F19E6F4F5",
+      "url": "https://www.adzuna.com/land/ad/6008364958?se=VrHKy1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=E1F7EF450390103595E829AEB8D6996F19E6F4F5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7251,7 +7446,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T13:32:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996370156?se=FGtVA0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
+      "url": "https://www.adzuna.com/land/ad/5996370156?se=VrHKy1_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7264,7 +7459,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:17:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999716044?se=4pnuCET68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
+      "url": "https://www.adzuna.com/land/ad/5999716044?se=8PC3zV_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7290,7 +7485,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:36:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998405519?se=4pnuCET68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
+      "url": "https://www.adzuna.com/land/ad/5998405519?se=8PC3zV_68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7329,7 +7524,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T06:49:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989452273?se=FKA8CkT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
+      "url": "https://www.adzuna.com/land/ad/5989452273?se=kkhKzl_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7342,7 +7537,7 @@
       "source": "Adzuna",
       "posted": "2026-12-16T19:58:14Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6007409420?se=FKA8CkT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=EE1C7C29CFB3D75383CBB02D7043653690C90345",
+      "url": "https://www.adzuna.com/land/ad/6007409420?se=kkhKzl_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=EE1C7C29CFB3D75383CBB02D7043653690C90345",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7420,7 +7615,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:20:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999729278?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
+      "url": "https://www.adzuna.com/land/ad/5999729278?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7433,7 +7628,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T08:21:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003774512?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
+      "url": "https://www.adzuna.com/land/ad/6003774512?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7485,7 +7680,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T08:08:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961615794?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
+      "url": "https://www.adzuna.com/land/ad/5961615794?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7498,7 +7693,7 @@
       "source": "Adzuna",
       "posted": "2026-08-11T22:03:31Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5837592522?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
+      "url": "https://www.adzuna.com/land/ad/5837592522?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7511,7 +7706,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T15:15:39Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989972026?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
+      "url": "https://www.adzuna.com/land/ad/5989972026?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7524,7 +7719,20 @@
       "source": "Adzuna",
       "posted": "2026-10-07T00:05:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5915335739?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
+      "url": "https://www.adzuna.com/land/ad/5915335739?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "FIS AddVantage Product Analyst / Business Analyst _Remote",
+      "company": "Tekaccel, Inc",
+      "location": "Texas, US",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-12-04T15:17:55Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5989977607?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7543,19 +7751,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "FIS AddVantage Product Analyst / Business Analyst _Remote",
-      "company": "Tekaccel, Inc",
-      "location": "Texas, US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-12-04T15:17:55Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989977607?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Cryptography Technical Business Analyst - 100% remote",
       "company": "Calance",
       "location": "US",
@@ -7563,7 +7758,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T23:19:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990463350?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
+      "url": "https://www.adzuna.com/land/ad/5990463350?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7576,7 +7771,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T01:16:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990623751?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=64BFB470974AD4CDDA9345ED9C338F3FBCD234E3",
+      "url": "https://www.adzuna.com/land/ad/5990623751?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=64BFB470974AD4CDDA9345ED9C338F3FBCD234E3",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7589,7 +7784,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T01:54:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999149793?se=kqCrDUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
+      "url": "https://www.adzuna.com/land/ad/5999149793?se=jgoiz1_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7699,6 +7894,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Cybersecurity Risk and Compliance Analyst (AI) - REMOTE",
+      "company": "Chandra Technologies, Inc.",
+      "location": "US",
+      "work_mode": "Remote",
+      "source": "Adzuna",
+      "posted": "2026-12-10T11:39:18Z",
+      "tools": [],
+      "url": "https://www.adzuna.com/land/ad/5998060366?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=84089F00052B6B39D15BF1909C9EC31E011043FD",
+      "focus": "remote_us",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "SOX Compliance Analyst (Remote)",
       "company": "Leonardo DRS, Inc.",
       "location": "Florida",
@@ -7707,19 +7915,6 @@
       "posted": "2026-12-17T08:25:30Z",
       "tools": [],
       "url": "https://www.adzuna.com/details/6008342992?utm_medium=api&utm_source=b354293d",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Cybersecurity Risk and Compliance Analyst (AI) - REMOTE",
-      "company": "Chandra Technologies, Inc.",
-      "location": "US",
-      "work_mode": "Remote",
-      "source": "Adzuna",
-      "posted": "2026-12-10T11:39:18Z",
-      "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998060366?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=84089F00052B6B39D15BF1909C9EC31E011043FD",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7758,7 +7953,7 @@
       "source": "Adzuna",
       "posted": "2024-12-27T18:27:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/4990594292?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
+      "url": "https://www.adzuna.com/land/ad/4990594292?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7771,7 +7966,7 @@
       "source": "Adzuna",
       "posted": "2026-12-16T20:06:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6007422153?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=122EF0365DCC4AF2BDE3BD4F25B789BAF5EAA7E3",
+      "url": "https://www.adzuna.com/land/ad/6007422153?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=122EF0365DCC4AF2BDE3BD4F25B789BAF5EAA7E3",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7797,7 +7992,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:39:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998060354?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
+      "url": "https://www.adzuna.com/land/ad/5998060354?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7810,7 +8005,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T08:17:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975079349?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
+      "url": "https://www.adzuna.com/land/ad/5975079349?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -7823,7 +8018,7 @@
       "source": "Adzuna",
       "posted": "2026-11-04T08:16:41Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952973070?se=EsAHIUT68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
+      "url": "https://www.adzuna.com/land/ad/5952973070?se=LF_A1F_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8018,7 +8213,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T21:43:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6000487628?se=JAWDJkT68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
+      "url": "https://www.adzuna.com/land/ad/6000487628?se=zlX91l_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8070,7 +8265,7 @@
       "source": "Adzuna",
       "posted": "2026-10-21T07:18:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5936590575?se=vjajK0T68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=7A0B14B2577D06991C42999F16E042B0CEC9F167",
+      "url": "https://www.adzuna.com/land/ad/5936590575?se=AnIU2V_68RGuP_iccrmWqA&utm_medium=api&utm_source=b354293d&v=7A0B14B2577D06991C42999F16E042B0CEC9F167",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8252,7 +8447,7 @@
       "source": "Adzuna",
       "posted": "2026-05-13T03:59:17Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5727840745?se=3IwOM0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=DC88126D2E272094918850C1E8D805D0CFBCFD8C",
+      "url": "https://www.adzuna.com/land/ad/5727840745?se=JH1R3V_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=DC88126D2E272094918850C1E8D805D0CFBCFD8C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8265,7 +8460,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T07:47:33Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961587100?se=3IwOM0T68RGwbfPcJFaBzw&utm_medium=api&utm_source=b354293d&v=DFB4219E1A879A03F1D5C3F64CA24E6DE3472A83",
+      "url": "https://www.adzuna.com/land/ad/5961587100?se=JH1R3V_68RGwH-bBp7QmIQ&utm_medium=api&utm_source=b354293d&v=DFB4219E1A879A03F1D5C3F64CA24E6DE3472A83",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8455,13 +8650,13 @@
     {
       "title": "Customs Associate",
       "company": "Flexport",
-      "location": "Chicago, Illinois, United States",
-      "work_mode": "On-site",
+      "location": "U.S. Remote",
+      "work_mode": "Remote",
       "source": "Direct - Flexport (Greenhouse)",
-      "posted": "2026-12-09T14:54:04-05:00",
+      "posted": "2026-12-11T19:47:09-05:00",
       "tools": [],
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8466373",
-      "focus": "other",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8477952",
+      "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
     },
@@ -8474,19 +8669,6 @@
       "posted": "2026-12-09T15:53:38-05:00",
       "tools": [],
       "url": "https://instacart.careers/job/?gh_jid=7272599",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Enterprise Data Analyst",
-      "company": "Health Care Service Corporation (BCBS IL)",
-      "location": "National Remote",
-      "work_mode": "Remote",
-      "source": "Direct - Health Care Service Corporation (BCBS IL) (Workday)",
-      "posted": "Posted Yesterday",
-      "tools": [],
-      "url": "https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/National-Remote/Enterprise-Data-Analyst_R0055511",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8513,6 +8695,32 @@
       "posted": "Posted 8 Days Ago",
       "tools": [],
       "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/IT-Auditor_261712",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Advanced IT Business Analyst",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted 10 Days Ago",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Advanced-IT-Business-Analyst_262299",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Strategy Business Analyst - WLF",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted 3 Days Ago",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Strategy-Business-Analyst---WLF_262332",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -8646,7 +8854,7 @@
       "source": "Adzuna",
       "posted": "2026-10-19T19:44:10Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5934650698?se=JAWDJkT68RGV0q49XM1UNA&utm_medium=api&utm_source=b354293d&v=1490BFD5677C0054A8CF7BD582795028D590D12F",
+      "url": "https://www.adzuna.com/land/ad/5934650698?se=zlX91l_68RGURMHsYEUUUw&utm_medium=api&utm_source=b354293d&v=1490BFD5677C0054A8CF7BD582795028D590D12F",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
