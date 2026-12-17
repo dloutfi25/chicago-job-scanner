@@ -15,12 +15,20 @@ Schedule daily: see schedule_task.ps1
 import csv
 import json
 import os
+import socket
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 from dotenv import load_dotenv
+
+# Safety net: per-request `timeout=` kwargs (used throughout sources/)
+# don't cover a stalled DNS lookup on some networks, which can hang a
+# socket indefinitely with no way to interrupt it. A process-wide default
+# socket timeout guarantees every network op (including DNS) eventually
+# raises instead of hanging the whole daily run forever.
+socket.setdefaulttimeout(20)
 
 sys.path.insert(0, str(Path(__file__).parent))
 

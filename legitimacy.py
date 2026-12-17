@@ -150,6 +150,67 @@ PERSONAL_EMAIL_DOMAINS = [
 # Reputable aggregator/source allow-list; posting source must be one of these.
 TRUSTED_SOURCES = {"Craigslist Chicago", "Adzuna", "Jooble", "RemoteOK"}
 
+# Legitimate remote/entry-level data-entry pay rarely exceeds these figures -
+# scam/lead-gen postings for "remote data entry" routinely advertise pay far
+# above what the real market rate for this specific role supports, as a lure.
+# These are intentionally much stricter than the general thresholds below,
+# which also have to cover other entry-level role types (sales, etc.) that
+# legitimately pay more.
+DATA_ENTRY_HOURLY_PAY_THRESHOLD = 30
+DATA_ENTRY_WEEKLY_PAY_THRESHOLD = 1100
+DATA_ENTRY_ANNUAL_PAY_THRESHOLD = 58000
+
+# Generic business-sounding words that, alone or combined, do not identify a
+# real, verifiable company - e.g. "Data Solutions Group" or "Remote Data
+# Services LLC". A company name made up ENTIRELY of words from this set
+# (no distinctive brand/proper noun) is a strong sign of a disposable
+# lead-gen shell rather than a real, reputable employer.
+GENERIC_COMPANY_WORDS = {
+    "data", "entry", "solutions", "solution", "group", "services", "service",
+    "global", "remote", "virtual", "clerical", "admin", "administrative",
+    "office", "staffing", "careers", "career", "jobs", "job", "recruiting",
+    "recruiters", "recruiter", "inc", "llc", "corp", "corporation", "co",
+    "enterprises", "enterprise", "network", "networks", "team", "teams",
+    "partners", "associates", "consulting", "consultants", "ventures",
+    "resources", "resource", "management", "management", "processing",
+    "support", "specialists", "specialist", "the", "and", "of", "usa", "us",
+}
+
+
+def _is_generic_company_name(company):
+    words = re.sub(r"[^a-z0-9 ]", " ", company).split()
+    if not words:
+        return False
+    return all(w in GENERIC_COMPANY_WORDS for w in words)
+
+
+# Flexible connector between a dollar figure and its pay-period unit word,
+# covering "$30/hour", "$30 hour", "$30 per hour", "$30 an hour", "$30 a week".
+_PAY_CONNECTOR = r"(?:/\s*|\s+(?:per\s+|an?\s+)?)"
+
+
+def _max_dollar_amount(text, unit_alternation):
+    """Find every "$X" or "$X - $Y" / "$X to $Y" figure immediately followed
+    (allowing for "/", "per", "an"/"a", or just whitespace) by one of the
+    given pay-period unit words, and return the largest dollar figure found,
+    or None. Handles plain amounts ("$1,200") as well as "$60k" shorthand."""
+    pattern = (
+        r"\$([\d,]{2,6}|\d{2,3}k)"
+        r"(?:\s*(?:-|to)\s*\$?([\d,]{2,6}|\d{2,3}k))?"
+        + _PAY_CONNECTOR + r"(?:" + unit_alternation + r")\b"
+    )
+    amounts = []
+    for m in re.finditer(pattern, text):
+        for g in (m.group(1), m.group(2)):
+            if not g:
+                continue
+            g = g.replace(",", "")
+            if g.endswith("k"):
+                amounts.append(int(g[:-1]) * 1000)
+            else:
+                amounts.append(int(g))
+    return max(amounts) if amounts else None
+
 
 def _normalize_remote_title(title):
     text = title.lower()
@@ -277,25 +338,56 @@ def legitimacy_flags(job, company_counts=None, templated_title_counts=None, comp
         if domain in text and "apply" in text:
             flags.append(f"Asks applicants to contact a personal email ({domain})")
 
-    pay_match = re.search(r"\$(\d{2,4})\s*(/|\s)?\s*(hour|hr)", text)
-    if pay_match and int(pay_match.group(1)) >= 75:
-        flags.append(f"Unusually high hourly pay claim (${pay_match.group(1)}/hr) for data entry")
+    hourly_max = _max_dollar_amount(text, r"hour|hr")
+    weekly_max = _max_dollar_amount(text, r"weekly|week|wk")
+    annual_max = _max_dollar_amount(text, r"year|yr|annually|yearly")
 
-    weekly_match = re.search(r"\$([\d,]{3,6})\s*(to|-)\s*\$?([\d,]{3,6})\s*(/|\s)?\s*weekly", text)
-    if weekly_match:
-        high = int(weekly_match.group(3).replace(",", ""))
-        if high >= 1500:
+    if hourly_max is not None and hourly_max >= 75:
+        flags.append(f"Unusually high hourly pay claim (${hourly_max}/hr) for data entry")
+
+    if weekly_max is not None and weekly_max >= 1500:
+        flags.append(
+            f"Unrealistic weekly pay claim (up to ${weekly_max:,}/week, "
+            f"~${weekly_max*52:,}/yr) for an entry-level clerical role"
+        )
+
+    if annual_max is not None and annual_max >= 90000:
+        flags.append(
+            f"Unusually high salary claim (up to ${annual_max:,}/yr) for an entry-level clerical role"
+        )
+
+    # Stricter, role-specific thresholds: real remote/entry-level data-entry
+    # pay rarely approaches these figures, so a listing in this range is a
+    # strong "too good to be true" signal even if it's below the general
+    # thresholds above (which must stay looser to cover other role types).
+    title_lower = job.get("title", "").lower()
+    is_data_entry = "data entry" in title_lower
+    is_remote = (
+        "remote" in title_lower
+        or "remote" in str(job.get("location", "")).lower()
+        or "work from home" in text
+    )
+    if is_data_entry and is_remote:
+        if hourly_max is not None and hourly_max >= DATA_ENTRY_HOURLY_PAY_THRESHOLD:
             flags.append(
-                f"Unrealistic weekly pay claim (up to ${high:,}/week, "
-                f"~${high*52:,}/yr) for an entry-level clerical role"
+                f"Unusually high pay (${hourly_max}/hr) for a remote data-entry role - "
+                f"legitimate remote data entry rarely pays this much"
+            )
+        if weekly_max is not None and weekly_max >= DATA_ENTRY_WEEKLY_PAY_THRESHOLD:
+            flags.append(
+                f"Unusually high pay (up to ${weekly_max:,}/week) for a remote data-entry role - "
+                f"legitimate remote data entry rarely pays this much"
+            )
+        if annual_max is not None and annual_max >= DATA_ENTRY_ANNUAL_PAY_THRESHOLD:
+            flags.append(
+                f"Unusually high salary claim (up to ${annual_max:,}/yr) for a remote data-entry role - "
+                f"legitimate remote data entry rarely pays this much"
             )
 
-    salary_match = re.search(r"\$([\d,]{4,6})\s*(to|-)\s*\$?([\d,]{4,6})\s*(/|\s)?\s*(year|yr|annually)", text)
-    if salary_match:
-        high = int(salary_match.group(3).replace(",", ""))
-        if high >= 90000:
+        if not is_direct_source and _is_generic_company_name(company):
             flags.append(
-                f"Unusually high salary claim (up to ${high:,}/yr) for an entry-level clerical role"
+                f"'{job.get('company')}' is a generic business name with no identifiable "
+                f"brand - common for disposable lead-gen shells posting remote data-entry bait"
             )
 
     # Direct-employer-ATS sources (e.g. "Direct - Flexport (Greenhouse)") are

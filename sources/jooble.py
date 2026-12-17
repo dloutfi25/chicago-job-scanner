@@ -1,7 +1,23 @@
 """Jooble job search API (free). Sign up: https://jooble.org/api/about"""
 import os
+import time
+
 import requests
 from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
+
+# Jooble's free-tier key is aggressively rate-limited when ~30-40+ search
+# queries fire back-to-back with no pause - this was previously happening
+# with zero delay between requests, which made the whole source reliably
+# die partway through (0 jobs some days). A short pause plus retry/backoff
+# on 429 keeps it from failing out entirely.
+REQUEST_DELAY_SECONDS = 1.5
+MAX_RETRIES = 3
+
+# If this many queries IN A ROW exhaust all retries still 429'd, the key's
+# daily quota is almost certainly exhausted (not a transient blip) - bail
+# out of the remaining ~60 queries instead of spending ~4-5 minutes per
+# query retrying a dead key for no benefit.
+CIRCUIT_BREAKER_THRESHOLD = 5
 
 SEARCH_QUERIES = [
     "data entry entry level",
@@ -97,6 +113,44 @@ def _process_results(data, seen_links):
     return jobs
 
 
+class JoobleRateLimited(Exception):
+    """Raised when Jooble keeps returning 429 after all retries - lets
+    callers distinguish "still rate-limited/quota exhausted" from a
+    transient network error, and crucially makes that failure visible
+    instead of silently returning an empty result set."""
+
+
+def _post_with_retry(url, payload):
+    """POSTs to Jooble with retry/backoff on 429 - mirrors the pattern
+    already used for Adzuna/Workday so a transient rate-limit doesn't
+    silently zero out this entire source for the day. Previously, if
+    every retry also came back 429, the loop fell through with no
+    exception raised and no log line - the query silently contributed 0
+    jobs with no visible sign anything had gone wrong. Now that case
+    raises JoobleRateLimited so it's always logged by the caller."""
+    last_error = None
+    exhausted_rate_limit = False
+    for attempt in range(MAX_RETRIES):
+        try:
+            resp = requests.post(url, json=payload, timeout=20)
+            if resp.status_code == 429:
+                exhausted_rate_limit = True
+                time.sleep(4 * (attempt + 1))
+                continue
+            exhausted_rate_limit = False
+            resp.raise_for_status()
+            return resp.json()
+        except requests.RequestException as e:
+            last_error = e
+            exhausted_rate_limit = False
+            time.sleep(2 * (attempt + 1))
+    if exhausted_rate_limit:
+        raise JoobleRateLimited(f"429 after {MAX_RETRIES} attempts")
+    if last_error:
+        raise last_error
+    return {}
+
+
 def fetch():
     api_key = os.getenv("JOOBLE_API_KEY", "").strip()
     if not api_key:
@@ -105,34 +159,53 @@ def fetch():
     url = f"https://jooble.org/api/{api_key}"
     results = []
     seen_links = set()
+    consecutive_rate_limits = 0
+
+    def run_query(keywords, payload, context=""):
+        nonlocal consecutive_rate_limits
+        try:
+            data = _post_with_retry(url, payload)
+        except JoobleRateLimited as e:
+            consecutive_rate_limits += 1
+            print(f"[jooble] rate-limited for '{keywords}'{context}: {e}")
+            return None
+        except requests.RequestException as e:
+            print(f"[jooble] request failed for '{keywords}'{context}: {e}")
+            time.sleep(REQUEST_DELAY_SECONDS)
+            return None
+        consecutive_rate_limits = 0
+        time.sleep(REQUEST_DELAY_SECONDS)
+        return data
 
     for keywords in SEARCH_QUERIES:
+        if consecutive_rate_limits >= CIRCUIT_BREAKER_THRESHOLD:
+            print(
+                f"[jooble] {consecutive_rate_limits} consecutive rate-limit failures - "
+                f"daily quota is likely exhausted, skipping remaining queries"
+            )
+            return results
         payload = {
             "keywords": keywords,
             "location": "Chicago, IL",
             "radius": "30",
         }
-        try:
-            resp = requests.post(url, json=payload, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
-        except requests.RequestException as e:
-            print(f"[jooble] request failed for '{keywords}': {e}")
-            continue
-        results.extend(_process_results(data, seen_links))
+        data = run_query(keywords, payload)
+        if data:
+            results.extend(_process_results(data, seen_links))
 
     for keywords in REMOTE_SEARCH_QUERIES:
+        if consecutive_rate_limits >= CIRCUIT_BREAKER_THRESHOLD:
+            print(
+                f"[jooble] {consecutive_rate_limits} consecutive rate-limit failures - "
+                f"daily quota is likely exhausted, skipping remaining queries"
+            )
+            return results
         payload = {
             "keywords": keywords,
             "location": "",
         }
-        try:
-            resp = requests.post(url, json=payload, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
-        except requests.RequestException as e:
-            print(f"[jooble] request failed for '{keywords}' (remote/midwest): {e}")
-            continue
-        results.extend(_process_results(data, seen_links))
+        data = run_query(keywords, payload, " (remote/midwest)")
+        if data:
+            results.extend(_process_results(data, seen_links))
 
     return results
