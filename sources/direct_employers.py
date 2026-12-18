@@ -12,6 +12,7 @@ Add more employers to EMPLOYERS below as you find ones relevant to your
 search - any invalid/retired token is skipped silently.
 """
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 from filters import passes_filters, detect_tools, detect_work_mode, experience_score, growth_signal_score
@@ -277,16 +278,34 @@ def fetch_workday(employer):
     return results
 
 
+def _fetch_one(employer):
+    if employer["ats"] == "greenhouse":
+        return fetch_greenhouse(employer)
+    if employer["ats"] == "lever":
+        return fetch_lever(employer)
+    if employer["ats"] == "workday":
+        return fetch_workday(employer)
+    return []
+
+
+# Each employer is an independent host (its own Greenhouse/Lever/Workday
+# tenant), so there's no shared rate limit forcing employers to be queried
+# one at a time - only the pacing *within* a single employer's own
+# requests (e.g. Workday's per-page sleep/backoff) matters. Running
+# employers concurrently cuts this source's wall-clock time roughly
+# proportionally to the worker count, since most of the previous runtime
+# was simply waiting on one employer's requests before starting the next.
+MAX_CONCURRENT_EMPLOYERS = 10
+
+
 def fetch():
     results = []
-    for employer in EMPLOYERS:
-        try:
-            if employer["ats"] == "greenhouse":
-                results.extend(fetch_greenhouse(employer))
-            elif employer["ats"] == "lever":
-                results.extend(fetch_lever(employer))
-            elif employer["ats"] == "workday":
-                results.extend(fetch_workday(employer))
-        except Exception as e:
-            print(f"[direct_employers] {employer['name']} failed: {e}")
+    with ThreadPoolExecutor(max_workers=MAX_CONCURRENT_EMPLOYERS) as executor:
+        future_to_employer = {executor.submit(_fetch_one, employer): employer for employer in EMPLOYERS}
+        for future in as_completed(future_to_employer):
+            employer = future_to_employer[future]
+            try:
+                results.extend(future.result())
+            except Exception as e:
+                print(f"[direct_employers] {employer['name']} failed: {e}")
     return results
