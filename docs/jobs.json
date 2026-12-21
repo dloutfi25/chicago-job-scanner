@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T00:21:06.155209+00:00",
-  "count": 934,
+  "generated_at": "2026-12-21T00:25:24.149657+00:00",
+  "count": 926,
   "jobs": [
     {
       "title": "Binding Underwriter",
@@ -140,7 +140,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T14:00:51Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005335763?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
+      "url": "https://www.adzuna.com/land/ad/6005335763?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=5F4326E65690334B6C0D714FBB2CE7DF544B8036",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -179,7 +179,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:37:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998054317?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=86C167BF64B736B8FA8CC4094F11EE49029A287E",
+      "url": "https://www.adzuna.com/land/ad/5998054317?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=86C167BF64B736B8FA8CC4094F11EE49029A287E",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -296,7 +296,7 @@
       "source": "Adzuna",
       "posted": "2026-12-18T16:08:21Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6010157520?se=7hOHbNP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=28D7A0D3FD3A95CA5CF99DEFF7B3FBB489D49930",
+      "url": "https://www.adzuna.com/land/ad/6010157520?se=shr3bdP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=28D7A0D3FD3A95CA5CF99DEFF7B3FBB489D49930",
       "focus": "hybrid_chicago",
       "is_new": false,
       "has_growth_signal": false
@@ -733,19 +733,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Pharmaceutical Field Sales Representative",
-      "company": "ESR Healthcare",
-      "location": "Elgin, IL",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-16T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-7092806754558716325",
-      "focus": "remote_midwest",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "M&A Research Analyst",
       "company": "Initio Capital",
       "location": "Chicago, Cook County",
@@ -833,9 +820,9 @@
       "source": "Adzuna",
       "posted": "2026-12-20T13:29:30Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012708798?se=DlAxZtP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=7EA4455E87E3D505D2C19D02641E2E7F6095B4BA",
+      "url": "https://www.adzuna.com/land/ad/6012708798?se=Oq4tZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=7EA4455E87E3D505D2C19D02641E2E7F6095B4BA",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -887,7 +874,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6012306092?utm_medium=api&utm_source=b354293d",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -913,7 +900,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6012344212?utm_medium=api&utm_source=b354293d",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1028,7 +1015,7 @@
       "source": "Adzuna",
       "posted": "2026-12-19T08:27:12Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6011241541?se=RumIiNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=F4020770E91AEE464DA2931CBD3E5838969BA90D",
+      "url": "https://www.adzuna.com/land/ad/6011241541?se=KvWan9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=F4020770E91AEE464DA2931CBD3E5838969BA90D",
       "focus": "remote_midwest",
       "is_new": false,
       "has_growth_signal": false
@@ -1095,7 +1082,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/6721514470511445949",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1173,7 +1160,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/6658146984723524924",
       "focus": "remote_midwest",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1396,7 +1383,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6012405980?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1604,18 +1591,18 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-5670077350284073376",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
       "title": "Entry-level Claims Call Center Specialist",
-      "company": "First Chicago Insurance Company (FCIC)",
+      "company": "Warrior Insurance Network",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
       "posted": "2026-12-10T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/4672893832931298330",
+      "url": "https://jooble.org/jdp/-3528523757216730935",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -1708,7 +1695,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/3140417483174965429",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1851,7 +1838,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/3348833694585365481",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1916,7 +1903,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/2028071741646234241",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1929,7 +1916,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/3945995131162229995",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -1981,7 +1968,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/1670495758894426570",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -2254,7 +2241,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/2525051612014631330",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -2417,7 +2404,7 @@
       "source": "Adzuna",
       "posted": "2026-10-23T07:13:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5939129726?se=jB6LYNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
+      "url": "https://www.adzuna.com/land/ad/5939129726?se=IKAUYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=467CA9BBEE57CD71BEAFA66D161C9C2692EB0132",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -2430,7 +2417,7 @@
       "source": "Adzuna",
       "posted": "2026-11-07T08:31:27Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5957034039?se=jB6LYNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
+      "url": "https://www.adzuna.com/land/ad/5957034039?se=IKAUYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=64962D200812359770290EA0B482520A1D63AE7A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -2651,7 +2638,7 @@
       "source": "Adzuna",
       "posted": "2026-12-12T02:08:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6000774016?se=DlAxZtP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=B8FC35171DD703D904EFD6B51E732BD76CC78507",
+      "url": "https://www.adzuna.com/land/ad/6000774016?se=Oq4tZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=B8FC35171DD703D904EFD6B51E732BD76CC78507",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -2820,7 +2807,7 @@
       "source": "Adzuna",
       "posted": "2026-11-24T12:40:21Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5977383334?se=0oExetP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=919F3AE07354132B27A8BDEF04AB8B5D726378E2",
+      "url": "https://www.adzuna.com/land/ad/5977383334?se=jC5_idP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=919F3AE07354132B27A8BDEF04AB8B5D726378E2",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": true
@@ -3056,7 +3043,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/5459285889734525393",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": true
     },
     {
@@ -3083,7 +3070,7 @@
         "SQL",
         "Power BI"
       ],
-      "url": "https://www.adzuna.com/land/ad/5997866864?se=wD7bidP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=557A53CA2315FB375F82793292B3CF1CFD6E533D",
+      "url": "https://www.adzuna.com/land/ad/5997866864?se=aukUptP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=557A53CA2315FB375F82793292B3CF1CFD6E533D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -3173,7 +3160,7 @@
       "tools": [
         "ETL/Data Pipelines"
       ],
-      "url": "https://www.adzuna.com/land/ad/6000390546?se=wD7bidP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=EC6B66910248A84EA44046FDECA642C1BA89668A",
+      "url": "https://www.adzuna.com/land/ad/6000390546?se=aukUptP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=EC6B66910248A84EA44046FDECA642C1BA89668A",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -3225,7 +3212,7 @@
       "source": "Adzuna",
       "posted": "2026-09-16T01:01:04Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5885659710?se=ItUTWdP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
+      "url": "https://www.adzuna.com/land/ad/5885659710?se=pIgVWdP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=007289B52B34820F3B2E77BCEC0C9F6C91A75AA5",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3238,7 +3225,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T05:58:36Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949083501?se=ItUTWdP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
+      "url": "https://www.adzuna.com/land/ad/5949083501?se=pIgVWdP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=DA9CEDE3038F069FC259F8BDFE636A9D98FB2856",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3279,7 +3266,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/3530352174?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -3500,7 +3487,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6012026792?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -3771,7 +3758,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T22:07:25Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6009070829?se=IhOGXdP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=DE8743ED9F44A0F1C84EBB90F915F215F4264B20",
+      "url": "https://www.adzuna.com/land/ad/6009070829?se=Svo0XtP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=DE8743ED9F44A0F1C84EBB90F915F215F4264B20",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3784,7 +3771,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T20:03:24Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008948407?se=IhOGXdP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=6DAFF8D18FE5411588A941A9FA9239ACF41A56EE",
+      "url": "https://www.adzuna.com/land/ad/6008948407?se=Svo0XtP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=6DAFF8D18FE5411588A941A9FA9239ACF41A56EE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3797,7 +3784,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T06:26:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5949104778?se=IhOGXdP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
+      "url": "https://www.adzuna.com/land/ad/5949104778?se=Svo0XtP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=45C884F13ED04FA639B9FE65BFF3C3AFED2823E4",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3810,7 +3797,7 @@
       "source": "Adzuna",
       "posted": "2026-09-03T14:31:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5869482008?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
+      "url": "https://www.adzuna.com/land/ad/5869482008?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=328105B7BC4778FEC41DD923FDDE3636E6B8675D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3823,7 +3810,7 @@
       "source": "Adzuna",
       "posted": "2026-09-02T13:23:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5867410820?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
+      "url": "https://www.adzuna.com/land/ad/5867410820?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=6556B3B3A3C969015A631085AC97E447D7596C92",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3836,7 +3823,7 @@
       "source": "Adzuna",
       "posted": "2025-07-31T18:18:01Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5330784972?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
+      "url": "https://www.adzuna.com/land/ad/5330784972?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3849,7 +3836,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T04:35:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974890578?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
+      "url": "https://www.adzuna.com/land/ad/5974890578?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=6DE7298655F4233A4860E20D336E382E32640687",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3875,7 +3862,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T02:47:50Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990795830?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
+      "url": "https://www.adzuna.com/land/ad/5990795830?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=DBE9D9C9FF53D387C214CFA16B34A2DC36CF9E11",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -3992,9 +3979,9 @@
       "source": "Adzuna",
       "posted": "2026-10-24T02:31:50Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5940156741?se=Ipc9XtP88RGDYYfaVJH30w&utm_medium=api&utm_source=b354293d&v=7DD6F311957AEDE1B0B74292E282A6018D3EABEB",
+      "url": "https://www.adzuna.com/land/ad/5940156741?se=qJMUX9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=7DD6F311957AEDE1B0B74292E282A6018D3EABEB",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -4057,7 +4044,7 @@
       "source": "Adzuna",
       "posted": "2026-11-27T07:14:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5980669746?se=jB6LYNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
+      "url": "https://www.adzuna.com/land/ad/5980669746?se=IKAUYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=30452C0EED8145ACA67C9693F13308457EFA4E86",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4109,7 +4096,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T20:05:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008948798?se=jB6LYNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=5684AF59076BAA50622B7F8EE8E8D292972D04BD",
+      "url": "https://www.adzuna.com/land/ad/6008948798?se=IKAUYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=5684AF59076BAA50622B7F8EE8E8D292972D04BD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4122,7 +4109,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T06:07:30Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008159873?se=jB6LYNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=6F67308023B841654E6EFFAEBC31C1365934483E",
+      "url": "https://www.adzuna.com/land/ad/6008159873?se=IKAUYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=6F67308023B841654E6EFFAEBC31C1365934483E",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4135,7 +4122,7 @@
       "source": "Adzuna",
       "posted": "2026-11-03T23:48:03Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952541713?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
+      "url": "https://www.adzuna.com/land/ad/5952541713?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=243554990448AC34C68BC32188446A9FAD7908DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4148,7 +4135,7 @@
       "source": "Adzuna",
       "posted": "2026-11-08T13:00:31Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5958345968?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=321A1F09E85E17F67845E293B6FC1CFFB36E722B",
+      "url": "https://www.adzuna.com/land/ad/5958345968?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=321A1F09E85E17F67845E293B6FC1CFFB36E722B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4161,7 +4148,7 @@
       "source": "Adzuna",
       "posted": "2026-11-20T12:18:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5973141718?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
+      "url": "https://www.adzuna.com/land/ad/5973141718?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=93C826F00CB3B6469AA1BBC236AE401E761DB9C7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4174,7 +4161,7 @@
       "source": "Adzuna",
       "posted": "2026-06-13T00:51:34Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5762067320?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=045E9DB26F223660F14BCB74C54EE98FB4D14634",
+      "url": "https://www.adzuna.com/land/ad/5762067320?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=045E9DB26F223660F14BCB74C54EE98FB4D14634",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -4187,7 +4174,7 @@
       "source": "Adzuna",
       "posted": "2026-10-29T04:10:19Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5945439620?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
+      "url": "https://www.adzuna.com/land/ad/5945439620?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=26B6D90EF9ABF3A1E6ED384FA2772714572EE72B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4200,7 +4187,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T13:38:05Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998245069?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
+      "url": "https://www.adzuna.com/land/ad/5998245069?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=25EABDAD3C7D1C95801CB3EDBCCE1F416251F311",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4213,7 +4200,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:38:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998410971?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
+      "url": "https://www.adzuna.com/land/ad/5998410971?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=F575A04FFEF67E7EED9806A1F7C10427468340C7",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -4226,7 +4213,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T12:03:29Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005272016?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=1F3CB25F8511309B9EF46F6F5228EAB97EAAB3AD",
+      "url": "https://www.adzuna.com/land/ad/6005272016?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=1F3CB25F8511309B9EF46F6F5228EAB97EAAB3AD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4239,7 +4226,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T10:13:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961761235?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
+      "url": "https://www.adzuna.com/land/ad/5961761235?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=41698F34FB2333A7F1D723E2A40BB8A90129FFDE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4252,7 +4239,7 @@
       "source": "Adzuna",
       "posted": "2026-12-18T14:04:56Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6010059721?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=C627180A422B8D55B272D320A895A19693FB2203",
+      "url": "https://www.adzuna.com/land/ad/6010059721?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=C627180A422B8D55B272D320A895A19693FB2203",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4265,7 +4252,7 @@
       "source": "Adzuna",
       "posted": "2026-12-15T13:56:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6005333446?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=1EDB938D72B6515F5E04D6712FEDC7FBDA20B0CD",
+      "url": "https://www.adzuna.com/land/ad/6005333446?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=1EDB938D72B6515F5E04D6712FEDC7FBDA20B0CD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4317,7 +4304,7 @@
       "source": "Adzuna",
       "posted": "2026-10-11T01:38:37Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5922935369?se=0tNhYdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
+      "url": "https://www.adzuna.com/land/ad/5922935369?se=JP_YYtP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=B0707EDA40BA6A644E9A4D29F206F1F390C1C5E0",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4460,7 +4447,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T09:06:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979758027?se=evlqYtP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
+      "url": "https://www.adzuna.com/land/ad/5979758027?se=5s21Y9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=E09CCB34A29004289091739D833F79BE48C3F6AE",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4499,7 +4486,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T06:45:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5916796540?se=evlqYtP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
+      "url": "https://www.adzuna.com/land/ad/5916796540?se=5s21Y9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=B4EF3A4B4923B84EE266EBA9FD32CB72C49C58DB",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -4538,9 +4525,9 @@
       "source": "Adzuna",
       "posted": "2026-12-20T08:10:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012344391?se=evlqYtP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=A21C9A7498C08999D7CC9DCD8E3E3C68B44A90C4",
+      "url": "https://www.adzuna.com/land/ad/6012344391?se=5s21Y9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=A21C9A7498C08999D7CC9DCD8E3E3C68B44A90C4",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -4759,7 +4746,7 @@
       "source": "Adzuna",
       "posted": "2026-12-20T13:29:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012709105?se=hqXxZNP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=4491520A74A1E82C1E71D9BCDCD6B72A3AEEAEAE",
+      "url": "https://www.adzuna.com/land/ad/6012709105?se=FJATZtP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=4491520A74A1E82C1E71D9BCDCD6B72A3AEEAEAE",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -5019,7 +5006,7 @@
       "source": "Adzuna",
       "posted": "2026-12-20T00:28:12Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6011922563?se=DlAxZtP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=1614E4AD249E69046E14B8D015055026A5C92C8A",
+      "url": "https://www.adzuna.com/land/ad/6011922563?se=Oq4tZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=1614E4AD249E69046E14B8D015055026A5C92C8A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5058,7 +5045,7 @@
       "source": "Adzuna",
       "posted": "2026-10-15T21:29:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5929695178?se=YqkPZ9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=E98FA8E0883494EE8FFB6586392A17FC75EE4150",
+      "url": "https://www.adzuna.com/land/ad/5929695178?se=dqjnZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=E98FA8E0883494EE8FFB6586392A17FC75EE4150",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5071,7 +5058,7 @@
       "source": "Adzuna",
       "posted": "2025-05-29T15:47:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5222380966?se=YqkPZ9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
+      "url": "https://www.adzuna.com/land/ad/5222380966?se=dqjnZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=F728B2814A3F8A74E812727964FF5706E12A2E5E",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5084,7 +5071,7 @@
       "source": "Adzuna",
       "posted": "2026-12-05T07:27:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5991039579?se=YqkPZ9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
+      "url": "https://www.adzuna.com/land/ad/5991039579?se=dqjnZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=DF664A4401561C31773E1E99D8E7FD4ADB5F03C6",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5214,7 +5201,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T00:56:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999038548?se=YqkPZ9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
+      "url": "https://www.adzuna.com/land/ad/5999038548?se=dqjnZ9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=C01AC4E0C7D972ED3C805DE354FBD42EF8AB5042",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5318,9 +5305,9 @@
       "source": "Adzuna",
       "posted": "2026-12-20T11:15:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012545001?se=JDeWaNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=6B07DD722DBCD9CBC54F2445792466E9B8C57264",
+      "url": "https://www.adzuna.com/land/ad/6012545001?se=OMweadP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=6B07DD722DBCD9CBC54F2445792466E9B8C57264",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -5435,7 +5422,7 @@
       "source": "Adzuna",
       "posted": "2026-08-27T05:08:33Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5858072377?se=JDeWaNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=1EA947B62DA8AC62CB27B3460A158216276C6B0A",
+      "url": "https://www.adzuna.com/land/ad/5858072377?se=OMweadP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=1EA947B62DA8AC62CB27B3460A158216276C6B0A",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5448,7 +5435,7 @@
       "source": "Adzuna",
       "posted": "2026-12-19T03:50:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6010893379?se=JDeWaNP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=F2C99F7AD7BC364342D1B3E49ED8927A1E483CE1",
+      "url": "https://www.adzuna.com/land/ad/6010893379?se=OMweadP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=F2C99F7AD7BC364342D1B3E49ED8927A1E483CE1",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5476,7 +5463,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6009658523?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -5513,7 +5500,7 @@
       "source": "Adzuna",
       "posted": "2026-11-26T10:09:46Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5979795972?se=WPQRatP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
+      "url": "https://www.adzuna.com/land/ad/5979795972?se=AvnfatP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=9C408E766172301C384F431C6654EB415D3F8517",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5539,7 +5526,7 @@
       "source": "Adzuna",
       "posted": "2026-11-18T01:31:48Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5969937053?se=WPQRatP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
+      "url": "https://www.adzuna.com/land/ad/5969937053?se=AvnfatP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=63A52B690760C4EB1EC9C4BEE2F77FAF94589B52",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -5669,7 +5656,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T07:17:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008202820?se=wP_3atP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=CE91ADA8096E8D4483CE6A7F5152EC5FA2CE623D",
+      "url": "https://www.adzuna.com/land/ad/6008202820?se=vATXbNP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=CE91ADA8096E8D4483CE6A7F5152EC5FA2CE623D",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5695,7 +5682,7 @@
       "source": "Adzuna",
       "posted": "2026-09-26T10:25:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5899766822?se=7hOHbNP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
+      "url": "https://www.adzuna.com/land/ad/5899766822?se=shr3bdP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=EEBD3447AD5375FD0F0277C2871E521DB4946494",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5890,7 +5877,7 @@
       "source": "Adzuna",
       "posted": "2026-11-13T05:15:13Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5964353122?se=7hOHbNP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
+      "url": "https://www.adzuna.com/land/ad/5964353122?se=shr3bdP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=6DEB941D7E4C5173C5515418CD70782EC10E3FEA",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5903,7 +5890,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T08:10:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933312928?se=7hOHbNP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
+      "url": "https://www.adzuna.com/land/ad/5933312928?se=shr3bdP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=068B5A8804D78047732D6D5A57594697ECFF4842",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5916,7 +5903,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T01:12:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961219102?se=7hOHbNP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
+      "url": "https://www.adzuna.com/land/ad/5961219102?se=shr3bdP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=825F6EC3F8C6DCE7520E5A9C15CD239A0306CFE3",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5929,7 +5916,7 @@
       "source": "Adzuna",
       "posted": "2026-11-01T21:52:32Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5950116268?se=vITObdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=B76A0EC759DA66C4180967941A961BE5594BCE31",
+      "url": "https://www.adzuna.com/land/ad/5950116268?se=1t72gNP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=B76A0EC759DA66C4180967941A961BE5594BCE31",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -5981,7 +5968,7 @@
       "source": "Adzuna",
       "posted": "2025-06-10T05:13:25Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242329918?se=vITObdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=4EA87A4E377978BC58F5A1A1F04B0A387FDB1304",
+      "url": "https://www.adzuna.com/land/ad/5242329918?se=1t72gNP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=4EA87A4E377978BC58F5A1A1F04B0A387FDB1304",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6085,7 +6072,7 @@
       "source": "Adzuna",
       "posted": "2025-06-10T06:43:57Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5242521728?se=eJm2btP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
+      "url": "https://www.adzuna.com/land/ad/5242521728?se=9KNYgtP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=CAF71109F27BC1F43947D1008F8BA731D1B58AC7",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6098,7 +6085,7 @@
       "source": "Adzuna",
       "posted": "2026-10-18T09:00:16Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5933354359?se=eJm2btP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
+      "url": "https://www.adzuna.com/land/ad/5933354359?se=9KNYgtP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=05036863C95FCFB8B67908B5718BF661396208DD",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6111,7 +6098,7 @@
       "source": "Adzuna",
       "posted": "2026-09-22T08:22:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5893945766?se=eJm2btP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
+      "url": "https://www.adzuna.com/land/ad/5893945766?se=9KNYgtP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=49BDC72C663D5D808A2C7EDEDC19BFE1D274B573",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -6698,7 +6685,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6012269377?utm_medium=api&utm_source=b354293d",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -6709,9 +6696,9 @@
       "source": "Adzuna",
       "posted": "2026-12-20T11:15:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012542872?se=cLLGddP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=EDC283677F354143434BC892828C293B5CA7A1BE",
+      "url": "https://www.adzuna.com/land/ad/6012542872?se=tKXmh9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=EDC283677F354143434BC892828C293B5CA7A1BE",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -6774,7 +6761,7 @@
       "source": "Adzuna",
       "posted": "2025-11-12T06:59:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5491814684?se=cLLGddP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
+      "url": "https://www.adzuna.com/land/ad/5491814684?se=tKXmh9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=39AA6C9E218A76A9B6902235A87444CC2417FD47",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7138,7 +7125,7 @@
       "source": "Adzuna",
       "posted": "2026-12-13T22:54:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003104060?se=ZrCod9P88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=E4FFAF8AC6F7D684E8F626EDF6AE8AECA8E9960C",
+      "url": "https://www.adzuna.com/land/ad/6003104060?se=OIq5iNP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=E4FFAF8AC6F7D684E8F626EDF6AE8AECA8E9960C",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7151,7 +7138,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T00:24:06Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5974689113?se=ZrCod9P88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=0E8A14171CFFFB874BABD768236FCFE68B361B22",
+      "url": "https://www.adzuna.com/land/ad/5974689113?se=OIq5iNP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=0E8A14171CFFFB874BABD768236FCFE68B361B22",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7476,7 +7463,7 @@
       "source": "Adzuna",
       "posted": "2026-11-16T22:04:14Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5968468756?se=0oExetP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
+      "url": "https://www.adzuna.com/land/ad/5968468756?se=jC5_idP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=320338D3A3D476E35E3E37E4EAFC15809B74497B",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7489,7 +7476,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T15:32:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996472798?se=0oExetP88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
+      "url": "https://www.adzuna.com/land/ad/5996472798?se=jC5_idP88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=DE7461F5C5E649FAD0D206064E75B500D5167172",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -7814,7 +7801,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T02:08:08Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003331734?se=-LU0fNP88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=F5238F8F1E3E6380D6E5A07563B8A27363089297",
+      "url": "https://www.adzuna.com/land/ad/6003331734?se=yKEPi9P88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=F5238F8F1E3E6380D6E5A07563B8A27363089297",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -8425,7 +8412,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T07:55:15Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975018714?se=wD7bidP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
+      "url": "https://www.adzuna.com/land/ad/5975018714?se=aukUptP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=B7FEBDB78A1DCA110262E3F6E5914B17D577CD81",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8581,7 +8568,7 @@
       "source": "Adzuna",
       "posted": "2026-12-09T13:32:38Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5996370156?se=wD7bidP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
+      "url": "https://www.adzuna.com/land/ad/5996370156?se=aukUptP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=75F4F39CACF0BC28861E445612A1BF2A28D0661C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8737,7 +8724,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:17:42Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999716044?se=RpiBi9P88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
+      "url": "https://www.adzuna.com/land/ad/5999716044?se=yr3Up9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=A5D67FD4814F4F971BD05045251B9B31D5ABC862",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8763,7 +8750,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T15:36:52Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998405519?se=RpiBi9P88RGeba-AbBexvQ&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
+      "url": "https://www.adzuna.com/land/ad/5998405519?se=yr3Up9P88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=04C724CED367DE7DBFF431B76CFC090E383C4931",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8789,7 +8776,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T06:49:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989452273?se=yEsPjNP88RG0X6qIHKck7A&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
+      "url": "https://www.adzuna.com/land/ad/5989452273?se=lmRNqNP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=C9BAF3CB52A36BFE1468A3FA607D3638BEC32DC5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8867,7 +8854,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T08:20:07Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999729278?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
+      "url": "https://www.adzuna.com/land/ad/5999729278?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8880,7 +8867,7 @@
       "source": "Adzuna",
       "posted": "2026-12-14T08:21:00Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6003774512?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
+      "url": "https://www.adzuna.com/land/ad/6003774512?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=9630286A7F9A8E64DBEC52F3A84C8E56BCFBAA62",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8934,7 +8921,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/6011073800?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -8958,7 +8945,7 @@
       "source": "Adzuna",
       "posted": "2026-12-17T20:03:31Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6008948478?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=62211908F7ABCC0A7C893EC408BC4AE3E1E81AA9",
+      "url": "https://www.adzuna.com/land/ad/6008948478?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=62211908F7ABCC0A7C893EC408BC4AE3E1E81AA9",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8971,7 +8958,7 @@
       "source": "Adzuna",
       "posted": "2026-11-11T08:08:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5961615794?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
+      "url": "https://www.adzuna.com/land/ad/5961615794?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=D045682E9EF6FD4F8BB473433101FB300DC2EAF8",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8984,7 +8971,7 @@
       "source": "Adzuna",
       "posted": "2026-08-11T22:03:31Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5837592522?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
+      "url": "https://www.adzuna.com/land/ad/5837592522?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=4A466F58603073545B059329CE02F1D2193AC740",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -8997,7 +8984,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T15:15:39Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989972026?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
+      "url": "https://www.adzuna.com/land/ad/5989972026?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=9898B5AEB25186D4DC5D489A367514D5C06DB9C0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9010,7 +8997,7 @@
       "source": "Adzuna",
       "posted": "2026-10-07T00:05:35Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5915335739?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
+      "url": "https://www.adzuna.com/land/ad/5915335739?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=894042173E310A04A46687396BE9F06A8C413C1B",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9023,7 +9010,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T15:17:55Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5989977607?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
+      "url": "https://www.adzuna.com/land/ad/5989977607?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=88A81AFAFDCEBB40C4674673C63B225D0CC96E5D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9049,7 +9036,7 @@
       "source": "Adzuna",
       "posted": "2026-12-04T23:19:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5990463350?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
+      "url": "https://www.adzuna.com/land/ad/5990463350?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=5AA84484DC3FB809AC3AA9B3CF395C36C73FAB82",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9062,7 +9049,7 @@
       "source": "Adzuna",
       "posted": "2026-12-18T08:19:59Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6009710522?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=5B9B4C909DF8224FD14C09F90555747271345BDC",
+      "url": "https://www.adzuna.com/land/ad/6009710522?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=5B9B4C909DF8224FD14C09F90555747271345BDC",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9075,7 +9062,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T01:54:26Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5999149793?se=cKgYjdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
+      "url": "https://www.adzuna.com/land/ad/5999149793?se=5pM0q9P88RGO1YpiA0HIEQ&utm_medium=api&utm_source=b354293d&v=7062FBBF1F1549E93C950EA96CEFBFC488861FA2",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9231,7 +9218,7 @@
       "source": "Adzuna",
       "posted": "2026-12-19T08:22:43Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6011220451?se=tDwpkNP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=8AD9D358ECB56C0CA83405A059D782AA97B16280",
+      "url": "https://www.adzuna.com/land/ad/6011220451?se=EBLQrdP88RGwYdEHukCWvQ&utm_medium=api&utm_source=b354293d&v=8AD9D358ECB56C0CA83405A059D782AA97B16280",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9244,7 +9231,7 @@
       "source": "Adzuna",
       "posted": "2026-12-18T08:23:45Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6009733566?se=ihqBk9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=2BEE78133DEBEE5FF83C58DCA711A0F645C23C8C",
+      "url": "https://www.adzuna.com/land/ad/6009733566?se=qv9Ou9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=2BEE78133DEBEE5FF83C58DCA711A0F645C23C8C",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9309,7 +9296,7 @@
       "source": "Adzuna",
       "posted": "2024-12-27T18:27:47Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/4990594292?se=ihqBk9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
+      "url": "https://www.adzuna.com/land/ad/4990594292?se=qv9Ou9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=E22D4C5900F62610B856F17112C40B0FB7B69846",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9322,7 +9309,7 @@
       "source": "Adzuna",
       "posted": "2026-12-10T11:39:18Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5998060354?se=ihqBk9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
+      "url": "https://www.adzuna.com/land/ad/5998060354?se=qv9Ou9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=E04699230567AB988FE5091B351E5B8F1C6ECF9D",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9335,7 +9322,7 @@
       "source": "Adzuna",
       "posted": "2026-11-22T08:17:58Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5975079349?se=ihqBk9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
+      "url": "https://www.adzuna.com/land/ad/5975079349?se=qv9Ou9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=0620F40FD4E9A86DC92E383B640AD1D7CEEB73A5",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9348,7 +9335,7 @@
       "source": "Adzuna",
       "posted": "2026-11-04T08:16:41Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/5952973070?se=ihqBk9P88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
+      "url": "https://www.adzuna.com/land/ad/5952973070?se=qv9Ou9P88RGugoyepRahHg&utm_medium=api&utm_source=b354293d&v=CCE2A2506355EC51C9651F72E357D213334A5624",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9389,7 +9376,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5973943933?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -9569,7 +9556,7 @@
       "source": "Adzuna",
       "posted": "2026-12-11T21:43:22Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6000487628?se=pptNmNP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
+      "url": "https://www.adzuna.com/land/ad/6000487628?se=gjbjvdP88RGyXvd8pZbabg&utm_medium=api&utm_source=b354293d&v=F43B266E88D879431F25FE262BD03C7961F34DD0",
       "focus": "remote_us",
       "is_new": false,
       "has_growth_signal": false
@@ -9621,9 +9608,9 @@
       "source": "Adzuna",
       "posted": "2026-12-20T08:23:20Z",
       "tools": [],
-      "url": "https://www.adzuna.com/land/ad/6012390955?se=2mbOmtP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=1E7864A985F5151DC3D620EA113EF9D7392C6942",
+      "url": "https://www.adzuna.com/land/ad/6012390955?se=Sg_BwdP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=b354293d&v=1E7864A985F5151DC3D620EA113EF9D7392C6942",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -9909,7 +9896,7 @@
       "tools": [],
       "url": "https://www.adzuna.com/details/5996121664?utm_medium=api&utm_source=b354293d",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -9978,19 +9965,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Customer Service Representative II",
-      "company": "Baxter International",
-      "location": "Deerfield, Illinois",
-      "work_mode": "Unknown",
-      "source": "Direct - Baxter International (Workday)",
-      "posted": "Posted 4 Days Ago",
-      "tools": [],
-      "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Customer-Service-Representative-II_JR-215198-1",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Bilingual Enterprise Account Executive (Key Accounts-Mandarin, English)",
       "company": "Chowbus",
       "location": "Los Angeles, California, United States",
@@ -10004,15 +9978,28 @@
       "has_growth_signal": false
     },
     {
-      "title": "Associate Sales Representative, CRM (New Braunfels, TX)",
+      "title": "Financial Analyst",
       "company": "Abbott Laboratories",
-      "location": "United States - Texas - Remote",
-      "work_mode": "Remote",
+      "location": "United States - Illinois - Abbott Park",
+      "work_mode": "Unknown",
       "source": "Direct - Abbott Laboratories (Workday)",
-      "posted": "Posted 30+ Days Ago",
+      "posted": "Posted 4 Days Ago",
       "tools": [],
-      "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers2/job/United-States---Texas---Remote/Associate-Sales-Representative--CRM--New-Braunfels--TX-_31152123",
-      "focus": "remote_us",
+      "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers2/job/United-States---Illinois---Abbott-Park/Financial-Analyst_31169380",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Strategy Business Analyst - WLF",
+      "company": "Wintrust Financial",
+      "location": "Rosemont, IL",
+      "work_mode": "Unknown",
+      "source": "Direct - Wintrust Financial (Workday)",
+      "posted": "Posted 6 Days Ago",
+      "tools": [],
+      "url": "https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Strategy-Business-Analyst---WLF_262332",
+      "focus": "other",
       "is_new": false,
       "has_growth_signal": false
     },
@@ -10057,15 +10044,28 @@
     },
     {
       "title": "Data Entry Specialist",
-      "company": "Lexitas",
+      "company": "Lexitas Legal",
       "location": "Chicago, IL",
       "work_mode": "On-site",
       "source": "Jooble",
-      "posted": "2026-12-20T00:00:00.0000000",
+      "posted": "2026-12-16T21:57:20.1000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/1039534891468614286",
+      "url": "https://jooble.org/jdp/-338581485024576972",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Immigration Attorney",
+      "company": "Chinese Mutual Aid Association Inc",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-11T16:49:24.9430000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-9153947132870500649",
+      "focus": "other",
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10108,14 +10108,14 @@
       "has_growth_signal": false
     },
     {
-      "title": "Warehouse Clerk - Weekend Night Shift",
+      "title": "Warehouse Clerk - Weekend Day Shift",
       "company": "Crane WW",
       "location": "La Grange, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-17T09:52:25.8000000",
+      "posted": "2026-12-18T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-8260070122867652280",
+      "url": "https://jooble.org/jdp/-6058990033459086697",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10238,19 +10238,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Data Reporting Analyst",
-      "company": "Strategic Employment",
-      "location": "Westchester, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-18T09:33:45.8670000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/7894188420251687852",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
       "title": "Data Analyst",
       "company": "Agama",
       "location": "Chicago, IL",
@@ -10259,6 +10246,19 @@
       "posted": "2026-12-17T00:00:00.0000000",
       "tools": [],
       "url": "https://jooble.org/jdp/-8315616289354443644",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Data Reporting Analyst",
+      "company": "Strategic Employment",
+      "location": "Westchester, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-18T09:33:45.8670000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/7894188420251687852",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10273,7 +10273,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/7691006472683361564",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10330,19 +10330,6 @@
     },
     {
       "title": "Accounts Payable Clerk",
-      "company": "Aperion Care",
-      "location": "Lincolnwood, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-17T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/9047416766714008719",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Accounts Payable Clerk",
       "company": "Milton Industries INC",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
@@ -10356,52 +10343,26 @@
     },
     {
       "title": "Accounts Payable Clerk",
-      "company": "UKG Inc.",
-      "location": "Chicago, IL",
+      "company": "Aperion Care",
+      "location": "Lincolnwood, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-16T00:00:00.0000000",
+      "posted": "2026-12-17T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-6672233425571119249",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Accounts Payable Clerk",
-      "company": "Ubiquiti",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-16T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/2613711018769405288",
+      "url": "https://jooble.org/jdp/9047416766714008719",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
     },
     {
       "title": "Accounts Payable Clerk (Part Time)",
-      "company": "National Power Rodding Corp",
+      "company": "Ace Pipe Cleaning",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
       "posted": "2026-12-19T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/5589629940272812567",
-      "focus": "other",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Accounts Payable Clerk",
-      "company": "Shirley Ryan AbilityLab",
-      "location": "Chicago, IL",
-      "work_mode": "Unknown",
-      "source": "Jooble",
-      "posted": "2026-12-18T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1030149739437363790",
+      "url": "https://jooble.org/jdp/-3752295327239592254",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10434,6 +10395,45 @@
     },
     {
       "title": "Accounts Payable Clerk",
+      "company": "Ubiquiti",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-16T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/2613711018769405288",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Accounts Payable Clerk",
+      "company": "UKG Inc.",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-16T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-6672233425571119249",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Accounts Payable Clerk",
+      "company": "Shirley Ryan AbilityLab",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-18T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-1030149739437363790",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
+      "title": "Accounts Payable Clerk",
       "company": "Solve IT Strategies, Inc.",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
@@ -10447,13 +10447,13 @@
     },
     {
       "title": "Accounts Payable Clerk",
-      "company": "Friend Family Health Center",
+      "company": "FriendHealth",
       "location": "Chicago, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-17T00:00:00.0000000",
+      "posted": "2026-12-20T00:00:00.0000000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-4499236238570224189",
+      "url": "https://jooble.org/jdp/-6326447990311975506",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10589,6 +10589,19 @@
       "has_growth_signal": false
     },
     {
+      "title": "Income Auditor",
+      "company": "Hongkong and Shanghai Hotels",
+      "location": "Chicago, IL",
+      "work_mode": "Unknown",
+      "source": "Jooble",
+      "posted": "2026-12-16T00:00:00.0000000",
+      "tools": [],
+      "url": "https://jooble.org/jdp/-8969271192349338145",
+      "focus": "other",
+      "is_new": false,
+      "has_growth_signal": false
+    },
+    {
       "title": "Inventory Auditor",
       "company": "ADEX",
       "location": "Chicago, IL",
@@ -10598,18 +10611,18 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-592857317499866917",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
       "title": "Payroll Clerk",
       "company": "MV Transportation",
-      "location": "Evanston, IL",
+      "location": "Maywood, IL",
       "work_mode": "Unknown",
       "source": "Jooble",
-      "posted": "2026-12-18T00:00:00.0000000",
+      "posted": "2026-12-17T08:59:17.7300000",
       "tools": [],
-      "url": "https://jooble.org/jdp/-6859166549577073274",
+      "url": "https://jooble.org/jdp/-821897049856220615",
       "focus": "other",
       "is_new": false,
       "has_growth_signal": false
@@ -10741,7 +10754,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-8361767872061934446",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10793,7 +10806,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/7618469998286757729",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -10949,7 +10962,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/5612487857773535291",
       "focus": "other",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11118,7 +11131,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-1583727187576247817",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11183,7 +11196,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/3851969829427600347",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11196,7 +11209,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/1590299314835221939",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11313,7 +11326,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-4653886610041710367",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11404,7 +11417,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/5649416886296032325",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11456,7 +11469,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/-934271694526878089",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11599,7 +11612,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/7411636876563892027",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11677,7 +11690,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/6177373303288321361",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11742,7 +11755,7 @@
       "tools": [],
       "url": "https://jooble.org/jdp/5357697852651533644",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11785,123 +11798,6 @@
       "has_growth_signal": false
     },
     {
-      "title": "Regional Medical Sales Representative (DME)",
-      "company": "Talentry LLC",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-18T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/7877677477274397534",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "1099 Independent Medical Device Sales Representative",
-      "company": "AppliedVR",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-16T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-4251859181113117961",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative | Hormone Therapy",
-      "company": "EVEXIAS Health Solutions",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-19T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-3402881817656210724",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative",
-      "company": "Drs E&e Investment Llc",
-      "location": "Los Angeles, CA",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-20T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1955932977103274849",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Devices Sales Representative",
-      "company": "Arrowhead Talent Solutions",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-20T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-933019870926627507",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical/Laboratory Sales Representative: New Jersey",
-      "company": "StatLab",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-17T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-1156100702546649452",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative (Denver, CO)",
-      "company": "AOTI Inc",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-17T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/4384425815569759831",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Sales Representative",
-      "company": "Sales Stars",
-      "location": "United States",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-16T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-8740516672092012265",
-      "focus": "remote_us",
-      "is_new": false,
-      "has_growth_signal": false
-    },
-    {
-      "title": "Medical Device Sales Representative",
-      "company": "HoverTech International",
-      "location": "Raleigh, NC",
-      "work_mode": "Remote",
-      "source": "Jooble",
-      "posted": "2026-12-02T00:00:00.0000000",
-      "tools": [],
-      "url": "https://jooble.org/jdp/-2299630825920925201",
-      "focus": "remote_us",
-      "is_new": true,
-      "has_growth_signal": false
-    },
-    {
       "title": "Enterprise Account Executive - United Kingdom",
       "company": "ClickHouse",
       "location": "UK Only",
@@ -11911,7 +11807,7 @@
       "tools": [],
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11924,7 +11820,7 @@
       "tools": [],
       "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
@@ -11937,7 +11833,7 @@
       "tools": [],
       "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
       "focus": "remote_us",
-      "is_new": true,
+      "is_new": false,
       "has_growth_signal": false
     },
     {
