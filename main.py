@@ -310,8 +310,8 @@ def main():
     ats_links = get_direct_ats_links()
 
     write_csv(clean_jobs, full_csv)
-    write_html(clean_jobs, full_html, "Chicago Data Entry Jobs - Full List", quick_links=quick_links, ats_links=ats_links)
-    write_html(clean_jobs, latest_html, "Chicago Data Entry Jobs - Full List", quick_links=quick_links, ats_links=ats_links)
+    write_html(clean_jobs, full_html, "Chicago Entry-Level Jobs - Full List", quick_links=quick_links, ats_links=ats_links)
+    write_html(clean_jobs, latest_html, "Chicago Entry-Level Jobs - Full List", quick_links=quick_links, ats_links=ats_links)
 
     if flagged_jobs:
         write_html(flagged_jobs, flagged_html, "Excluded - Flagged for Possible Scam Signals", show_flags=True)
@@ -320,7 +320,7 @@ def main():
 
     if new_jobs:
         new_html = OUTPUT_DIR / f"new_jobs_{date_str}.html"
-        write_html(new_jobs, new_html, "New Chicago Data Entry Jobs Today", quick_links=quick_links, ats_links=ats_links)
+        write_html(new_jobs, new_html, "New Chicago Entry-Level Jobs Today", quick_links=quick_links, ats_links=ats_links)
         send_digest(new_jobs, new_html)
     else:
         print("No new jobs since last run - skipping email.")

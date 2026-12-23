@@ -21,7 +21,7 @@ def send_digest(jobs, html_path):
         html_body = f.read()
 
     msg = MIMEMultipart("alternative")
-    msg["Subject"] = f"Chicago Data Entry Jobs - {len(jobs)} new listing(s)"
+    msg["Subject"] = f"Chicago Entry-Level Jobs - {len(jobs)} new listing(s)"
     msg["From"] = email_from
     msg["To"] = email_to
     msg.attach(MIMEText(html_body, "html"))

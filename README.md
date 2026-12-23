@@ -1,9 +1,11 @@
-# Chicago Data Entry Job Scanner
+# Chicago Entry-Level Job Scanner
 
-Finds **entry-level data entry jobs in/around Chicago** every day, screens
-them for common scam red flags, and gives you a report + optional email
-digest. Built to stay fully within each site's Terms of Service — no
-scraping of sites that prohibit it.
+Finds **entry-level jobs in/around Chicago** every day — data entry,
+logistics, analytics, financial services, operations, admin/office,
+and entry-level sales roles — screens them for common scam red flags,
+and gives you a report + optional email digest. Built to stay fully
+within each site's Terms of Service — no scraping of sites that
+prohibit it.
 
 ## How it sources jobs
 
@@ -17,11 +19,12 @@ scraping of sites that prohibit it.
 | **Craigslist Chicago** | Manual Quick Link | Their search RSS feeds are discontinued (403); scraping HTML pages has the same ToS risk as Indeed/LinkedIn |
 
 Every report includes a **Quick Links** section with pre-filtered Indeed,
-LinkedIn, and Craigslist search URLs (data entry, entry level, Chicago,
-last 24 hours) — one click away, fully legitimate since it's just you
-browsing a normal search page. A separate **Direct Employer Applications
-(no paywall)** section links straight to employer career sites via
-Google `site:` search against major ATS domains.
+LinkedIn, Handshake, and Craigslist search URLs across all the role
+categories the scanner covers (entry level, Chicago, last 24 hours) — one
+click away, fully legitimate since it's just you browsing a normal search
+page. A separate **Direct Employer Applications (no paywall)** section
+links straight to employer career sites via Google `site:` search against
+major ATS domains.
 
 ### Direct employer ATS source (`sources/direct_employers.py`)
 
