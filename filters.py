@@ -434,7 +434,11 @@ NON_US_REMOTE_EXCLUDE_HINTS = [
 def is_us_remote(location, description=""):
     """True unless the posting explicitly signals it's based/restricted
     outside the US - used to open up remote search broadly to "anywhere in
-    the US" (not just the Midwest) while still screening out offshore gigs."""
+    the US" (not just the Midwest) while still screening out offshore gigs.
+
+    No longer used by passes_filters() directly (remote postings must now
+    be Midwest-tied per is_midwest_remote()), but kept/exported since other
+    source modules reference it in comments describing their query intent."""
     text = f"{location} {description}".lower()
     return not any(hint in text for hint in NON_US_REMOTE_EXCLUDE_HINTS)
 
@@ -452,14 +456,15 @@ def passes_filters(title, location, description="", location_only=False, company
     boilerplate that may mention other office cities (e.g. "our Chicago,
     Bangalore, and Seattle offices") that don't apply to this specific req.
 
-    A "Remote" posting is accepted anywhere in the US (Chicago-based or
-    otherwise) as long as it isn't explicitly offshore/outside the US -
-    Midwest-tied remote roles are still ranked higher via is_midwest_remote()
-    in main.py's sort, but a broader nationwide remote net is cast here."""
+    A "Remote" posting is only accepted if it's explicitly tied to the
+    Midwest/Illinois (via is_midwest_remote()) - nationwide "remote,
+    anywhere in the US" postings with no regional connection are excluded
+    so every job in the final list is local to the Chicago area, whether
+    on-site, hybrid, or Midwest-based remote."""
     loc_description = "" if location_only else description
     if not (is_target_role(title, description) and is_entry_level(title, description, company)):
         return False
     work_mode = detect_work_mode(title, location, description)
     if work_mode == "Remote":
-        return is_us_remote(location, loc_description)
+        return is_midwest_remote(location, work_mode, loc_description)
     return is_near_chicago(location, loc_description)
