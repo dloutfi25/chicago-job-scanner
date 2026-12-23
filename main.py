@@ -2,9 +2,11 @@
 Daily Chicago-area Data Entry Job Scanner
 ==========================================
 Pulls entry-level data entry job listings from legitimate sources:
-  - Craigslist Chicago jobs RSS feed (public, no API key required)
   - Adzuna API (free tier - requires signup)
   - Jooble API (free - requires signup)
+  - RemoteOK API (free, keyless)
+  - Direct employer ATS feeds (Greenhouse/Lever/Workday - keyless)
+  - USAJobs.gov API (free, official U.S. federal job board - requires signup)
 
 Deduplicates against previously-seen jobs, writes an HTML + CSV report to
 output/, and optionally emails a digest of new listings.
@@ -33,7 +35,7 @@ socket.setdefaulttimeout(20)
 sys.path.insert(0, str(Path(__file__).parent))
 
 from filters import normalize_key, is_hybrid_chicago, is_midwest_remote
-from sources import adzuna, direct_employers, jooble, remoteok
+from sources import adzuna, direct_employers, jooble, remoteok, usajobs
 from emailer import send_digest
 from legitimacy import split_by_legitimacy
 from quick_links import get_quick_links, get_direct_ats_links
@@ -44,7 +46,7 @@ LOG_DIR = BASE_DIR / "logs"
 SEEN_FILE = BASE_DIR / "seen_jobs.json"
 DOCS_DIR = BASE_DIR / "docs"
 
-SOURCES = [adzuna, direct_employers, jooble, remoteok]
+SOURCES = [adzuna, direct_employers, jooble, remoteok, usajobs]
 
 
 def load_seen():

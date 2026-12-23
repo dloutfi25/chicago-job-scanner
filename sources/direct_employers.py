@@ -111,6 +111,68 @@ EMPLOYERS = [
     {"name": "Medline Industries", "ats": "workday", "tenant": "medline", "host": "wd5", "site": "Medline"},
     {"name": "Heidrick & Struggles", "ats": "workday", "tenant": "heidrick", "host": "wd1", "site": "heidrickandstruggles"},
     {"name": "CCC Intelligent Solutions", "ats": "workday", "tenant": "cccis", "host": "wd1", "site": "broadbean_external"},
+    # Additional verified Chicago-area employers added via 200-biggest-employers
+    # expansion - every entry below was confirmed live via a real HTTP request
+    # to its own public Greenhouse/Lever/Workday endpoint returning genuine,
+    # non-empty posting data before being added (fintech/consumer lenders,
+    # healthcare systems, insurance/financial, logistics, prop trading, and
+    # professional services headquartered in or with a major Chicago-area
+    # office presence).
+    {"name": "OppFi (OppLoans)", "ats": "greenhouse", "token": "opploans"},
+    {"name": "HealthJoy", "ats": "greenhouse", "token": "healthjoy"},
+    {"name": "Rush Street Interactive", "ats": "greenhouse", "token": "rushstreetinteractive"},
+    {"name": "SPINS", "ats": "greenhouse", "token": "spins"},
+    {"name": "Cleo", "ats": "greenhouse", "token": "cleo"},
+    {"name": "Attain", "ats": "greenhouse", "token": "attain"},
+    {"name": "Basis Technologies", "ats": "lever", "token": "basis"},
+    {"name": "ActiveCampaign", "ats": "lever", "token": "activecampaign"},
+    {"name": "Tovala", "ats": "lever", "token": "tovala"},
+    {"name": "Belvedere Trading", "ats": "lever", "token": "belvederetrading"},
+    {"name": "Lessen (SMS Assist)", "ats": "lever", "token": "lessen"},
+    {"name": "Rush University Medical Center", "ats": "workday", "tenant": "rush", "host": "wd501", "site": "JoinRush"},
+    {"name": "Advocate Health", "ats": "workday", "tenant": "aah", "host": "wd115", "site": "External"},
+    {"name": "Morningstar", "ats": "workday", "tenant": "morningstar", "host": "wd5", "site": "Confidential"},
+    {"name": "Mondelez International", "ats": "workday", "tenant": "mdlz", "host": "wd3", "site": "External"},
+    {"name": "Cboe Global Markets", "ats": "workday", "tenant": "cboe", "host": "wd1", "site": "External_Career_CBOE"},
+    {"name": "TransUnion", "ats": "workday", "tenant": "transunion", "host": "wd5", "site": "transunion"},
+    {"name": "Ventas", "ats": "workday", "tenant": "ventas", "host": "wd503", "site": "ventas_careers"},
+    {"name": "Option Care Health", "ats": "workday", "tenant": "optioncare", "host": "wd1", "site": "OptionCare"},
+    {"name": "Echo Global Logistics", "ats": "workday", "tenant": "echo", "host": "wd1", "site": "Echo_Logistics"},
+    {"name": "BMO Harris Bank", "ats": "workday", "tenant": "bmo", "host": "wd3", "site": "External"},
+    {"name": "HUB International", "ats": "workday", "tenant": "hubinternational", "host": "wd1", "site": "HUBInternational"},
+    {"name": "Walsh Group", "ats": "workday", "tenant": "walshgroup", "host": "wd12", "site": "walshgroup"},
+    {"name": "Guaranteed Rate", "ats": "workday", "tenant": "rate", "host": "wd108", "site": "Guaranteed_Rate_Inc_External"},
+    {"name": "Nuveen", "ats": "workday", "tenant": "tiaa", "host": "wd1", "site": "Search"},
+    {"name": "Options Clearing Corporation", "ats": "workday", "tenant": "theocc", "host": "wd5", "site": "careers"},
+    {"name": "Guggenheim Partners", "ats": "workday", "tenant": "guggenheim", "host": "wd1", "site": "Guggenheim_Careers_Campus"},
+    {"name": "Huron Consulting Group", "ats": "workday", "tenant": "huron", "host": "wd1", "site": "huroncareers"},
+    {"name": "Blue Cross Blue Shield Association", "ats": "workday", "tenant": "bcbsa", "host": "wd1", "site": "Careers"},
+    {"name": "Chamberlain Group", "ats": "workday", "tenant": "chamberlain", "host": "wd1", "site": "Chamberlain_Group"},
+    {"name": "Tate & Lyle", "ats": "workday", "tenant": "tateandlyle", "host": "wd3", "site": "TLCareers"},
+    {"name": "LaSalle Investment Management", "ats": "workday", "tenant": "jll", "host": "wd1", "site": "lasallecareers"},
+    {"name": "McDermott Will & Emery", "ats": "workday", "tenant": "mwe", "host": "wd5", "site": "mwe_careers"},
+    {"name": "Dover Corporation", "ats": "workday", "tenant": "dover", "host": "wd103", "site": "Dover"},
+    {"name": "Edelman", "ats": "workday", "tenant": "djeholdings", "host": "wd5", "site": "edelman-careers-E200"},
+    {"name": "Kemper Corporation", "ats": "workday", "tenant": "kemper", "host": "wd5", "site": "Kemper_Careers"},
+    {"name": "US Foods", "ats": "workday", "tenant": "usfoods", "host": "wd1", "site": "usfoodscareersExternal"},
+    {"name": "Avant", "ats": "workday", "tenant": "avant", "host": "wd503", "site": "External_Careers"},
+    {"name": "Camping World / Good Sam", "ats": "workday", "tenant": "campingworld", "host": "wd5", "site": "Jobs"},
+    {"name": "Shirley Ryan AbilityLab", "ats": "workday", "tenant": "sralab", "host": "wd1", "site": "SRAlabCareers"},
+    # Round 2 additions - healthcare systems, law firms, prop trading/asset
+    # management, suburban industrials, and banks with genuine Chicago-area
+    # postings (each verified live via a Workday CXS or Greenhouse request).
+    {"name": "Endeavor Health (NorthShore + Edward-Elmhurst)", "ats": "workday", "tenant": "nshs", "host": "wd1", "site": "ns-eeh"},
+    {"name": "Ann & Robert H. Lurie Children's Hospital of Chicago", "ats": "workday", "tenant": "luriechildrens", "host": "wd1", "site": "externalportal"},
+    {"name": "Sidley Austin", "ats": "workday", "tenant": "sidley", "host": "wd501", "site": "US"},
+    {"name": "Fifth Third Bank", "ats": "workday", "tenant": "fifththird", "host": "wd5", "site": "53careers"},
+    {"name": "CF Industries", "ats": "workday", "tenant": "cfindustries", "host": "wd1", "site": "careers"},
+    {"name": "Brunswick Corporation", "ats": "workday", "tenant": "brunswick", "host": "wd1", "site": "search"},
+    {"name": "GCM Grosvenor", "ats": "greenhouse", "token": "gcmgrosvenor"},
+    {"name": "CIBC Bank USA (PrivateBank)", "ats": "workday", "tenant": "cibc", "host": "wd3", "site": "search"},
+    {"name": "Duly Health and Care", "ats": "workday", "tenant": "dulyhealthandcare", "host": "wd1", "site": "Duly"},
+    {"name": "Ace Hardware Corporation", "ats": "workday", "tenant": "acehardware", "host": "wd1", "site": "external"},
+    {"name": "Panduit", "ats": "workday", "tenant": "panduit", "host": "wd1", "site": "International"},
+    {"name": "Loyola Medicine (Trinity Health)", "ats": "workday", "tenant": "trinityhealth", "host": "wd1", "site": "Jobs"},
 ]
 
 
@@ -295,7 +357,10 @@ def _fetch_one(employer):
 # employers concurrently cuts this source's wall-clock time roughly
 # proportionally to the worker count, since most of the previous runtime
 # was simply waiting on one employer's requests before starting the next.
-MAX_CONCURRENT_EMPLOYERS = 10
+# Scaled up alongside EMPLOYERS growing toward ~200 entries so this
+# source's wall-clock time doesn't creep back up as more employers (most
+# of them slower Workday lookups) are added.
+MAX_CONCURRENT_EMPLOYERS = 20
 
 
 def fetch():
