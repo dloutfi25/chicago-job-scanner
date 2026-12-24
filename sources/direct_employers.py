@@ -1,17 +1,33 @@
 """Queries employers' own public Applicant Tracking System (ATS) APIs
 directly - bypassing aggregators like Adzuna/Jooble entirely. These are
-official, public, documented JSON endpoints that companies host themselves
-to power their own careers pages (not scraping), so there is no paywall,
-no ToS violation, and no 3rd-party lead-gen middleman in the way.
+official, public, documented JSON/XML endpoints that companies host
+themselves to power their own careers pages (not scraping), so there is no
+paywall, no ToS violation, and no 3rd-party lead-gen middleman in the way.
 
-Supported: Greenhouse (boards-api.greenhouse.io), Lever (api.lever.co), and
-Workday (the "CXS" JSON API that powers a company's own myworkdayjobs.com
-careers site search box - same public endpoint a browser calls when you
-search that company's real jobs page, not scraping).
+Supported: Greenhouse (boards-api.greenhouse.io), Lever (api.lever.co),
+Workday (the "CXS" JSON API that powers a company's own
+myworkdayjobs.com careers site search box), SmartRecruiters
+(api.smartrecruiters.com's public postings API), and Taleo (a company's own
+public careersection RSS job feed) - each the same public endpoint a
+browser/feed-reader calls when visiting that company's real jobs page, not
+scraping.
+
+Investigated but NOT implemented: iCIMS (no public, keyless JSON/XML feed
+exists - programmatic access requires a paid "Job Distribution" partner
+agreement) and SAP SuccessFactors "Career Site Builder" (only exposes
+server-rendered HTML with no JSON/XML/RSS contract). Oracle Fusion
+Recruiting Cloud's public recruitingCEJobRequisitions REST API was
+confirmed working, but the only Chicago-area employer found on it
+(Albertsons/Jewel-Osco) returns exclusively retail/grocery/pharmacy roles
+outside this scanner's corporate/office scope, so no employer entry uses it
+yet - add an "oraclecloud" EMPLOYERS entry + fetch_oraclecloud() if a
+suitable employer is confirmed later.
 Add more employers to EMPLOYERS below as you find ones relevant to your
 search - any invalid/retired token is skipped silently.
 """
+import re
 import time
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -178,6 +194,12 @@ EMPLOYERS = [
     {"name": "Grubhub (Wonder Group)", "ats": "workday", "tenant": "wonder", "host": "wd1", "site": "Grubhub_Careers"},
     {"name": "Methode Electronics", "ats": "workday", "tenant": "methode", "host": "wd5", "site": "methode"},
     {"name": "Sargent & Lundy", "ats": "workday", "tenant": "sargentlundy", "host": "wd503", "site": "SargentLundyCareers"},
+    # Round 4 additions - new ATS types (SmartRecruiters, Taleo) added to
+    # reach employers that don't run Greenhouse/Lever/Workday. Each
+    # verified live via a direct request to the employer's own public API.
+    {"name": "R.R. Donnelley", "ats": "smartrecruiters", "identifier": "RRDonnelley"},
+    {"name": "AbbVie", "ats": "smartrecruiters", "identifier": "AbbVie"},
+    {"name": "AAR Corp", "ats": "taleo", "tenant": "aarcorp", "portal": "101430233"},
 ]
 
 
@@ -345,6 +367,138 @@ def fetch_workday(employer):
     return results
 
 
+SMARTRECRUITERS_PAGE_SIZE = 100
+
+
+def fetch_smartrecruiters(employer):
+    """Queries a company's own SmartRecruiters public postings API - the
+    same documented, no-auth JSON endpoint that powers its
+    jobs.smartrecruiters.com careers site. Only title/location come back
+    from the postings-list endpoint without an extra per-posting request,
+    so - same as fetch_workday() - filtering here relies on
+    passes_filters()'s title-based entry-level/job-family screening via
+    location_only=True rather than paying for one extra request per
+    posting (companies here can have 600-2,000+ postings)."""
+    identifier = employer["identifier"]
+    base = f"https://api.smartrecruiters.com/v1/companies/{identifier}/postings"
+
+    results = []
+    offset = 0
+    while True:
+        try:
+            resp = requests.get(
+                base,
+                headers=HEADERS,
+                params={"limit": SMARTRECRUITERS_PAGE_SIZE, "offset": offset},
+                timeout=15,
+            )
+            if resp.status_code != 200:
+                break
+            data = resp.json()
+        except (requests.RequestException, ValueError):
+            break
+
+        postings = data.get("content", [])
+        if not postings:
+            break
+
+        for job in postings:
+            title = job.get("name", "")
+            location_data = job.get("location", {}) or {}
+            location = location_data.get("fullLocation", "")
+            url_ = f"https://jobs.smartrecruiters.com/{identifier}/{job.get('id', '')}"
+
+            if not passes_filters(title, location, "", location_only=True, company=employer["name"]):
+                continue
+
+            results.append({
+                "title": title,
+                "company": employer["name"],
+                "location": location or "Chicago, IL",
+                "url": url_,
+                "source": f"Direct - {employer['name']} (SmartRecruiters)",
+                "posted": job.get("releasedDate", ""),
+                "tools": detect_tools(title, ""),
+                "work_mode": detect_work_mode(title, location, ""),
+                "experience_score": experience_score(title, ""),
+                "growth_score": growth_signal_score(title, ""),
+            })
+
+        offset += SMARTRECRUITERS_PAGE_SIZE
+        total_found = data.get("totalFound", 0)
+        if offset >= total_found or len(postings) < SMARTRECRUITERS_PAGE_SIZE:
+            break
+
+    return results
+
+
+# Best-effort trailing "- City[, ST]" extractor applied to TITLE ONLY.
+# Deliberately NOT applied to description text: Taleo job descriptions on
+# at least one confirmed tenant (AAR Corp) contain generic corporate
+# boilerplate mentioning Chicago on nearly every posting regardless of the
+# job's actual location, which would cause false-positive Chicago matches
+# if description text were used for location detection.
+_TALEO_TITLE_LOCATION_RE = re.compile(r"[-\u2013]\s*([A-Za-z][A-Za-z.\s]+(?:,\s*[A-Z]{2})?)\s*$")
+_TALEO_BRACKET_SUFFIX_RE = re.compile(r"\s*[\[(][^\])]*[\])]\s*$")
+
+
+def _taleo_location_from_title(title):
+    # Strip trailing bracketed tags like "[Urgent need job]" before looking
+    # for a trailing "- City[, ST]" location suffix.
+    cleaned = _TALEO_BRACKET_SUFFIX_RE.sub("", title)
+    m = _TALEO_TITLE_LOCATION_RE.search(cleaned)
+    return m.group(1).strip() if m else ""
+
+
+def fetch_taleo(employer):
+    """Queries a company's own Taleo public RSS job feed - the same
+    public, keyless XML endpoint a browser calls from that company's own
+    careers section. Feed caps at ~10 latest postings and has no
+    structured location field, so location is derived from the title only
+    (see _taleo_location_from_title - description text risks false
+    Chicago-HQ-boilerplate matches)."""
+    tenant = employer["tenant"]
+    portal = employer["portal"]
+    url = (
+        f"https://{tenant}.taleo.net/careersection/feed/joblist.rss"
+        f"?lang=en&portal={portal}&searchtype=3"
+    )
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return []
+        root = ET.fromstring(resp.content)
+    except (requests.RequestException, ET.ParseError):
+        return []
+
+    results = []
+    for item in root.findall(".//item"):
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        if not title or not link or title.lower().startswith("more jobs"):
+            continue
+        description = (item.findtext("description") or "").strip()
+        pub_date = (item.findtext("pubDate") or "").strip()
+        location = _taleo_location_from_title(title)
+
+        if not passes_filters(title, location, "", location_only=True, company=employer["name"]):
+            continue
+
+        results.append({
+            "title": title,
+            "company": employer["name"],
+            "location": location or "Chicago, IL",
+            "url": link,
+            "source": f"Direct - {employer['name']} (Taleo)",
+            "posted": pub_date,
+            "tools": detect_tools(title, description),
+            "work_mode": detect_work_mode(title, location, description),
+            "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
+        })
+    return results
+
+
 def _fetch_one(employer):
     if employer["ats"] == "greenhouse":
         return fetch_greenhouse(employer)
@@ -352,6 +506,10 @@ def _fetch_one(employer):
         return fetch_lever(employer)
     if employer["ats"] == "workday":
         return fetch_workday(employer)
+    if employer["ats"] == "smartrecruiters":
+        return fetch_smartrecruiters(employer)
+    if employer["ats"] == "taleo":
+        return fetch_taleo(employer)
     return []
 
 
