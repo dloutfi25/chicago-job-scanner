@@ -173,6 +173,11 @@ EMPLOYERS = [
     {"name": "Ace Hardware Corporation", "ats": "workday", "tenant": "acehardware", "host": "wd1", "site": "external"},
     {"name": "Panduit", "ats": "workday", "tenant": "panduit", "host": "wd1", "site": "International"},
     {"name": "Loyola Medicine (Trinity Health)", "ats": "workday", "tenant": "trinityhealth", "host": "wd1", "site": "Jobs"},
+    # Round 3 additions - verified live via Workday CXS request (HTTP 200 +
+    # jobPostings) during a Chicago-metro Workday-coverage sweep.
+    {"name": "Grubhub (Wonder Group)", "ats": "workday", "tenant": "wonder", "host": "wd1", "site": "Grubhub_Careers"},
+    {"name": "Methode Electronics", "ats": "workday", "tenant": "methode", "host": "wd5", "site": "methode"},
+    {"name": "Sargent & Lundy", "ats": "workday", "tenant": "sargentlundy", "host": "wd503", "site": "SargentLundyCareers"},
 ]
 
 
