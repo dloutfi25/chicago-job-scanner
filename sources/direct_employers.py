@@ -7,10 +7,12 @@ paywall, no ToS violation, and no 3rd-party lead-gen middleman in the way.
 Supported: Greenhouse (boards-api.greenhouse.io), Lever (api.lever.co),
 Workday (the "CXS" JSON API that powers a company's own
 myworkdayjobs.com careers site search box), SmartRecruiters
-(api.smartrecruiters.com's public postings API), and Taleo (a company's own
-public careersection RSS job feed) - each the same public endpoint a
-browser/feed-reader calls when visiting that company's real jobs page, not
-scraping.
+(api.smartrecruiters.com's public postings API), Taleo (a company's own
+public careersection RSS job feed), Ashby (api.ashbyhq.com's public
+job-board API), Workable (apply.workable.com's public widget API), and
+Recruitee ({company}.recruitee.com's public Careers Site API) - each the
+same public endpoint a browser/feed-reader calls when visiting that
+company's real jobs page, not scraping.
 
 Investigated but NOT implemented: iCIMS (no public, keyless JSON/XML feed
 exists - programmatic access requires a paid "Job Distribution" partner
@@ -247,6 +249,38 @@ EMPLOYERS = [
     {"name": "AIR Communities", "ats": "smartrecruiters", "identifier": "AIRCommunities"},
     {"name": "LinkedIn", "ats": "smartrecruiters", "identifier": "LinkedIn3"},
     {"name": "Fortune Brands Innovations", "ats": "smartrecruiters", "identifier": "FortuneBrands"},
+    # Round 6 additions - first wave of Ashby/Workable/Recruitee entries
+    # (3 newly-added ATS types), plus a few more Greenhouse/Lever finds.
+    # Each verified live via a direct request to its own public API
+    # before being added.
+    {"name": "Coinflow", "ats": "ashby", "slug": "Coinflow"},
+    {"name": "Frontier Audio", "ats": "ashby", "slug": "frontier"},
+    {"name": "FleetPulse", "ats": "ashby", "slug": "fleetpulse"},
+    {"name": "Harvey", "ats": "ashby", "slug": "Harvey"},
+    {"name": "Webflow", "ats": "ashby", "slug": "webflow"},
+    {"name": "Grindr", "ats": "ashby", "slug": "Grindr LLC"},
+    {"name": "OpenGov", "ats": "ashby", "slug": "opengov"},
+    {"name": "Kong", "ats": "ashby", "slug": "kong"},
+    {"name": "Renterra", "ats": "ashby", "slug": "renterra"},
+    {"name": "Vinyl Equity", "ats": "ashby", "slug": "vinylequity"},
+    {"name": "Horizon3.ai", "ats": "ashby", "slug": "horizon3ai"},
+    {"name": "CADDi", "ats": "workable", "slug": "caddi"},
+    {"name": "Albi", "ats": "workable", "slug": "albi"},
+    {"name": "Braven", "ats": "workable", "slug": "braven"},
+    {"name": "Diversified Services Network", "ats": "workable", "slug": "dsn"},
+    {"name": "CYM Living", "ats": "workable", "slug": "cym-living"},
+    {"name": "Path Construction", "ats": "workable", "slug": "path-construction"},
+    {"name": "Prenosis", "ats": "recruitee", "slug": "prenosis"},
+    {"name": "Vesper", "ats": "recruitee", "slug": "vesper"},
+    {"name": "Makersite", "ats": "recruitee", "slug": "makersitegmbh"},
+    {"name": "Aikido Security", "ats": "recruitee", "slug": "aikidosecurity"},
+    {"name": "Brunswick Group", "ats": "greenhouse", "token": "brunswickgroup"},
+    {"name": "C-4 Analytics", "ats": "greenhouse", "token": "c4analytics"},
+    {"name": "The Brattle Group", "ats": "greenhouse", "token": "thebrattlegroup"},
+    {"name": "Obra Real Estate", "ats": "greenhouse", "token": "obrarealestate"},
+    {"name": "ION Group", "ats": "lever", "token": "ion"},
+    {"name": "D.A. Davidson", "ats": "lever", "token": "dadavidson"},
+    {"name": "Harrison Street", "ats": "lever", "token": "harrisonst"},
 ]
 
 
@@ -546,6 +580,188 @@ def fetch_taleo(employer):
     return results
 
 
+def fetch_ashby(employer):
+    """Queries a company's own Ashby public job-board API - the same
+    documented, no-auth JSON endpoint (api.ashbyhq.com/posting-api/
+    job-board/{slug}) that powers its Ashby-hosted careers page. Returns a
+    full plain-text description per posting, so (unlike Workday/
+    SmartRecruiters/Taleo above) filtering can use the real description
+    text, not just the title."""
+    slug = employer["slug"]
+    url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+    except (requests.RequestException, ValueError):
+        return []
+
+    results = []
+    for job in data.get("jobs", []):
+        title = job.get("title", "")
+        location = job.get("location", "") or job.get("address", {}).get("postalAddress", {}).get("addressLocality", "")
+        description = job.get("descriptionPlain", "") or ""
+        url_ = job.get("jobUrl") or job.get("applyUrl", "")
+        if not url_:
+            continue
+
+        if not passes_filters(title, location, description, company=employer["name"]):
+            continue
+
+        results.append({
+            "title": title,
+            "company": employer["name"],
+            "location": location or "Chicago, IL",
+            "url": url_,
+            "source": f"Direct - {employer['name']} (Ashby)",
+            "posted": job.get("publishedAt", ""),
+            "tools": detect_tools(title, description),
+            "work_mode": detect_work_mode(title, location, description),
+            "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
+        })
+    return results
+
+
+def fetch_workable(employer):
+    """Queries a company's own Workable public "widget" API
+    (apply.workable.com/api/v1/widget/accounts/{slug}) - the same no-auth
+    JSON endpoint its own careers page JS widget calls. Returns structured
+    city/state/country fields but only a short teaser, not a full
+    description, so (like Lever/Workday above) filtering relies on
+    passes_filters()'s title + structured-location screening."""
+    slug = employer["slug"]
+    url = f"https://apply.workable.com/api/v1/widget/accounts/{slug}"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+    except (requests.RequestException, ValueError):
+        return []
+
+    results = []
+    for job in data.get("jobs", []):
+        title = job.get("title", "")
+        city = job.get("city", "")
+        state = job.get("state", "")
+        location = ", ".join(p for p in (city, state) if p) or job.get("country", "")
+        url_ = job.get("application_url") or job.get("url", "")
+        if not url_:
+            continue
+
+        if not passes_filters(title, location, "", location_only=True, company=employer["name"]):
+            continue
+
+        results.append({
+            "title": title,
+            "company": employer["name"],
+            "location": location or "Chicago, IL",
+            "url": url_,
+            "source": f"Direct - {employer['name']} (Workable)",
+            "posted": job.get("published_on", ""),
+            "tools": detect_tools(title, ""),
+            "work_mode": detect_work_mode(title, location, ""),
+            "experience_score": experience_score(title, ""),
+            "growth_score": growth_signal_score(title, ""),
+        })
+    return results
+
+
+# Recruitee's "salary" object has min/max as numbers-or-numeric-strings,
+# plus a pay "period" and ISO "currency" - unlike Adzuna's API it is NOT
+# pre-annualized, and it can be in a non-USD currency. Only a confident,
+# known period is annualized, and only when the currency is USD (or
+# unspecified, which every Chicago-area posting observed so far leaves
+# blank); anything else is left as None so meets_salary_minimum() falls
+# back to its own text parsing instead of risking a wrong conversion.
+_RECRUITEE_PERIOD_MULTIPLIERS = {
+    "hour": 2080, "hourly": 2080,
+    "day": 260, "daily": 260,
+    "week": 52, "weekly": 52,
+    "month": 12, "monthly": 12,
+    "year": 1, "yearly": 1, "annual": 1, "annually": 1,
+}
+
+
+def _recruitee_annual_salary(salary):
+    currency = (salary.get("currency") or "").upper()
+    if currency not in ("", "USD"):
+        return None, None
+    period = (salary.get("period") or "").lower()
+    multiplier = _RECRUITEE_PERIOD_MULTIPLIERS.get(period)
+    if multiplier is None:
+        return None, None
+
+    def _num(value):
+        try:
+            return float(value) if value is not None else None
+        except (TypeError, ValueError):
+            return None
+
+    salary_min = _num(salary.get("min"))
+    salary_max = _num(salary.get("max"))
+    salary_min = salary_min * multiplier if salary_min else None
+    salary_max = salary_max * multiplier if salary_max else None
+    return salary_min, salary_max
+
+
+def fetch_recruitee(employer):
+    """Queries a company's own Recruitee "Careers Site API"
+    ({slug}.recruitee.com/api/offers/) - the same no-auth JSON endpoint
+    that powers its Recruitee-hosted careers page. Returns a full
+    description plus (when the employer has published one) a structured
+    salary object, which is passed through to passes_filters() the same
+    way Adzuna's numeric salary_min/salary_max is.
+
+    Per Recruitee's own published API docs, this endpoint is slated to
+    require an API token starting 2027-02-10 - until then it is openly
+    public with no key, same as Greenhouse/Lever/Ashby/Workable above. If
+    that date passes and this starts 401ing, it will simply return no
+    results (see the try/except below) rather than breaking the scan."""
+    slug = employer["slug"]
+    url = f"https://{slug}.recruitee.com/api/offers/"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+    except (requests.RequestException, ValueError):
+        return []
+
+    results = []
+    for job in data.get("offers", []):
+        title = job.get("title", "")
+        location = job.get("location", "") or ", ".join(
+            p for p in (job.get("city", ""), job.get("state_name", "")) if p
+        )
+        description = (job.get("description", "") or "") + " " + (job.get("requirements", "") or "")
+        url_ = job.get("careers_apply_url") or job.get("careers_url", "")
+        if not url_:
+            continue
+
+        salary_min, salary_max = _recruitee_annual_salary(job.get("salary") or {})
+
+        if not passes_filters(title, location, description, company=employer["name"],
+                               salary_min=salary_min, salary_max=salary_max):
+            continue
+
+        results.append({
+            "title": title,
+            "company": employer["name"],
+            "location": location or "Chicago, IL",
+            "url": url_,
+            "source": f"Direct - {employer['name']} (Recruitee)",
+            "posted": job.get("published_at", ""),
+            "tools": detect_tools(title, description),
+            "work_mode": detect_work_mode(title, location, description),
+            "experience_score": experience_score(title, description),
+            "growth_score": growth_signal_score(title, description),
+        })
+    return results
+
+
 def _fetch_one(employer):
     if employer["ats"] == "greenhouse":
         return fetch_greenhouse(employer)
@@ -557,6 +773,12 @@ def _fetch_one(employer):
         return fetch_smartrecruiters(employer)
     if employer["ats"] == "taleo":
         return fetch_taleo(employer)
+    if employer["ats"] == "ashby":
+        return fetch_ashby(employer)
+    if employer["ats"] == "workable":
+        return fetch_workable(employer)
+    if employer["ats"] == "recruitee":
+        return fetch_recruitee(employer)
     return []
 
 
