@@ -1,6 +1,8 @@
 """Shared filtering/dedup logic for entry-level data entry job listings."""
 import re
 
+from legitimacy import _min_dollar_amount
+
 ENTRY_LEVEL_KEYWORDS = [
     "entry level", "entry-level", "no experience", "no experience required",
     "no experience necessary", "will train", "training provided",
@@ -443,13 +445,54 @@ def is_us_remote(location, description=""):
     return not any(hint in text for hint in NON_US_REMOTE_EXCLUDE_HINTS)
 
 
+# Minimum acceptable annual pay floor, per the user's requirement that
+# every job meet or exceed this - converted to hourly/weekly equivalents
+# (2,080 working hours/year, 52 weeks/year) for postings that state pay in
+# those units instead of an annual figure.
+MIN_ANNUAL_SALARY = 50000
+MIN_HOURLY_RATE = MIN_ANNUAL_SALARY / 2080
+MIN_WEEKLY_PAY = MIN_ANNUAL_SALARY / 52
+
+
+def meets_salary_minimum(title, description="", salary_min=None, salary_max=None):
+    """Excludes a job ONLY when its pay is explicitly stated and that
+    stated floor falls below MIN_ANNUAL_SALARY (annualized). A job that
+    doesn't mention pay at all is given the benefit of the doubt and
+    passes - most legitimate corporate postings (and every one of this
+    project's direct-employer ATS feeds) don't expose a salary figure at
+    all, so requiring an explicit stated floor would wipe out the bulk of
+    otherwise-legitimate results rather than just the underpaid ones.
+
+    salary_min/salary_max are optional numeric annual figures from a
+    source that provides them directly (e.g. Adzuna's API, which already
+    annualizes pay) - these take priority over text parsing since they're
+    exact rather than regex-inferred."""
+    if salary_min is not None and salary_min > 0:
+        return salary_min >= MIN_ANNUAL_SALARY
+    if salary_max is not None and salary_max > 0:
+        return salary_max >= MIN_ANNUAL_SALARY
+
+    text = f"{title} {description}"
+    hourly_min = _min_dollar_amount(text, r"hour|hr")
+    if hourly_min is not None and hourly_min < MIN_HOURLY_RATE:
+        return False
+    weekly_min = _min_dollar_amount(text, r"weekly|week|wk")
+    if weekly_min is not None and weekly_min < MIN_WEEKLY_PAY:
+        return False
+    annual_min = _min_dollar_amount(text, r"year|yr|annually|yearly")
+    if annual_min is not None and annual_min < MIN_ANNUAL_SALARY:
+        return False
+    return True
+
+
 def normalize_key(title, company):
     key = f"{title}|{company}".lower()
     key = re.sub(r"[^a-z0-9|]", "", key)
     return key
 
 
-def passes_filters(title, location, description="", location_only=False, company=""):
+def passes_filters(title, location, description="", location_only=False, company="",
+                    salary_min=None, salary_max=None):
     """location_only=True skips using the description text for the
     Chicago-proximity check - useful for sources (like direct employer ATS
     feeds) where the location field is precise but the description is long
@@ -460,9 +503,15 @@ def passes_filters(title, location, description="", location_only=False, company
     Midwest/Illinois (via is_midwest_remote()) - nationwide "remote,
     anywhere in the US" postings with no regional connection are excluded
     so every job in the final list is local to the Chicago area, whether
-    on-site, hybrid, or Midwest-based remote."""
+    on-site, hybrid, or Midwest-based remote.
+
+    salary_min/salary_max (optional, annual) enforce the $50k+ pay floor
+    via meets_salary_minimum() - see that function for how postings with
+    no stated salary are handled."""
     loc_description = "" if location_only else description
     if not (is_target_role(title, description) and is_entry_level(title, description, company)):
+        return False
+    if not meets_salary_minimum(title, description, salary_min, salary_max):
         return False
     work_mode = detect_work_mode(title, location, description)
     if work_mode == "Remote":

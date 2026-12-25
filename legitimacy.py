@@ -189,11 +189,11 @@ def _is_generic_company_name(company):
 _PAY_CONNECTOR = r"(?:/\s*|\s+(?:per\s+|an?\s+)?)"
 
 
-def _max_dollar_amount(text, unit_alternation):
+def _dollar_amounts(text, unit_alternation):
     """Find every "$X" or "$X - $Y" / "$X to $Y" figure immediately followed
     (allowing for "/", "per", "an"/"a", or just whitespace) by one of the
-    given pay-period unit words, and return the largest dollar figure found,
-    or None. Handles plain amounts ("$1,200") as well as "$60k" shorthand."""
+    given pay-period unit words, and return the list of dollar figures
+    found. Handles plain amounts ("$1,200") as well as "$60k" shorthand."""
     pattern = (
         r"\$([\d,]{2,6}|\d{2,3}k)"
         r"(?:\s*(?:-|to)\s*\$?([\d,]{2,6}|\d{2,3}k))?"
@@ -209,7 +209,17 @@ def _max_dollar_amount(text, unit_alternation):
                 amounts.append(int(g[:-1]) * 1000)
             else:
                 amounts.append(int(g))
+    return amounts
+
+
+def _max_dollar_amount(text, unit_alternation):
+    amounts = _dollar_amounts(text, unit_alternation)
     return max(amounts) if amounts else None
+
+
+def _min_dollar_amount(text, unit_alternation):
+    amounts = _dollar_amounts(text, unit_alternation)
+    return min(amounts) if amounts else None
 
 
 def _normalize_remote_title(title):

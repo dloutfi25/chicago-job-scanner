@@ -87,10 +87,22 @@ def _process_results(data, seen_urls):
 
         if url in seen_urls:
             continue
-        if not passes_filters(title, location, description, company=company):
+        # Adzuna's API returns salary_min/salary_max already annualized
+        # when present (not hourly/weekly) - pass them through directly so
+        # passes_filters() can enforce the $50k+ floor exactly instead of
+        # falling back to regex-parsing the description text.
+        salary_min = job.get("salary_min")
+        salary_max = job.get("salary_max")
+        if not passes_filters(title, location, description, company=company,
+                               salary_min=salary_min, salary_max=salary_max):
             continue
 
         seen_urls.add(url)
+        salary_text = ""
+        if salary_min and salary_max and salary_min != salary_max:
+            salary_text = f"${int(salary_min):,} - ${int(salary_max):,}/yr"
+        elif salary_min or salary_max:
+            salary_text = f"${int(salary_min or salary_max):,}/yr"
         jobs.append({
             "title": title,
             "company": company,
@@ -102,6 +114,7 @@ def _process_results(data, seen_urls):
             "work_mode": detect_work_mode(title, location, description),
             "experience_score": experience_score(title, description),
             "growth_score": growth_signal_score(title, description),
+            "salary": salary_text,
         })
     return jobs
 

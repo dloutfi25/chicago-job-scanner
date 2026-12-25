@@ -35,7 +35,7 @@ socket.setdefaulttimeout(20)
 sys.path.insert(0, str(Path(__file__).parent))
 
 from filters import normalize_key, is_hybrid_chicago, is_midwest_remote
-from sources import adzuna, direct_employers, jooble, remoteok, usajobs
+from sources import adzuna, direct_employers, jobicy, jooble, remoteok, usajobs
 from emailer import send_digest
 from legitimacy import split_by_legitimacy
 from quick_links import get_quick_links, get_direct_ats_links
@@ -46,7 +46,7 @@ LOG_DIR = BASE_DIR / "logs"
 SEEN_FILE = BASE_DIR / "seen_jobs.json"
 DOCS_DIR = BASE_DIR / "docs"
 
-SOURCES = [adzuna, direct_employers, jooble, remoteok, usajobs]
+SOURCES = [adzuna, direct_employers, jobicy, jooble, remoteok, usajobs]
 
 
 def load_seen():
@@ -118,7 +118,7 @@ def sort_by_focus(jobs):
 
 def write_csv(jobs, path):
     with open(path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["title", "company", "location", "work_mode", "source", "posted", "tools", "url"])
+        writer = csv.DictWriter(f, fieldnames=["title", "company", "location", "work_mode", "source", "posted", "tools", "salary", "url"])
         writer.writeheader()
         for job in jobs:
             row = {k: job.get(k, "") for k in writer.fieldnames}
@@ -146,6 +146,10 @@ def write_html(jobs, path, title, show_flags=False, quick_links=None, ats_links=
         work_mode = j.get("work_mode", "Unknown")
         hybrid_chicago = is_hybrid_chicago(location, work_mode)
         midwest_remote = is_midwest_remote(location, work_mode)
+        salary_cell = (
+            f'<td style="color:#070"><b>{j["salary"]}</b></td>' if j.get("salary")
+            else '<td style="color:#999">-</td>'
+        )
         if hybrid_chicago:
             mode_cell = f'<td style="color:#070"><b>{work_mode} \u2605</b></td>'
             row_style = ' style="background:#eaffea"'
@@ -163,6 +167,7 @@ def write_html(jobs, path, title, show_flags=False, quick_links=None, ats_links=
             <td>{j['source']}</td>
             <td>{j.get('posted', '')}</td>
             {tools_cell}
+            {salary_cell}
             <td><a href="{j['url']}" target="_blank">View</a></td>
             {status_cell}
         </tr>"""
@@ -205,7 +210,7 @@ tr:nth-child(even) {{ background: #f7f7f7; }}
 {ats_html}
 {links_html}
 <table>
-<tr><th>Title</th><th>Company</th><th>Location</th><th>Work Mode</th><th>Source</th><th>Posted</th><th>Tools (SQL/Python/etc)</th><th>Link</th>{status_header}</tr>
+<tr><th>Title</th><th>Company</th><th>Location</th><th>Work Mode</th><th>Source</th><th>Posted</th><th>Tools (SQL/Python/etc)</th><th>Salary (if stated, $50k+ min enforced)</th><th>Link</th>{status_header}</tr>
 {rows}
 </table>
 </body></html>"""
@@ -239,6 +244,7 @@ def write_pwa_json(jobs, new_keys, path):
             "posted": job.get("posted", ""),
             "tools": job.get("tools", []),
             "url": job.get("url", ""),
+            "salary": job.get("salary", ""),
             "focus": focus,
             "is_new": key in new_keys,
             "has_growth_signal": job.get("growth_score", 1) == 0,
